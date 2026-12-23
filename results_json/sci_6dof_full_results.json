@@ -1,0 +1,3162 @@
+{
+  "sequences_loaded": {
+    "indoor_3": {
+      "domain": "indoor",
+      "n": 2550,
+      "shift_s": 0.016684572091862235
+    },
+    "indoor_6": {
+      "domain": "indoor",
+      "n": 1969,
+      "shift_s": 0.016684572091862235
+    },
+    "indoor_9": {
+      "domain": "indoor",
+      "n": 2067,
+      "shift_s": 0.016684572091862235
+    },
+    "outdoor_1": {
+      "domain": "outdoor",
+      "n": 2389,
+      "shift_s": 0.007999243205055177
+    },
+    "outdoor_5": {
+      "domain": "outdoor",
+      "n": 2456,
+      "shift_s": 0.007999243205055177
+    }
+  },
+  "elapsed_sec": 2728.0,
+  "summary": {
+    "indoor_loso_mean": {
+      "train_mean": {
+        "gyro_mae": 0.41038061181704205,
+        "accel_mae": 1.1023031671841939,
+        "accel_tilt_deg": 6.615382194519043,
+        "att_full_mae_deg": 11.68636777915082,
+        "att_full_roll_rmse": 13.212617511154315,
+        "att_full_pitch_rmse": 7.633738340279121,
+        "outage_5s_end_deg": 12.640152072583179,
+        "outage_10s_end_deg": 13.38812908542601
+      },
+      "flow32r_mlp_euc": {
+        "gyro_mae": 0.0882060428460439,
+        "accel_mae": 0.7839706937472025,
+        "accel_tilt_deg": 4.584459225336711,
+        "att_full_mae_deg": 4.305630845296464,
+        "att_full_roll_rmse": 4.243184132871815,
+        "att_full_pitch_rmse": 3.97830029501722,
+        "outage_5s_end_deg": 4.711162845166668,
+        "outage_10s_end_deg": 4.649375489864493
+      },
+      "flow32r_tcn_euc": {
+        "gyro_mae": 0.08441225687662761,
+        "accel_mae": 0.6956864396731058,
+        "accel_tilt_deg": 3.7569925785064697,
+        "att_full_mae_deg": 3.4852059429233697,
+        "att_full_roll_rmse": 3.1921024456912406,
+        "att_full_pitch_rmse": 3.55440071803875,
+        "outage_5s_end_deg": 3.842587692556189,
+        "outage_10s_end_deg": 3.914013970564381
+      },
+      "flow32r_tcn_phys": {
+        "gyro_mae": 0.08441225687662761,
+        "accel_mae": 0.6994405587514242,
+        "accel_tilt_deg": 3.805783192316691,
+        "att_full_mae_deg": 3.581495129239086,
+        "att_full_roll_rmse": 3.394888777952692,
+        "att_full_pitch_rmse": 3.534675564021606,
+        "outage_5s_end_deg": 3.929936402301948,
+        "outage_10s_end_deg": 4.0226863686511924
+      },
+      "puffin_only_euc": {
+        "gyro_mae": 0.27505428592363995,
+        "accel_mae": 0.7834688822428385,
+        "accel_tilt_deg": 4.441930850346883,
+        "att_full_mae_deg": 6.387728596314838,
+        "att_full_roll_rmse": 7.689973514108467,
+        "att_full_pitch_rmse": 5.0248240375469,
+        "outage_5s_end_deg": 7.234533023659124,
+        "outage_10s_end_deg": 7.568735927118333
+      },
+      "puffin_only_phys": {
+        "gyro_mae": 0.27505428592363995,
+        "accel_mae": 0.8035820126533508,
+        "accel_tilt_deg": 4.593970775604248,
+        "att_full_mae_deg": 6.5175100240916635,
+        "att_full_roll_rmse": 7.6832259069760385,
+        "att_full_pitch_rmse": 5.117576608317994,
+        "outage_5s_end_deg": 7.313752857342181,
+        "outage_10s_end_deg": 7.538820749125441
+      },
+      "joint_6dof_tcn": {
+        "gyro_mae": 0.13200808068116507,
+        "accel_mae": 0.704613188902537,
+        "accel_tilt_deg": 3.736544450124105,
+        "att_full_mae_deg": 5.11547175386158,
+        "att_full_roll_rmse": 4.005370486870623,
+        "att_full_pitch_rmse": 5.540178477197682,
+        "outage_5s_end_deg": 5.838330300155536,
+        "outage_10s_end_deg": 5.776015719084595
+      },
+      "decoupled_euc_tcn": {
+        "gyro_mae": 0.0882060428460439,
+        "accel_mae": 0.7216720779736837,
+        "accel_tilt_deg": 3.8091019789377847,
+        "att_full_mae_deg": 4.2120512298901245,
+        "att_full_roll_rmse": 4.016418277186143,
+        "att_full_pitch_rmse": 4.162603420846319,
+        "outage_5s_end_deg": 4.646703442355283,
+        "outage_10s_end_deg": 4.62104359309887
+      },
+      "phys_dual_stream_mlp": {
+        "gyro_mae": 0.0882060428460439,
+        "accel_mae": 0.7841940124829611,
+        "accel_tilt_deg": 4.403947194417317,
+        "att_full_mae_deg": 4.836112253392442,
+        "att_full_roll_rmse": 4.220600240997748,
+        "att_full_pitch_rmse": 4.342019378936688,
+        "outage_5s_end_deg": 5.3057835281182255,
+        "outage_10s_end_deg": 5.265188363855202
+      },
+      "phys_dual_stream_tcn": {
+        "gyro_mae": 0.0882060428460439,
+        "accel_mae": 0.7143718600273132,
+        "accel_tilt_deg": 3.778764247894287,
+        "att_full_mae_deg": 4.323640359377619,
+        "att_full_roll_rmse": 4.015534373108559,
+        "att_full_pitch_rmse": 4.248132359717279,
+        "outage_5s_end_deg": 4.74191963167256,
+        "outage_10s_end_deg": 4.727990636546345
+      },
+      "_ref_no_imu_hold_5s": 14.571866134468705,
+      "_ref_no_imu_hold_10s": 13.672856527278105,
+      "_ref_flow_dr_full_deg": 21.316521412365052,
+      "_ref_flow_dr_5s_deg": 25.124311568516536,
+      "_ref_flow_dr_10s_deg": 25.664496463974086
+    },
+    "outdoor_cross_scene_mean": {
+      "train_mean": {
+        "gyro_mae": 0.23198825120925903,
+        "accel_mae": 1.1117911338806152,
+        "accel_tilt_deg": 9.73991060256958,
+        "att_full_mae_deg": 9.919917467879028,
+        "att_full_roll_rmse": 7.305084374893699,
+        "att_full_pitch_rmse": 9.390222761430461,
+        "outage_5s_end_deg": 10.08741735541559,
+        "outage_10s_end_deg": 10.256401954579763
+      },
+      "flow32r_mlp_euc": {
+        "gyro_mae": 0.06839322485029697,
+        "accel_mae": 0.8632949590682983,
+        "accel_tilt_deg": 8.180201530456543,
+        "att_full_mae_deg": 8.6182876152568,
+        "att_full_roll_rmse": 7.389979937208384,
+        "att_full_pitch_rmse": 7.247879448557429,
+        "outage_5s_end_deg": 8.551177194037585,
+        "outage_10s_end_deg": 8.6301057478811
+      },
+      "flow32r_tcn_euc": {
+        "gyro_mae": 0.0665759090334177,
+        "accel_mae": 0.820721834897995,
+        "accel_tilt_deg": 7.770651340484619,
+        "att_full_mae_deg": 8.510507902559178,
+        "att_full_roll_rmse": 7.609384925425687,
+        "att_full_pitch_rmse": 6.401971568938775,
+        "outage_5s_end_deg": 8.55678306085279,
+        "outage_10s_end_deg": 8.3958426558521
+      },
+      "flow32r_tcn_phys": {
+        "gyro_mae": 0.0665759090334177,
+        "accel_mae": 0.8387683928012848,
+        "accel_tilt_deg": 7.767338752746582,
+        "att_full_mae_deg": 8.524334148439737,
+        "att_full_roll_rmse": 7.691012308721129,
+        "att_full_pitch_rmse": 6.497644048831624,
+        "outage_5s_end_deg": 8.588163078481758,
+        "outage_10s_end_deg": 8.439460732549128
+      },
+      "puffin_only_euc": {
+        "gyro_mae": 0.18845967203378677,
+        "accel_mae": 1.583953082561493,
+        "accel_tilt_deg": 9.34164047241211,
+        "att_full_mae_deg": 8.500399258485874,
+        "att_full_roll_rmse": 7.250313725731993,
+        "att_full_pitch_rmse": 7.505770751425191,
+        "outage_5s_end_deg": 8.470119836096654,
+        "outage_10s_end_deg": 8.45424280819057
+      },
+      "puffin_only_phys": {
+        "gyro_mae": 0.18845967203378677,
+        "accel_mae": 1.7960798740386963,
+        "accel_tilt_deg": 9.14679765701294,
+        "att_full_mae_deg": 8.541043925864725,
+        "att_full_roll_rmse": 7.625782931321172,
+        "att_full_pitch_rmse": 7.003420643322413,
+        "outage_5s_end_deg": 8.550315010286688,
+        "outage_10s_end_deg": 8.499739409865374
+      },
+      "joint_6dof_tcn": {
+        "gyro_mae": 0.1425890401005745,
+        "accel_mae": 1.3782278299331665,
+        "accel_tilt_deg": 9.012879371643066,
+        "att_full_mae_deg": 12.614069018578919,
+        "att_full_roll_rmse": 9.887937323119143,
+        "att_full_pitch_rmse": 12.297024069222811,
+        "outage_5s_end_deg": 13.100582380453023,
+        "outage_10s_end_deg": 13.15075185578674
+      },
+      "decoupled_euc_tcn": {
+        "gyro_mae": 0.06839322485029697,
+        "accel_mae": 1.314869225025177,
+        "accel_tilt_deg": 8.782462120056152,
+        "att_full_mae_deg": 9.557175052642013,
+        "att_full_roll_rmse": 8.289874164110138,
+        "att_full_pitch_rmse": 7.5547271351207375,
+        "outage_5s_end_deg": 9.584922028164739,
+        "outage_10s_end_deg": 9.63648631875585
+      },
+      "phys_dual_stream_mlp": {
+        "gyro_mae": 0.06839322485029697,
+        "accel_mae": 1.557840347290039,
+        "accel_tilt_deg": 8.979699611663818,
+        "att_full_mae_deg": 9.529594257489215,
+        "att_full_roll_rmse": 8.439329677528775,
+        "att_full_pitch_rmse": 7.353716409345477,
+        "outage_5s_end_deg": 9.620288548395703,
+        "outage_10s_end_deg": 9.66174456922024
+      },
+      "phys_dual_stream_tcn": {
+        "gyro_mae": 0.06839322485029697,
+        "accel_mae": 1.5067365765571594,
+        "accel_tilt_deg": 8.58097791671753,
+        "att_full_mae_deg": 9.339332644169005,
+        "att_full_roll_rmse": 7.95126953378688,
+        "att_full_pitch_rmse": 7.776765794375057,
+        "outage_5s_end_deg": 9.408759537862544,
+        "outage_10s_end_deg": 9.481416436888928
+      },
+      "_ref_no_imu_hold_5s": 7.876796658355655,
+      "_ref_no_imu_hold_10s": 8.347959896895928,
+      "_ref_flow_dr_full_deg": 37.73513684232112,
+      "_ref_flow_dr_5s_deg": 22.763551458259094,
+      "_ref_flow_dr_10s_deg": 28.171898068050638
+    },
+    "all_folds_mean": {
+      "train_mean": {
+        "gyro_mae": 0.3390236675739288,
+        "accel_mae": 1.1060983538627625,
+        "accel_tilt_deg": 7.865193557739258,
+        "att_full_mae_deg": 10.979787654642102,
+        "att_full_roll_rmse": 10.84960425665007,
+        "att_full_pitch_rmse": 8.336332108739658,
+        "outage_5s_end_deg": 11.619058185716144,
+        "outage_10s_end_deg": 12.135438233087513
+      },
+      "flow32r_mlp_euc": {
+        "gyro_mae": 0.08028091564774513,
+        "accel_mae": 0.8157003998756409,
+        "accel_tilt_deg": 6.022756147384643,
+        "att_full_mae_deg": 6.0306935532805985,
+        "att_full_roll_rmse": 5.501902454606443,
+        "att_full_pitch_rmse": 5.286131956433303,
+        "outage_5s_end_deg": 6.247168584715034,
+        "outage_10s_end_deg": 6.241667593071137
+      },
+      "flow32r_tcn_euc": {
+        "gyro_mae": 0.07727771773934364,
+        "accel_mae": 0.7457005977630615,
+        "accel_tilt_deg": 5.3624560832977295,
+        "att_full_mae_deg": 5.495326726777693,
+        "att_full_roll_rmse": 4.959015437585019,
+        "att_full_pitch_rmse": 4.693429058398761,
+        "outage_5s_end_deg": 5.728265839874829,
+        "outage_10s_end_deg": 5.706745444679468
+      },
+      "flow32r_tcn_phys": {
+        "gyro_mae": 0.07727771773934364,
+        "accel_mae": 0.7551716923713684,
+        "accel_tilt_deg": 5.3904054164886475,
+        "att_full_mae_deg": 5.558630736919346,
+        "att_full_roll_rmse": 5.113338190260066,
+        "att_full_pitch_rmse": 4.719862957945613,
+        "outage_5s_end_deg": 5.793227072773872,
+        "outage_10s_end_deg": 5.789396114210367
+      },
+      "puffin_only_euc": {
+        "gyro_mae": 0.24041644036769866,
+        "accel_mae": 1.1036625623703002,
+        "accel_tilt_deg": 6.401814699172974,
+        "att_full_mae_deg": 7.232796861183251,
+        "att_full_roll_rmse": 7.514109598757878,
+        "att_full_pitch_rmse": 6.017202723098217,
+        "outage_5s_end_deg": 7.7287677486341355,
+        "outage_10s_end_deg": 7.922938679547228
+      },
+      "puffin_only_phys": {
+        "gyro_mae": 0.24041644036769866,
+        "accel_mae": 1.200581157207489,
+        "accel_tilt_deg": 6.415101528167725,
+        "att_full_mae_deg": 7.326923584800888,
+        "att_full_roll_rmse": 7.660248716714092,
+        "att_full_pitch_rmse": 5.871914222319762,
+        "outage_5s_end_deg": 7.808377718519985,
+        "outage_10s_end_deg": 7.9231882134214136
+      },
+      "joint_6dof_tcn": {
+        "gyro_mae": 0.13624046444892884,
+        "accel_mae": 0.9740590453147888,
+        "accel_tilt_deg": 5.847078418731689,
+        "att_full_mae_deg": 8.114910659748515,
+        "att_full_roll_rmse": 6.358397221370032,
+        "att_full_pitch_rmse": 8.242916714007734,
+        "outage_5s_end_deg": 8.74323113227453,
+        "outage_10s_end_deg": 8.725910173765453
+      },
+      "decoupled_euc_tcn": {
+        "gyro_mae": 0.08028091564774513,
+        "accel_mae": 0.958950936794281,
+        "accel_tilt_deg": 5.7984460353851315,
+        "att_full_mae_deg": 6.350100758990879,
+        "att_full_roll_rmse": 5.725800631955741,
+        "att_full_pitch_rmse": 5.519452906556087,
+        "outage_5s_end_deg": 6.621990876679066,
+        "outage_10s_end_deg": 6.627220683361662
+      },
+      "phys_dual_stream_mlp": {
+        "gyro_mae": 0.08028091564774513,
+        "accel_mae": 1.0936525464057922,
+        "accel_tilt_deg": 6.234248161315918,
+        "att_full_mae_deg": 6.713505055031152,
+        "att_full_roll_rmse": 5.908092015610158,
+        "att_full_pitch_rmse": 5.546698191100203,
+        "outage_5s_end_deg": 7.0315855362292154,
+        "outage_10s_end_deg": 7.023810846001217
+      },
+      "phys_dual_stream_tcn": {
+        "gyro_mae": 0.08028091564774513,
+        "accel_mae": 1.0313177466392518,
+        "accel_tilt_deg": 5.699649715423584,
+        "att_full_mae_deg": 6.329917273294174,
+        "att_full_roll_rmse": 5.589828437379888,
+        "att_full_pitch_rmse": 5.65958573358039,
+        "outage_5s_end_deg": 6.608655594148553,
+        "outage_10s_end_deg": 6.629360956683378
+      },
+      "_ref_no_imu_hold_5s": 11.893838344023484,
+      "_ref_no_imu_hold_10s": 11.542897875125234,
+      "_ref_flow_dr_full_deg": 27.883967584347477,
+      "_ref_flow_dr_5s_deg": 24.180007524413558,
+      "_ref_flow_dr_10s_deg": 26.667457105604704
+    }
+  },
+  "folds": [
+    {
+      "fold": "Indoor_LOSO_test_indoor_3",
+      "train_seqs": [
+        "indoor_6",
+        "indoor_9"
+      ],
+      "test_seq": "indoor_3",
+      "test_domain": "indoor",
+      "n_train": 3168,
+      "n_val": 748,
+      "n_test": 2550,
+      "models": {
+        "train_mean": {
+          "gyro": {
+            "mae": 0.3825332224369049,
+            "rmse": 0.5834410786628723,
+            "axis_mae": [
+              0.42850610613822937,
+              0.25190579891204834,
+              0.4671882688999176
+            ]
+          },
+          "accel": {
+            "mae": 0.9771379232406616,
+            "rmse": 1.5349392890930176,
+            "axis_mae": [
+              0.7619197368621826,
+              0.6546673774719238,
+              1.5148264169692993
+            ],
+            "tilt_mean_deg": 5.987642288208008,
+            "tilt_median_deg": 4.798609733581543,
+            "tilt_p90_deg": 11.170442581176758
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 10.129266404182488,
+            "tilt_geodesic_rmse_deg": 12.56076747353238,
+            "tilt_geodesic_p90_deg": 20.847806352675683,
+            "roll_rmse_deg": 10.961391139855207,
+            "pitch_rmse_deg": 6.171585043880607,
+            "roll_mae_deg": 8.163336688098152,
+            "pitch_mae_deg": 4.81587322442859
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 60,
+            "during_tilt_mae_deg": 9.780751417597969,
+            "end_tilt_mae_deg": 10.646384787240674,
+            "end_tilt_p90_deg": 20.903124570037885,
+            "during_roll_rmse_deg": 9.865023532825843,
+            "during_pitch_rmse_deg": 5.14568973178957
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 57,
+            "during_tilt_mae_deg": 10.35406814321655,
+            "end_tilt_mae_deg": 10.870119888874818,
+            "end_tilt_p90_deg": 20.21182271337769,
+            "during_roll_rmse_deg": 10.44190973847811,
+            "during_pitch_rmse_deg": 5.679398886279793
+          }
+        },
+        "flow32r_mlp_euc": {
+          "gyro": {
+            "mae": 0.06781069934368134,
+            "rmse": 0.1173158511519432,
+            "axis_mae": [
+              0.05846301466226578,
+              0.061779916286468506,
+              0.08318917453289032
+            ]
+          },
+          "accel": {
+            "mae": 0.6631166338920593,
+            "rmse": 1.3127161264419556,
+            "axis_mae": [
+              0.39789873361587524,
+              0.5039656162261963,
+              1.0874844789505005
+            ],
+            "tilt_mean_deg": 3.994051694869995,
+            "tilt_median_deg": 2.8195629119873047,
+            "tilt_p90_deg": 8.2838321685791
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 2.48256667606484,
+            "tilt_geodesic_rmse_deg": 3.0702414485497536,
+            "tilt_geodesic_p90_deg": 5.0674709596303495,
+            "roll_rmse_deg": 2.1883533031691655,
+            "pitch_rmse_deg": 2.159886560620668,
+            "roll_mae_deg": 1.564780735035413,
+            "pitch_mae_deg": 1.6302595117889016
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 60,
+            "during_tilt_mae_deg": 2.3564323654764334,
+            "end_tilt_mae_deg": 2.617216209588539,
+            "end_tilt_p90_deg": 5.234802105577248,
+            "during_roll_rmse_deg": 1.842142429852225,
+            "during_pitch_rmse_deg": 1.864902803266713
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 57,
+            "during_tilt_mae_deg": 2.488708414397718,
+            "end_tilt_mae_deg": 2.573155756650961,
+            "end_tilt_p90_deg": 5.316478459094026,
+            "during_roll_rmse_deg": 2.016630662537,
+            "during_pitch_rmse_deg": 1.9826744822279263
+          }
+        },
+        "flow32r_tcn_euc": {
+          "gyro": {
+            "mae": 0.0652950331568718,
+            "rmse": 0.11868607252836227,
+            "axis_mae": [
+              0.052063461393117905,
+              0.0583784393966198,
+              0.08544330298900604
+            ]
+          },
+          "accel": {
+            "mae": 0.6212645769119263,
+            "rmse": 1.2714285850524902,
+            "axis_mae": [
+              0.3799886107444763,
+              0.4220516085624695,
+              1.0617525577545166
+            ],
+            "tilt_mean_deg": 3.456261396408081,
+            "tilt_median_deg": 2.440598964691162,
+            "tilt_p90_deg": 7.010783147811887
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 2.547158086100496,
+            "tilt_geodesic_rmse_deg": 3.274746107958121,
+            "tilt_geodesic_p90_deg": 5.339962763434648,
+            "roll_rmse_deg": 2.2022302777810068,
+            "pitch_rmse_deg": 2.4302427351463924,
+            "roll_mae_deg": 1.5244103178604484,
+            "pitch_mae_deg": 1.7206701970039613
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 60,
+            "during_tilt_mae_deg": 2.4438130552315505,
+            "end_tilt_mae_deg": 2.5908490358204848,
+            "end_tilt_p90_deg": 4.621106654216591,
+            "during_roll_rmse_deg": 1.8262247527332336,
+            "during_pitch_rmse_deg": 2.01156086841944
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 57,
+            "during_tilt_mae_deg": 2.632886297792469,
+            "end_tilt_mae_deg": 2.936789977511119,
+            "end_tilt_p90_deg": 5.748183814769997,
+            "during_roll_rmse_deg": 2.0357619118676187,
+            "during_pitch_rmse_deg": 2.236081374323427
+          }
+        },
+        "flow32r_tcn_phys": {
+          "gyro": {
+            "mae": 0.0652950331568718,
+            "rmse": 0.11868607252836227,
+            "axis_mae": [
+              0.052063461393117905,
+              0.0583784393966198,
+              0.08544330298900604
+            ]
+          },
+          "accel": {
+            "mae": 0.6276172995567322,
+            "rmse": 1.3188315629959106,
+            "axis_mae": [
+              0.3597210943698883,
+              0.40923330187797546,
+              1.1138986349105835
+            ],
+            "tilt_mean_deg": 3.4504010677337646,
+            "tilt_median_deg": 2.441561222076416,
+            "tilt_p90_deg": 7.11746425628662
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 2.4565887417956835,
+            "tilt_geodesic_rmse_deg": 3.1808222253351106,
+            "tilt_geodesic_p90_deg": 5.383123836553774,
+            "roll_rmse_deg": 2.0523128139176734,
+            "pitch_rmse_deg": 2.435955383245744,
+            "roll_mae_deg": 1.429679411825199,
+            "pitch_mae_deg": 1.6933667631164266
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 60,
+            "during_tilt_mae_deg": 2.365576106239727,
+            "end_tilt_mae_deg": 2.5576629707477223,
+            "end_tilt_p90_deg": 4.763381062975439,
+            "during_roll_rmse_deg": 1.7341945828674912,
+            "during_pitch_rmse_deg": 1.9837699020445665
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 57,
+            "during_tilt_mae_deg": 2.5496619261747955,
+            "end_tilt_mae_deg": 2.7940855611856925,
+            "end_tilt_p90_deg": 5.714695990125237,
+            "during_roll_rmse_deg": 1.9277147738142595,
+            "during_pitch_rmse_deg": 2.228211169974094
+          }
+        },
+        "puffin_only_euc": {
+          "gyro": {
+            "mae": 0.24089384078979492,
+            "rmse": 0.3813874423503876,
+            "axis_mae": [
+              0.23297782242298126,
+              0.1694480925798416,
+              0.3202555179595947
+            ]
+          },
+          "accel": {
+            "mae": 0.7080346345901489,
+            "rmse": 1.3976383209228516,
+            "axis_mae": [
+              0.38732847571372986,
+              0.4730289578437805,
+              1.2637447118759155
+            ],
+            "tilt_mean_deg": 3.694239377975464,
+            "tilt_median_deg": 2.6491122245788574,
+            "tilt_p90_deg": 7.42514042854309
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 4.2290059450088044,
+            "tilt_geodesic_rmse_deg": 5.60686909777099,
+            "tilt_geodesic_p90_deg": 9.376055254064696,
+            "roll_rmse_deg": 4.691537150257453,
+            "pitch_rmse_deg": 3.1014882618181723,
+            "roll_mae_deg": 3.1109853616989613,
+            "pitch_mae_deg": 2.243146730275104
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 60,
+            "during_tilt_mae_deg": 4.081693598142062,
+            "end_tilt_mae_deg": 4.725145187042595,
+            "end_tilt_p90_deg": 10.527131400057478,
+            "during_roll_rmse_deg": 3.8268893651183222,
+            "during_pitch_rmse_deg": 2.650958309328324
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 57,
+            "during_tilt_mae_deg": 4.371851491657442,
+            "end_tilt_mae_deg": 4.509443910397293,
+            "end_tilt_p90_deg": 8.715945556168705,
+            "during_roll_rmse_deg": 4.24869125713626,
+            "during_pitch_rmse_deg": 3.011360572365991
+          }
+        },
+        "puffin_only_phys": {
+          "gyro": {
+            "mae": 0.24089384078979492,
+            "rmse": 0.3813874423503876,
+            "axis_mae": [
+              0.23297782242298126,
+              0.1694480925798416,
+              0.3202555179595947
+            ]
+          },
+          "accel": {
+            "mae": 0.6904114484786987,
+            "rmse": 1.3231121301651,
+            "axis_mae": [
+              0.45301246643066406,
+              0.4965829849243164,
+              1.1216375827789307
+            ],
+            "tilt_mean_deg": 4.078980445861816,
+            "tilt_median_deg": 2.962698459625244,
+            "tilt_p90_deg": 8.057099628448483
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 4.609725478780648,
+            "tilt_geodesic_rmse_deg": 5.836941811123518,
+            "tilt_geodesic_p90_deg": 9.640085768964477,
+            "roll_rmse_deg": 4.671825138921789,
+            "pitch_rmse_deg": 3.5257807092422073,
+            "roll_mae_deg": 3.0550788795193906,
+            "pitch_mae_deg": 2.7886608273576123
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 60,
+            "during_tilt_mae_deg": 4.408363012059704,
+            "end_tilt_mae_deg": 5.105849510819821,
+            "end_tilt_p90_deg": 11.369443940075705,
+            "during_roll_rmse_deg": 3.810711109124725,
+            "during_pitch_rmse_deg": 3.0783897485609684
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 57,
+            "during_tilt_mae_deg": 4.733150340898535,
+            "end_tilt_mae_deg": 4.747966111597731,
+            "end_tilt_p90_deg": 8.76750999134995,
+            "during_roll_rmse_deg": 4.257019532800959,
+            "during_pitch_rmse_deg": 3.4244296507896843
+          }
+        },
+        "joint_6dof_tcn": {
+          "gyro": {
+            "mae": 0.13092881441116333,
+            "rmse": 0.22937381267547607,
+            "axis_mae": [
+              0.13903550803661346,
+              0.08707965165376663,
+              0.1666715145111084
+            ]
+          },
+          "accel": {
+            "mae": 0.639928936958313,
+            "rmse": 1.3719388246536255,
+            "axis_mae": [
+              0.38030514121055603,
+              0.3845031261444092,
+              1.1549793481826782
+            ],
+            "tilt_mean_deg": 3.3302841186523438,
+            "tilt_median_deg": 2.4543540477752686,
+            "tilt_p90_deg": 6.811356353759762
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 4.770677087377739,
+            "tilt_geodesic_rmse_deg": 6.37842639662696,
+            "tilt_geodesic_p90_deg": 10.444035394596547,
+            "roll_rmse_deg": 2.6017862586088873,
+            "pitch_rmse_deg": 5.8340984457190475,
+            "roll_mae_deg": 1.7757678844297302,
+            "pitch_mae_deg": 4.164137536047386
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 60,
+            "during_tilt_mae_deg": 4.653295411685128,
+            "end_tilt_mae_deg": 5.227845220375126,
+            "end_tilt_p90_deg": 9.706625959725129,
+            "during_roll_rmse_deg": 2.4025138103678785,
+            "during_pitch_rmse_deg": 4.743282828920608
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 57,
+            "during_tilt_mae_deg": 5.083418074001379,
+            "end_tilt_mae_deg": 5.273350027436457,
+            "end_tilt_p90_deg": 11.037271042518448,
+            "during_roll_rmse_deg": 2.5770710645819808,
+            "during_pitch_rmse_deg": 5.3947823458353
+          }
+        },
+        "decoupled_euc_tcn": {
+          "gyro": {
+            "mae": 0.06781069934368134,
+            "rmse": 0.1173158511519432,
+            "axis_mae": [
+              0.05846301466226578,
+              0.061779916286468506,
+              0.08318917453289032
+            ]
+          },
+          "accel": {
+            "mae": 0.7335228323936462,
+            "rmse": 1.4425325393676758,
+            "axis_mae": [
+              0.4960247576236725,
+              0.4587218463420868,
+              1.245822787284851
+            ],
+            "tilt_mean_deg": 3.8726577758789062,
+            "tilt_median_deg": 2.8484349250793457,
+            "tilt_p90_deg": 8.0605221748352
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 3.0536561887513267,
+            "tilt_geodesic_rmse_deg": 3.912736547547639,
+            "tilt_geodesic_p90_deg": 6.401604995080787,
+            "roll_rmse_deg": 2.696147652253079,
+            "pitch_rmse_deg": 2.8467451915041773,
+            "roll_mae_deg": 1.8391806038333978,
+            "pitch_mae_deg": 2.0953405576713484
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 60,
+            "during_tilt_mae_deg": 2.919959559411886,
+            "end_tilt_mae_deg": 3.3444365960642037,
+            "end_tilt_p90_deg": 6.963602386761955,
+            "during_roll_rmse_deg": 2.175495723039272,
+            "during_pitch_rmse_deg": 2.4377228544489777
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 57,
+            "during_tilt_mae_deg": 3.148627350340081,
+            "end_tilt_mae_deg": 3.328212902412994,
+            "end_tilt_p90_deg": 6.120601331437361,
+            "during_roll_rmse_deg": 2.427410691274129,
+            "during_pitch_rmse_deg": 2.70554274956542
+          }
+        },
+        "phys_dual_stream_mlp": {
+          "gyro": {
+            "mae": 0.06781069934368134,
+            "rmse": 0.1173158511519432,
+            "axis_mae": [
+              0.05846301466226578,
+              0.061779916286468506,
+              0.08318917453289032
+            ]
+          },
+          "accel": {
+            "mae": 0.7017916440963745,
+            "rmse": 1.3605314493179321,
+            "axis_mae": [
+              0.393576443195343,
+              0.5034623146057129,
+              1.208336591720581
+            ],
+            "tilt_mean_deg": 3.8631744384765625,
+            "tilt_median_deg": 2.820430278778076,
+            "tilt_p90_deg": 7.48218879699707
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 2.905188767358337,
+            "tilt_geodesic_rmse_deg": 3.565180483470967,
+            "tilt_geodesic_p90_deg": 5.478425233688088,
+            "roll_rmse_deg": 2.676977861127064,
+            "pitch_rmse_deg": 2.3652086884257884,
+            "roll_mae_deg": 1.926052275302367,
+            "pitch_mae_deg": 1.7691530263790771
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 60,
+            "during_tilt_mae_deg": 2.7469221955547822,
+            "end_tilt_mae_deg": 3.172982475088618,
+            "end_tilt_p90_deg": 5.712342961093073,
+            "during_roll_rmse_deg": 2.1755425953329377,
+            "during_pitch_rmse_deg": 2.1122424404661597
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 57,
+            "during_tilt_mae_deg": 2.933123111326677,
+            "end_tilt_mae_deg": 3.1597481219577204,
+            "end_tilt_p90_deg": 5.4896082679398255,
+            "during_roll_rmse_deg": 2.3869723478989138,
+            "during_pitch_rmse_deg": 2.312077188466762
+          }
+        },
+        "phys_dual_stream_tcn": {
+          "gyro": {
+            "mae": 0.06781069934368134,
+            "rmse": 0.1173158511519432,
+            "axis_mae": [
+              0.05846301466226578,
+              0.061779916286468506,
+              0.08318917453289032
+            ]
+          },
+          "accel": {
+            "mae": 0.6796841025352478,
+            "rmse": 1.3953821659088135,
+            "axis_mae": [
+              0.39104411005973816,
+              0.4216727912425995,
+              1.2263344526290894
+            ],
+            "tilt_mean_deg": 3.4569756984710693,
+            "tilt_median_deg": 2.442763090133667,
+            "tilt_p90_deg": 7.1166702747344965
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 2.7171093843022107,
+            "tilt_geodesic_rmse_deg": 3.467753369892211,
+            "tilt_geodesic_p90_deg": 5.466920059598803,
+            "roll_rmse_deg": 2.4356505060163154,
+            "pitch_rmse_deg": 2.4778296447287746,
+            "roll_mae_deg": 1.6141595571119716,
+            "pitch_mae_deg": 1.864396446879286
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 60,
+            "during_tilt_mae_deg": 2.596392592577919,
+            "end_tilt_mae_deg": 2.9346882383736768,
+            "end_tilt_p90_deg": 5.95417519805113,
+            "during_roll_rmse_deg": 1.9581355615632818,
+            "during_pitch_rmse_deg": 2.1470829025538425
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 57,
+            "during_tilt_mae_deg": 2.7924779132887623,
+            "end_tilt_mae_deg": 2.963935790354994,
+            "end_tilt_p90_deg": 5.422425740587005,
+            "during_roll_rmse_deg": 2.1684721243860143,
+            "during_pitch_rmse_deg": 2.359034288383205
+          }
+        }
+      },
+      "reference_ablations": {
+        "no_imu_hold_5s": {
+          "outage_sec": 5.0,
+          "n_windows": 60,
+          "during_tilt_mae_deg": 11.130776582580827,
+          "end_tilt_mae_deg": 12.488476953876557,
+          "end_tilt_p90_deg": 28.991005338905673,
+          "during_roll_rmse_deg": 12.111343960159898,
+          "during_pitch_rmse_deg": 4.005037434388055
+        },
+        "no_imu_hold_10s": {
+          "outage_sec": 10.0,
+          "n_windows": 57,
+          "during_tilt_mae_deg": 12.22131022901626,
+          "end_tilt_mae_deg": 13.799442535294286,
+          "end_tilt_p90_deg": 28.216019401866134,
+          "during_roll_rmse_deg": 13.536152237584657,
+          "during_pitch_rmse_deg": 4.412159390381689
+        },
+        "flow_gyro_open_loop_full": {
+          "tilt_geodesic_mae_deg": 20.524521133988188,
+          "tilt_geodesic_rmse_deg": 25.49689708827679,
+          "tilt_geodesic_p90_deg": 43.66722370082002,
+          "roll_rmse_deg": 16.14318779451916,
+          "pitch_rmse_deg": 20.22094220387558,
+          "roll_mae_deg": 12.139401588050863,
+          "pitch_mae_deg": 14.08197934809579
+        },
+        "flow_gyro_open_loop_5s": {
+          "outage_sec": 5.0,
+          "n_windows": 60,
+          "during_tilt_mae_deg": 16.551691639004755,
+          "end_tilt_mae_deg": 18.801995552693317,
+          "end_tilt_p90_deg": 41.275447191588405,
+          "during_roll_rmse_deg": 9.829807179787593,
+          "during_pitch_rmse_deg": 15.664686039799221
+        },
+        "flow_gyro_open_loop_10s": {
+          "outage_sec": 10.0,
+          "n_windows": 57,
+          "during_tilt_mae_deg": 16.77971942579416,
+          "end_tilt_mae_deg": 23.234343066658226,
+          "end_tilt_p90_deg": 47.75621204911005,
+          "during_roll_rmse_deg": 10.887527021359402,
+          "during_pitch_rmse_deg": 15.59903503794276
+        }
+      }
+    },
+    {
+      "fold": "Indoor_LOSO_test_indoor_6",
+      "train_seqs": [
+        "indoor_3",
+        "indoor_9"
+      ],
+      "test_seq": "indoor_6",
+      "test_domain": "indoor",
+      "n_train": 3633,
+      "n_val": 864,
+      "n_test": 1969,
+      "models": {
+        "train_mean": {
+          "gyro": {
+            "mae": 0.46487995982170105,
+            "rmse": 0.7284066081047058,
+            "axis_mae": [
+              0.5867619514465332,
+              0.3199290633201599,
+              0.4879489243030548
+            ]
+          },
+          "accel": {
+            "mae": 1.4682798385620117,
+            "rmse": 2.592367649078369,
+            "axis_mae": [
+              1.0389578342437744,
+              0.9195219874382019,
+              2.4463624954223633
+            ],
+            "tilt_mean_deg": 7.6648030281066895,
+            "tilt_median_deg": 6.178664684295654,
+            "tilt_p90_deg": 14.112628746032716
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 12.943988258016264,
+            "tilt_geodesic_rmse_deg": 18.206289420048098,
+            "tilt_geodesic_p90_deg": 32.431556925656245,
+            "roll_rmse_deg": 15.377216533322144,
+            "pitch_rmse_deg": 10.004288480032091,
+            "roll_mae_deg": 9.891521421132884,
+            "pitch_mae_deg": 7.016709079513256
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 46,
+            "during_tilt_mae_deg": 12.59038836677991,
+            "end_tilt_mae_deg": 15.161113121747949,
+            "end_tilt_p90_deg": 42.50633719321142,
+            "during_roll_rmse_deg": 12.600203657474731,
+            "during_pitch_rmse_deg": 8.006717311704586
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 43,
+            "during_tilt_mae_deg": 13.279365578971833,
+            "end_tilt_mae_deg": 15.932586848355252,
+            "end_tilt_p90_deg": 38.4887257298598,
+            "during_roll_rmse_deg": 13.287738919382162,
+            "during_pitch_rmse_deg": 8.815602144010763
+          }
+        },
+        "flow32r_mlp_euc": {
+          "gyro": {
+            "mae": 0.12189056724309921,
+            "rmse": 0.2625148296356201,
+            "axis_mae": [
+              0.10623446851968765,
+              0.12330202758312225,
+              0.13613516092300415
+            ]
+          },
+          "accel": {
+            "mae": 1.0812640190124512,
+            "rmse": 2.2266457080841064,
+            "axis_mae": [
+              0.5683791041374207,
+              0.7413651347160339,
+              1.9340482950210571
+            ],
+            "tilt_mean_deg": 5.324190139770508,
+            "tilt_median_deg": 3.7376928329467773,
+            "tilt_p90_deg": 11.296570205688479
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 5.751936976935829,
+            "tilt_geodesic_rmse_deg": 8.042687798592212,
+            "tilt_geodesic_p90_deg": 13.448501612175631,
+            "roll_rmse_deg": 4.603968854601449,
+            "pitch_rmse_deg": 6.637748440580894,
+            "roll_mae_deg": 3.0182167622497267,
+            "pitch_mae_deg": 4.315178656744246
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 46,
+            "during_tilt_mae_deg": 5.34329167065345,
+            "end_tilt_mae_deg": 6.44345987590909,
+            "end_tilt_p90_deg": 12.846577725800145,
+            "during_roll_rmse_deg": 3.411363367665248,
+            "during_pitch_rmse_deg": 4.8284637755833595
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 43,
+            "during_tilt_mae_deg": 5.922657110454179,
+            "end_tilt_mae_deg": 6.236819427567209,
+            "end_tilt_p90_deg": 13.928668934975327,
+            "during_roll_rmse_deg": 3.930160154303639,
+            "during_pitch_rmse_deg": 5.416864138018572
+          }
+        },
+        "flow32r_tcn_euc": {
+          "gyro": {
+            "mae": 0.11103614419698715,
+            "rmse": 0.2352563589811325,
+            "axis_mae": [
+              0.10115495324134827,
+              0.11771408468484879,
+              0.11423932760953903
+            ]
+          },
+          "accel": {
+            "mae": 0.9251143932342529,
+            "rmse": 2.026858329772949,
+            "axis_mae": [
+              0.4990170896053314,
+              0.5918318033218384,
+              1.684493899345398
+            ],
+            "tilt_mean_deg": 4.434152603149414,
+            "tilt_median_deg": 3.3218369483947754,
+            "tilt_p90_deg": 8.474249458312988
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 4.666279806446338,
+            "tilt_geodesic_rmse_deg": 6.893044705542835,
+            "tilt_geodesic_p90_deg": 11.899077812532898,
+            "roll_rmse_deg": 3.5437199530678556,
+            "pitch_rmse_deg": 5.953871191092783,
+            "roll_mae_deg": 2.276689733429904,
+            "pitch_mae_deg": 3.6729250596458267
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 46,
+            "during_tilt_mae_deg": 4.361559081496474,
+            "end_tilt_mae_deg": 5.326478886507848,
+            "end_tilt_p90_deg": 11.282837962304482,
+            "during_roll_rmse_deg": 2.7601100589914536,
+            "during_pitch_rmse_deg": 4.271465070917372
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 43,
+            "during_tilt_mae_deg": 4.757710022821991,
+            "end_tilt_mae_deg": 5.3725109055242095,
+            "end_tilt_p90_deg": 11.7150831602361,
+            "during_roll_rmse_deg": 3.070116479301133,
+            "during_pitch_rmse_deg": 4.784023162533819
+          }
+        },
+        "flow32r_tcn_phys": {
+          "gyro": {
+            "mae": 0.11103614419698715,
+            "rmse": 0.2352563589811325,
+            "axis_mae": [
+              0.10115495324134827,
+              0.11771408468484879,
+              0.11423932760953903
+            ]
+          },
+          "accel": {
+            "mae": 0.8913801312446594,
+            "rmse": 1.9918752908706665,
+            "axis_mae": [
+              0.46252182126045227,
+              0.5748268365859985,
+              1.636790156364441
+            ],
+            "tilt_mean_deg": 4.198692798614502,
+            "tilt_median_deg": 2.959822654724121,
+            "tilt_p90_deg": 8.026988792419436
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 4.7938801672659865,
+            "tilt_geodesic_rmse_deg": 6.995925637983892,
+            "tilt_geodesic_p90_deg": 12.174588281277966,
+            "roll_rmse_deg": 3.7439919768238363,
+            "pitch_rmse_deg": 5.954690648088091,
+            "roll_mae_deg": 2.4453605004844867,
+            "pitch_mae_deg": 3.7181051723332543
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 46,
+            "during_tilt_mae_deg": 4.477680815874782,
+            "end_tilt_mae_deg": 5.401247547764629,
+            "end_tilt_p90_deg": 11.416418461304609,
+            "during_roll_rmse_deg": 2.870730088492234,
+            "during_pitch_rmse_deg": 4.319618985206927
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 43,
+            "during_tilt_mae_deg": 4.890299136197619,
+            "end_tilt_mae_deg": 5.488363779798312,
+            "end_tilt_p90_deg": 12.208651586167877,
+            "during_roll_rmse_deg": 3.2176875236951905,
+            "during_pitch_rmse_deg": 4.803516472087036
+          }
+        },
+        "puffin_only_euc": {
+          "gyro": {
+            "mae": 0.29129257798194885,
+            "rmse": 0.49274781346321106,
+            "axis_mae": [
+              0.34173575043678284,
+              0.20799583196640015,
+              0.3241461515426636
+            ]
+          },
+          "accel": {
+            "mae": 1.0052220821380615,
+            "rmse": 2.0780491828918457,
+            "axis_mae": [
+              0.6596809029579163,
+              0.6161290407180786,
+              1.7398558855056763
+            ],
+            "tilt_mean_deg": 5.129660129547119,
+            "tilt_median_deg": 3.648460626602173,
+            "tilt_p90_deg": 10.310883712768556
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 7.208476503127575,
+            "tilt_geodesic_rmse_deg": 10.515343587659952,
+            "tilt_geodesic_p90_deg": 16.171499278129435,
+            "roll_rmse_deg": 7.627894954713872,
+            "pitch_rmse_deg": 7.368085658403401,
+            "roll_mae_deg": 4.347071992506658,
+            "pitch_mae_deg": 5.133741455348145
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 46,
+            "during_tilt_mae_deg": 6.963488192752471,
+            "end_tilt_mae_deg": 8.863927793302388,
+            "end_tilt_p90_deg": 23.365971836685787,
+            "during_roll_rmse_deg": 5.8344140846731,
+            "during_pitch_rmse_deg": 5.965075954794552
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 43,
+            "during_tilt_mae_deg": 7.358235402702732,
+            "end_tilt_mae_deg": 8.667413048879547,
+            "end_tilt_p90_deg": 17.156045071664362,
+            "during_roll_rmse_deg": 6.117215680105753,
+            "during_pitch_rmse_deg": 6.7414010327643945
+          }
+        },
+        "puffin_only_phys": {
+          "gyro": {
+            "mae": 0.29129257798194885,
+            "rmse": 0.49274781346321106,
+            "axis_mae": [
+              0.34173575043678284,
+              0.20799583196640015,
+              0.3241461515426636
+            ]
+          },
+          "accel": {
+            "mae": 1.0187745094299316,
+            "rmse": 2.128976345062256,
+            "axis_mae": [
+              0.6264635324478149,
+              0.6216140985488892,
+              1.8082458972930908
+            ],
+            "tilt_mean_deg": 4.983916282653809,
+            "tilt_median_deg": 3.561119556427002,
+            "tilt_p90_deg": 9.886997985839844
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 6.918835078368666,
+            "tilt_geodesic_rmse_deg": 10.402200535513623,
+            "tilt_geodesic_p90_deg": 16.321382716519757,
+            "roll_rmse_deg": 7.723764664643426,
+            "pitch_rmse_deg": 7.105390068208081,
+            "roll_mae_deg": 4.513764125189418,
+            "pitch_mae_deg": 4.650547392479406
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 46,
+            "during_tilt_mae_deg": 6.690754971836042,
+            "end_tilt_mae_deg": 8.529327013720147,
+            "end_tilt_p90_deg": 23.558565529590943,
+            "during_roll_rmse_deg": 5.938712870871992,
+            "during_pitch_rmse_deg": 5.5385570738024335
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 43,
+            "during_tilt_mae_deg": 7.017175852457604,
+            "end_tilt_mae_deg": 8.250810567978712,
+            "end_tilt_p90_deg": 17.511743442776137,
+            "during_roll_rmse_deg": 6.18203987901055,
+            "during_pitch_rmse_deg": 6.28616011995329
+          }
+        },
+        "joint_6dof_tcn": {
+          "gyro": {
+            "mae": 0.1567310243844986,
+            "rmse": 0.30127179622650146,
+            "axis_mae": [
+              0.17696066200733185,
+              0.14636145532131195,
+              0.14687098562717438
+            ]
+          },
+          "accel": {
+            "mae": 0.8841999769210815,
+            "rmse": 1.990462064743042,
+            "axis_mae": [
+              0.45864278078079224,
+              0.538160502910614,
+              1.6557953357696533
+            ],
+            "tilt_mean_deg": 4.044759273529053,
+            "tilt_median_deg": 2.7142581939697266,
+            "tilt_p90_deg": 7.967460823059084
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 6.277685179587629,
+            "tilt_geodesic_rmse_deg": 9.087179153566668,
+            "tilt_geodesic_p90_deg": 14.841728837702647,
+            "roll_rmse_deg": 4.634100054850128,
+            "pitch_rmse_deg": 7.860255355306989,
+            "roll_mae_deg": 2.84180586504926,
+            "pitch_mae_deg": 5.274140428324192
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 46,
+            "during_tilt_mae_deg": 5.885890759304851,
+            "end_tilt_mae_deg": 7.839926174395718,
+            "end_tilt_p90_deg": 15.999663427895946,
+            "during_roll_rmse_deg": 3.7551097876368713,
+            "during_pitch_rmse_deg": 5.637241505936531
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 43,
+            "during_tilt_mae_deg": 6.463165869283122,
+            "end_tilt_mae_deg": 7.223382123808088,
+            "end_tilt_p90_deg": 16.524498386557216,
+            "during_roll_rmse_deg": 3.950469495230965,
+            "during_pitch_rmse_deg": 6.511913804291561
+          }
+        },
+        "decoupled_euc_tcn": {
+          "gyro": {
+            "mae": 0.12189056724309921,
+            "rmse": 0.2625148296356201,
+            "axis_mae": [
+              0.10623446851968765,
+              0.12330202758312225,
+              0.13613516092300415
+            ]
+          },
+          "accel": {
+            "mae": 0.868146538734436,
+            "rmse": 1.9618258476257324,
+            "axis_mae": [
+              0.4400550127029419,
+              0.5494567155838013,
+              1.6149284839630127
+            ],
+            "tilt_mean_deg": 4.039515018463135,
+            "tilt_median_deg": 2.759459972381592,
+            "tilt_p90_deg": 7.604052639007569
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 5.884423545738796,
+            "tilt_geodesic_rmse_deg": 8.406911679637329,
+            "tilt_geodesic_p90_deg": 14.075056229055496,
+            "roll_rmse_deg": 4.743684921098442,
+            "pitch_rmse_deg": 6.982044056949991,
+            "roll_mae_deg": 2.987413043979034,
+            "pitch_mae_deg": 4.591233807615543
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 46,
+            "during_tilt_mae_deg": 5.426056256315553,
+            "end_tilt_mae_deg": 6.612151813585305,
+            "end_tilt_p90_deg": 13.091561245108469,
+            "during_roll_rmse_deg": 3.348620526443875,
+            "during_pitch_rmse_deg": 5.0698800128726
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 43,
+            "during_tilt_mae_deg": 6.009189669624995,
+            "end_tilt_mae_deg": 6.479173972558185,
+            "end_tilt_p90_deg": 15.280212505072592,
+            "during_roll_rmse_deg": 3.8610899742052847,
+            "during_pitch_rmse_deg": 5.668586991415455
+          }
+        },
+        "phys_dual_stream_mlp": {
+          "gyro": {
+            "mae": 0.12189056724309921,
+            "rmse": 0.2625148296356201,
+            "axis_mae": [
+              0.10623446851968765,
+              0.12330202758312225,
+              0.13613516092300415
+            ]
+          },
+          "accel": {
+            "mae": 1.006109356880188,
+            "rmse": 2.1052634716033936,
+            "axis_mae": [
+              0.6250629425048828,
+              0.6393193006515503,
+              1.7539469003677368
+            ],
+            "tilt_mean_deg": 5.093826770782471,
+            "tilt_median_deg": 3.566283941268921,
+            "tilt_p90_deg": 10.279642295837402
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 7.097554604592746,
+            "tilt_geodesic_rmse_deg": 9.300864805006006,
+            "tilt_geodesic_p90_deg": 14.98150018061793,
+            "roll_rmse_deg": 4.959719474353334,
+            "pitch_rmse_deg": 7.909133138467873,
+            "roll_mae_deg": 3.1637955362305554,
+            "pitch_mae_deg": 5.796209059453896
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 46,
+            "during_tilt_mae_deg": 6.486953928989827,
+            "end_tilt_mae_deg": 7.875305872400147,
+            "end_tilt_p90_deg": 14.40890167928952,
+            "during_roll_rmse_deg": 3.503154176013818,
+            "during_pitch_rmse_deg": 6.207623535840422
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 43,
+            "during_tilt_mae_deg": 7.227748306329598,
+            "end_tilt_mae_deg": 7.714309035260097,
+            "end_tilt_p90_deg": 15.75865556775424,
+            "during_roll_rmse_deg": 4.0570375647758565,
+            "during_pitch_rmse_deg": 7.020861550213129
+          }
+        },
+        "phys_dual_stream_tcn": {
+          "gyro": {
+            "mae": 0.12189056724309921,
+            "rmse": 0.2625148296356201,
+            "axis_mae": [
+              0.10623446851968765,
+              0.12330202758312225,
+              0.13613516092300415
+            ]
+          },
+          "accel": {
+            "mae": 0.8959070444107056,
+            "rmse": 2.001492738723755,
+            "axis_mae": [
+              0.4684513509273529,
+              0.5423111319541931,
+              1.6769601106643677
+            ],
+            "tilt_mean_deg": 4.1493048667907715,
+            "tilt_median_deg": 2.9480929374694824,
+            "tilt_p90_deg": 8.08976879119873
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 6.1241356799388535,
+            "tilt_geodesic_rmse_deg": 8.705007038468413,
+            "tilt_geodesic_p90_deg": 14.570866115467894,
+            "roll_rmse_deg": 4.75169159631912,
+            "pitch_rmse_deg": 7.333317009936115,
+            "roll_mae_deg": 2.935379773567424,
+            "pitch_mae_deg": 4.879242343121334
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 46,
+            "during_tilt_mae_deg": 5.633866725726882,
+            "end_tilt_mae_deg": 6.921699870831494,
+            "end_tilt_p90_deg": 13.482622179173163,
+            "during_roll_rmse_deg": 3.277775185949529,
+            "during_pitch_rmse_deg": 5.381287455214826
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 43,
+            "during_tilt_mae_deg": 6.265960041043329,
+            "end_tilt_mae_deg": 6.698421727957033,
+            "end_tilt_p90_deg": 15.33865685315848,
+            "during_roll_rmse_deg": 3.8080045832284655,
+            "during_pitch_rmse_deg": 6.067963319148269
+          }
+        }
+      },
+      "reference_ablations": {
+        "no_imu_hold_5s": {
+          "outage_sec": 5.0,
+          "n_windows": 46,
+          "during_tilt_mae_deg": 12.411188216393272,
+          "end_tilt_mae_deg": 17.23473068726063,
+          "end_tilt_p90_deg": 44.97923665476894,
+          "during_roll_rmse_deg": 13.06559057839006,
+          "during_pitch_rmse_deg": 6.450487521659035
+        },
+        "no_imu_hold_10s": {
+          "outage_sec": 10.0,
+          "n_windows": 43,
+          "during_tilt_mae_deg": 13.174812258279141,
+          "end_tilt_mae_deg": 15.1207004699113,
+          "end_tilt_p90_deg": 36.656557066822565,
+          "during_roll_rmse_deg": 14.20461420566685,
+          "during_pitch_rmse_deg": 7.214159883576442
+        },
+        "flow_gyro_open_loop_full": {
+          "tilt_geodesic_mae_deg": 19.3880611760305,
+          "tilt_geodesic_rmse_deg": 28.15425031559187,
+          "tilt_geodesic_p90_deg": 53.48433159351527,
+          "roll_rmse_deg": 20.35999057717929,
+          "pitch_rmse_deg": 21.744773546462824,
+          "roll_mae_deg": 12.252695670683138,
+          "pitch_mae_deg": 13.772443385028573
+        },
+        "flow_gyro_open_loop_5s": {
+          "outage_sec": 5.0,
+          "n_windows": 46,
+          "during_tilt_mae_deg": 23.449149554722567,
+          "end_tilt_mae_deg": 30.98573354644378,
+          "end_tilt_p90_deg": 71.91535496662726,
+          "during_roll_rmse_deg": 24.181168439441272,
+          "during_pitch_rmse_deg": 14.941647941957799
+        },
+        "flow_gyro_open_loop_10s": {
+          "outage_sec": 10.0,
+          "n_windows": 43,
+          "during_tilt_mae_deg": 22.682905723103207,
+          "end_tilt_mae_deg": 24.75314619411795,
+          "end_tilt_p90_deg": 59.55554748539464,
+          "during_roll_rmse_deg": 22.333726404268692,
+          "during_pitch_rmse_deg": 17.406373206768787
+        }
+      }
+    },
+    {
+      "fold": "Indoor_LOSO_test_indoor_9",
+      "train_seqs": [
+        "indoor_3",
+        "indoor_6"
+      ],
+      "test_seq": "indoor_9",
+      "test_domain": "indoor",
+      "n_train": 3555,
+      "n_val": 844,
+      "n_test": 2067,
+      "models": {
+        "train_mean": {
+          "gyro": {
+            "mae": 0.38372865319252014,
+            "rmse": 0.5390224456787109,
+            "axis_mae": [
+              0.38238704204559326,
+              0.2015039622783661,
+              0.567295253276825
+            ]
+          },
+          "accel": {
+            "mae": 0.8614917397499084,
+            "rmse": 1.1360334157943726,
+            "axis_mae": [
+              0.6697629690170288,
+              0.786992609500885,
+              1.127719759941101
+            ],
+            "tilt_mean_deg": 6.193701267242432,
+            "tilt_median_deg": 4.998613357543945,
+            "tilt_p90_deg": 11.48396282196045
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 11.98584867525371,
+            "tilt_geodesic_rmse_deg": 14.866261598090492,
+            "tilt_geodesic_p90_deg": 24.52610831807802,
+            "roll_rmse_deg": 13.299244860285597,
+            "pitch_rmse_deg": 6.725341496924664,
+            "roll_mae_deg": 10.201237487812554,
+            "pitch_mae_deg": 5.048142844534709
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 49,
+            "during_tilt_mae_deg": 10.95538019208524,
+            "end_tilt_mae_deg": 12.112958308760916,
+            "end_tilt_p90_deg": 22.824617752452696,
+            "during_roll_rmse_deg": 10.753999620683766,
+            "during_pitch_rmse_deg": 5.566753855112147
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 45,
+            "during_tilt_mae_deg": 11.974162768064064,
+            "end_tilt_mae_deg": 13.361680519047969,
+            "end_tilt_p90_deg": 27.833122678756528,
+            "during_roll_rmse_deg": 12.117701286640267,
+            "during_pitch_rmse_deg": 6.1077463841721915
+          }
+        },
+        "flow32r_mlp_euc": {
+          "gyro": {
+            "mae": 0.07491686195135117,
+            "rmse": 0.157163605093956,
+            "axis_mae": [
+              0.04373889043927193,
+              0.06330940872430801,
+              0.11770223826169968
+            ]
+          },
+          "accel": {
+            "mae": 0.6075314283370972,
+            "rmse": 0.9075868129730225,
+            "axis_mae": [
+              0.4146411418914795,
+              0.5995497703552246,
+              0.8084034323692322
+            ],
+            "tilt_mean_deg": 4.435135841369629,
+            "tilt_median_deg": 3.4374659061431885,
+            "tilt_p90_deg": 9.964571189880374
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 4.6823888828887235,
+            "tilt_geodesic_rmse_deg": 6.676605236280505,
+            "tilt_geodesic_p90_deg": 12.32538299960668,
+            "roll_rmse_deg": 5.937230240844831,
+            "pitch_rmse_deg": 3.1372658838500977,
+            "roll_mae_deg": 3.8919624691350494,
+            "pitch_mae_deg": 2.169362032895579
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 49,
+            "during_tilt_mae_deg": 4.182428619959245,
+            "end_tilt_mae_deg": 5.072812450002373,
+            "end_tilt_p90_deg": 12.655523356038968,
+            "during_roll_rmse_deg": 4.066512278641866,
+            "during_pitch_rmse_deg": 2.509556444528023
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 45,
+            "during_tilt_mae_deg": 4.777482574882549,
+            "end_tilt_mae_deg": 5.138151285375311,
+            "end_tilt_p90_deg": 12.432139930206956,
+            "during_roll_rmse_deg": 5.183548872658387,
+            "during_pitch_rmse_deg": 2.8674480107884937
+          }
+        },
+        "flow32r_tcn_euc": {
+          "gyro": {
+            "mae": 0.07690559327602386,
+            "rmse": 0.1746673732995987,
+            "axis_mae": [
+              0.04205615445971489,
+              0.05868818610906601,
+              0.12997253239154816
+            ]
+          },
+          "accel": {
+            "mae": 0.5406803488731384,
+            "rmse": 0.8427507877349854,
+            "axis_mae": [
+              0.3799861967563629,
+              0.42248883843421936,
+              0.819566547870636
+            ],
+            "tilt_mean_deg": 3.380563735961914,
+            "tilt_median_deg": 2.7023324966430664,
+            "tilt_p90_deg": 7.295910835266119
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 3.2421799362232733,
+            "tilt_geodesic_rmse_deg": 4.4183176109137,
+            "tilt_geodesic_p90_deg": 7.4438488811474235,
+            "roll_rmse_deg": 3.8303571062248603,
+            "pitch_rmse_deg": 2.2790882278770757,
+            "roll_mae_deg": 2.493140249587965,
+            "pitch_mae_deg": 1.589729613083001
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 49,
+            "during_tilt_mae_deg": 3.006934125437588,
+            "end_tilt_mae_deg": 3.6104351553402334,
+            "end_tilt_p90_deg": 7.588242296248013,
+            "during_roll_rmse_deg": 2.785248957851217,
+            "during_pitch_rmse_deg": 1.89056206096363
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 45,
+            "during_tilt_mae_deg": 3.3295518838267064,
+            "end_tilt_mae_deg": 3.432741028657815,
+            "end_tilt_p90_deg": 7.444878567862551,
+            "during_roll_rmse_deg": 3.384565937895593,
+            "during_pitch_rmse_deg": 2.0587464472184576
+          }
+        },
+        "flow32r_tcn_phys": {
+          "gyro": {
+            "mae": 0.07690559327602386,
+            "rmse": 0.1746673732995987,
+            "axis_mae": [
+              0.04205615445971489,
+              0.05868818610906601,
+              0.12997253239154816
+            ]
+          },
+          "accel": {
+            "mae": 0.5793242454528809,
+            "rmse": 0.8965441584587097,
+            "axis_mae": [
+              0.3849492371082306,
+              0.5126163959503174,
+              0.8404073715209961
+            ],
+            "tilt_mean_deg": 3.7682557106018066,
+            "tilt_median_deg": 2.9433083534240723,
+            "tilt_p90_deg": 8.218835258483887
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 3.494016478655589,
+            "tilt_geodesic_rmse_deg": 4.874845600448704,
+            "tilt_geodesic_p90_deg": 8.203270571584365,
+            "roll_rmse_deg": 4.388361543116565,
+            "pitch_rmse_deg": 2.2133806607309823,
+            "roll_mae_deg": 2.911420288046787,
+            "pitch_mae_deg": 1.472325087948889
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 49,
+            "during_tilt_mae_deg": 3.2062908770503817,
+            "end_tilt_mae_deg": 3.8308986883934932,
+            "end_tilt_p90_deg": 8.982255817899656,
+            "during_roll_rmse_deg": 3.1858902948547323,
+            "during_pitch_rmse_deg": 1.7925591169265207
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 45,
+            "during_tilt_mae_deg": 3.5687027748082754,
+            "end_tilt_mae_deg": 3.785609764969573,
+            "end_tilt_p90_deg": 8.742092765426545,
+            "during_roll_rmse_deg": 3.9452591941314856,
+            "during_pitch_rmse_deg": 1.9448517052457248
+          }
+        },
+        "puffin_only_euc": {
+          "gyro": {
+            "mae": 0.292976438999176,
+            "rmse": 0.4916907250881195,
+            "axis_mae": [
+              0.28092068433761597,
+              0.13675403594970703,
+              0.46125438809394836
+            ]
+          },
+          "accel": {
+            "mae": 0.6371499300003052,
+            "rmse": 0.9058302044868469,
+            "axis_mae": [
+              0.4238116443157196,
+              0.6169455051422119,
+              0.8706916570663452
+            ],
+            "tilt_mean_deg": 4.501893043518066,
+            "tilt_median_deg": 3.438490867614746,
+            "tilt_p90_deg": 8.981822204589847
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 7.725703340808136,
+            "tilt_geodesic_rmse_deg": 11.663762354909492,
+            "tilt_geodesic_p90_deg": 18.060717229796293,
+            "roll_rmse_deg": 10.750488437354077,
+            "pitch_rmse_deg": 4.604898192419128,
+            "roll_mae_deg": 6.217753828782494,
+            "pitch_mae_deg": 3.313334173616975
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 49,
+            "during_tilt_mae_deg": 7.1387478768266295,
+            "end_tilt_mae_deg": 8.114526090632388,
+            "end_tilt_p90_deg": 22.525605923120533,
+            "during_roll_rmse_deg": 7.3207204288915335,
+            "during_pitch_rmse_deg": 3.8059872142327706
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 45,
+            "during_tilt_mae_deg": 7.962853530283464,
+            "end_tilt_mae_deg": 9.529350822078161,
+            "end_tilt_p90_deg": 18.596821373806034,
+            "during_roll_rmse_deg": 8.955927802108388,
+            "during_pitch_rmse_deg": 4.250935576604467
+          }
+        },
+        "puffin_only_phys": {
+          "gyro": {
+            "mae": 0.292976438999176,
+            "rmse": 0.4916907250881195,
+            "axis_mae": [
+              0.28092068433761597,
+              0.13675403594970703,
+              0.46125438809394836
+            ]
+          },
+          "accel": {
+            "mae": 0.7015600800514221,
+            "rmse": 0.9666147828102112,
+            "axis_mae": [
+              0.4960419535636902,
+              0.6037151217460632,
+              1.00492262840271
+            ],
+            "tilt_mean_deg": 4.719015598297119,
+            "tilt_median_deg": 3.7698779106140137,
+            "tilt_p90_deg": 9.09850482940674
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 8.023969515125676,
+            "tilt_geodesic_rmse_deg": 11.619660695861437,
+            "tilt_geodesic_p90_deg": 17.61432093218839,
+            "roll_rmse_deg": 10.654087917362903,
+            "pitch_rmse_deg": 4.721559047503694,
+            "roll_mae_deg": 6.1840708865529255,
+            "pitch_mae_deg": 3.7691749780406294
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 49,
+            "during_tilt_mae_deg": 7.381908236559124,
+            "end_tilt_mae_deg": 8.306082047486576,
+            "end_tilt_p90_deg": 22.228018035965647,
+            "during_roll_rmse_deg": 7.31516336692529,
+            "during_pitch_rmse_deg": 4.11453813440681
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 45,
+            "during_tilt_mae_deg": 8.242542921002382,
+            "end_tilt_mae_deg": 9.617685567799878,
+            "end_tilt_p90_deg": 18.51949964259728,
+            "during_roll_rmse_deg": 8.931627457382959,
+            "during_pitch_rmse_deg": 4.531845899279861
+          }
+        },
+        "joint_6dof_tcn": {
+          "gyro": {
+            "mae": 0.10836440324783325,
+            "rmse": 0.21752455830574036,
+            "axis_mae": [
+              0.07407554239034653,
+              0.06271886080503464,
+              0.1882990151643753
+            ]
+          },
+          "accel": {
+            "mae": 0.5897106528282166,
+            "rmse": 0.8798450231552124,
+            "axis_mae": [
+              0.41362136602401733,
+              0.4832168519496918,
+              0.8722932934761047
+            ],
+            "tilt_mean_deg": 3.834589958190918,
+            "tilt_median_deg": 3.1125667095184326,
+            "tilt_p90_deg": 8.107183837890625
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 4.298052994619372,
+            "tilt_geodesic_rmse_deg": 5.5807595853319985,
+            "tilt_geodesic_p90_deg": 9.38380460280812,
+            "roll_rmse_deg": 4.780225147152853,
+            "pitch_rmse_deg": 2.926181630567012,
+            "roll_mae_deg": 3.1602420365173094,
+            "pitch_mae_deg": 2.158547815562468
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 49,
+            "during_tilt_mae_deg": 3.88795697264236,
+            "end_tilt_mae_deg": 4.447219505695763,
+            "end_tilt_p90_deg": 9.543998156478217,
+            "during_roll_rmse_deg": 3.4266961757212813,
+            "during_pitch_rmse_deg": 2.4403073570032765
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 45,
+            "during_tilt_mae_deg": 4.286011065825992,
+            "end_tilt_mae_deg": 4.831315006009239,
+            "end_tilt_p90_deg": 8.780148006128002,
+            "during_roll_rmse_deg": 4.157688993230512,
+            "during_pitch_rmse_deg": 2.631027252800045
+          }
+        },
+        "decoupled_euc_tcn": {
+          "gyro": {
+            "mae": 0.07491686195135117,
+            "rmse": 0.157163605093956,
+            "axis_mae": [
+              0.04373889043927193,
+              0.06330940872430801,
+              0.11770223826169968
+            ]
+          },
+          "accel": {
+            "mae": 0.5633468627929688,
+            "rmse": 0.8495744466781616,
+            "axis_mae": [
+              0.3739382326602936,
+              0.46171802282333374,
+              0.8543840646743774
+            ],
+            "tilt_mean_deg": 3.5151331424713135,
+            "tilt_median_deg": 2.8386940956115723,
+            "tilt_p90_deg": 7.162979698181155
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 3.698073955180248,
+            "tilt_geodesic_rmse_deg": 5.288634488410216,
+            "tilt_geodesic_p90_deg": 9.819923250962288,
+            "roll_rmse_deg": 4.609422258206907,
+            "pitch_rmse_deg": 2.6590210140847885,
+            "roll_mae_deg": 2.929635919067937,
+            "pitch_mae_deg": 1.846274427791814
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 49,
+            "during_tilt_mae_deg": 3.344958429163663,
+            "end_tilt_mae_deg": 3.9835219174163394,
+            "end_tilt_p90_deg": 9.917844286967908,
+            "during_roll_rmse_deg": 3.131379687455565,
+            "during_pitch_rmse_deg": 2.1991827564124904
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 45,
+            "during_tilt_mae_deg": 3.7361410955691623,
+            "end_tilt_mae_deg": 4.05574390432543,
+            "end_tilt_p90_deg": 9.939041074497503,
+            "during_roll_rmse_deg": 3.884990510731595,
+            "during_pitch_rmse_deg": 2.3792983985623106
+          }
+        },
+        "phys_dual_stream_mlp": {
+          "gyro": {
+            "mae": 0.07491686195135117,
+            "rmse": 0.157163605093956,
+            "axis_mae": [
+              0.04373889043927193,
+              0.06330940872430801,
+              0.11770223826169968
+            ]
+          },
+          "accel": {
+            "mae": 0.6446810364723206,
+            "rmse": 0.9074395895004272,
+            "axis_mae": [
+              0.43638959527015686,
+              0.5569427013397217,
+              0.9407102465629578
+            ],
+            "tilt_mean_deg": 4.25484037399292,
+            "tilt_median_deg": 3.3086087703704834,
+            "tilt_p90_deg": 8.368905830383301
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 4.505593388226241,
+            "tilt_geodesic_rmse_deg": 5.6966037950069195,
+            "tilt_geodesic_p90_deg": 9.33266459308158,
+            "roll_rmse_deg": 5.0251033875128455,
+            "pitch_rmse_deg": 2.7517163099164046,
+            "roll_mae_deg": 3.7289835066773604,
+            "pitch_mae_deg": 2.016092350707153
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 49,
+            "during_tilt_mae_deg": 4.0281325084136315,
+            "end_tilt_mae_deg": 4.869062236865911,
+            "end_tilt_p90_deg": 9.545308731264335,
+            "during_roll_rmse_deg": 3.8378001187741013,
+            "during_pitch_rmse_deg": 2.304792018004159
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 45,
+            "during_tilt_mae_deg": 4.602711782207586,
+            "end_tilt_mae_deg": 4.9215079343477885,
+            "end_tilt_p90_deg": 9.413249083577359,
+            "during_roll_rmse_deg": 4.749488395034135,
+            "during_pitch_rmse_deg": 2.5468296176164213
+          }
+        },
+        "phys_dual_stream_tcn": {
+          "gyro": {
+            "mae": 0.07491686195135117,
+            "rmse": 0.157163605093956,
+            "axis_mae": [
+              0.04373889043927193,
+              0.06330940872430801,
+              0.11770223826169968
+            ]
+          },
+          "accel": {
+            "mae": 0.5675244331359863,
+            "rmse": 0.82159423828125,
+            "axis_mae": [
+              0.40196338295936584,
+              0.472309947013855,
+              0.8283006548881531
+            ],
+            "tilt_mean_deg": 3.7300121784210205,
+            "tilt_median_deg": 2.927436113357544,
+            "tilt_p90_deg": 7.556333923339844
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 4.129676013891794,
+            "tilt_geodesic_rmse_deg": 5.644060435793007,
+            "tilt_geodesic_p90_deg": 10.463512168880559,
+            "roll_rmse_deg": 4.85926101699024,
+            "pitch_rmse_deg": 2.9332504244869484,
+            "roll_mae_deg": 3.260709447985418,
+            "pitch_mae_deg": 2.0838227238222595
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 49,
+            "during_tilt_mae_deg": 3.6877817454443744,
+            "end_tilt_mae_deg": 4.369370785812508,
+            "end_tilt_p90_deg": 10.445810050334149,
+            "during_roll_rmse_deg": 3.420264670003673,
+            "during_pitch_rmse_deg": 2.378127118577832
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 45,
+            "during_tilt_mae_deg": 4.170787090228918,
+            "end_tilt_mae_deg": 4.521614391327007,
+            "end_tilt_p90_deg": 11.059767820319854,
+            "during_roll_rmse_deg": 4.289842128729944,
+            "during_pitch_rmse_deg": 2.6589263181835743
+          }
+        }
+      },
+      "reference_ablations": {
+        "no_imu_hold_5s": {
+          "outage_sec": 5.0,
+          "n_windows": 49,
+          "during_tilt_mae_deg": 10.861477262064364,
+          "end_tilt_mae_deg": 13.992390762268927,
+          "end_tilt_p90_deg": 29.262682412297856,
+          "during_roll_rmse_deg": 11.353805601485004,
+          "during_pitch_rmse_deg": 4.315389731582868
+        },
+        "no_imu_hold_10s": {
+          "outage_sec": 10.0,
+          "n_windows": 45,
+          "during_tilt_mae_deg": 11.885506378313396,
+          "end_tilt_mae_deg": 12.098426576628723,
+          "end_tilt_p90_deg": 25.45484967552054,
+          "during_roll_rmse_deg": 12.816636295655407,
+          "during_pitch_rmse_deg": 4.9993279638356
+        },
+        "flow_gyro_open_loop_full": {
+          "tilt_geodesic_mae_deg": 24.03698192707646,
+          "tilt_geodesic_rmse_deg": 32.73377932990077,
+          "tilt_geodesic_p90_deg": 60.167456693146256,
+          "roll_rmse_deg": 25.3895264694659,
+          "pitch_rmse_deg": 23.954974145895097,
+          "roll_mae_deg": 16.878039221367406,
+          "pitch_mae_deg": 15.780247690251569
+        },
+        "flow_gyro_open_loop_5s": {
+          "outage_sec": 5.0,
+          "n_windows": 49,
+          "during_tilt_mae_deg": 18.88654900436272,
+          "end_tilt_mae_deg": 25.585205606412515,
+          "end_tilt_p90_deg": 64.11900592939996,
+          "during_roll_rmse_deg": 17.447706592285037,
+          "during_pitch_rmse_deg": 11.676911376862837
+        },
+        "flow_gyro_open_loop_10s": {
+          "outage_sec": 10.0,
+          "n_windows": 45,
+          "during_tilt_mae_deg": 23.654490913870006,
+          "end_tilt_mae_deg": 29.006000131146084,
+          "end_tilt_p90_deg": 62.62683365896687,
+          "during_roll_rmse_deg": 21.92794100132238,
+          "during_pitch_rmse_deg": 15.23064929698207
+        }
+      }
+    },
+    {
+      "fold": "CrossScene_Indoor_to_outdoor_1",
+      "train_seqs": [
+        "indoor_3",
+        "indoor_6",
+        "indoor_9"
+      ],
+      "test_seq": "outdoor_1",
+      "test_domain": "outdoor",
+      "n_train": 5178,
+      "n_val": 1228,
+      "n_test": 2389,
+      "models": {
+        "train_mean": {
+          "gyro": {
+            "mae": 0.22744688391685486,
+            "rmse": 0.3021833598613739,
+            "axis_mae": [
+              0.19817541539669037,
+              0.15163131058216095,
+              0.33253422379493713
+            ]
+          },
+          "accel": {
+            "mae": 1.023276686668396,
+            "rmse": 1.4632725715637207,
+            "axis_mae": [
+              0.6932492256164551,
+              1.2639212608337402,
+              1.1126619577407837
+            ],
+            "tilt_mean_deg": 9.097661018371582,
+            "tilt_median_deg": 8.305696487426758,
+            "tilt_p90_deg": 15.178255462646494
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 9.61870364315878,
+            "tilt_geodesic_rmse_deg": 10.90393249786669,
+            "tilt_geodesic_p90_deg": 16.45959603624398,
+            "roll_rmse_deg": 7.275749179280001,
+            "pitch_rmse_deg": 8.139861824231502,
+            "roll_mae_deg": 5.623668739703948,
+            "pitch_mae_deg": 7.169685422712213
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 56,
+            "during_tilt_mae_deg": 8.433247165940184,
+            "end_tilt_mae_deg": 10.076343389916518,
+            "end_tilt_p90_deg": 17.655957540707732,
+            "during_roll_rmse_deg": 5.550941717841066,
+            "during_pitch_rmse_deg": 6.847717298393856
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 53,
+            "during_tilt_mae_deg": 9.275756111806926,
+            "end_tilt_mae_deg": 9.977335876755799,
+            "end_tilt_p90_deg": 16.42877413382047,
+            "during_roll_rmse_deg": 6.233940846748676,
+            "during_pitch_rmse_deg": 7.7008670287511025
+          }
+        },
+        "flow32r_mlp_euc": {
+          "gyro": {
+            "mae": 0.06159793213009834,
+            "rmse": 0.10780087113380432,
+            "axis_mae": [
+              0.049911465495824814,
+              0.05236135795712471,
+              0.08252094686031342
+            ]
+          },
+          "accel": {
+            "mae": 0.7597166895866394,
+            "rmse": 1.2663744688034058,
+            "axis_mae": [
+              0.6132475733757019,
+              0.9695416688919067,
+              0.6963602304458618
+            ],
+            "tilt_mean_deg": 7.422493934631348,
+            "tilt_median_deg": 6.24764347076416,
+            "tilt_p90_deg": 13.632349014282228
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 8.11601901985354,
+            "tilt_geodesic_rmse_deg": 9.448283254952605,
+            "tilt_geodesic_p90_deg": 14.423566191432089,
+            "roll_rmse_deg": 8.114457467750551,
+            "pitch_rmse_deg": 4.887078669673808,
+            "roll_mae_deg": 6.479631173707156,
+            "pitch_mae_deg": 3.770305221237737
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 56,
+            "during_tilt_mae_deg": 7.061878079148459,
+            "end_tilt_mae_deg": 8.099211842888788,
+            "end_tilt_p90_deg": 14.046896883107985,
+            "during_roll_rmse_deg": 5.99816630278213,
+            "during_pitch_rmse_deg": 3.87307914571748
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 53,
+            "during_tilt_mae_deg": 7.7624100582663536,
+            "end_tilt_mae_deg": 8.018742944657259,
+            "end_tilt_p90_deg": 11.662328488892022,
+            "during_roll_rmse_deg": 6.70718908023796,
+            "during_pitch_rmse_deg": 4.372944947069153
+          }
+        },
+        "flow32r_tcn_euc": {
+          "gyro": {
+            "mae": 0.06195927783846855,
+            "rmse": 0.10432366281747818,
+            "axis_mae": [
+              0.0651690885424614,
+              0.047292258590459824,
+              0.07341641187667847
+            ]
+          },
+          "accel": {
+            "mae": 0.7373508810997009,
+            "rmse": 1.220714807510376,
+            "axis_mae": [
+              0.5877281427383423,
+              0.9334604144096375,
+              0.6908648610115051
+            ],
+            "tilt_mean_deg": 7.0976057052612305,
+            "tilt_median_deg": 5.662715911865234,
+            "tilt_p90_deg": 13.265041732788095
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 8.192904136663184,
+            "tilt_geodesic_rmse_deg": 9.479717207168369,
+            "tilt_geodesic_p90_deg": 13.889238828854614,
+            "roll_rmse_deg": 8.52396848462827,
+            "pitch_rmse_deg": 4.212339486830143,
+            "roll_mae_deg": 7.0462016928237645,
+            "pitch_mae_deg": 3.176169223670051
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 56,
+            "during_tilt_mae_deg": 7.142814524302267,
+            "end_tilt_mae_deg": 8.233923704715396,
+            "end_tilt_p90_deg": 13.36905030947629,
+            "during_roll_rmse_deg": 6.487084079796822,
+            "during_pitch_rmse_deg": 3.3042300985978166
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 53,
+            "during_tilt_mae_deg": 7.865108210381974,
+            "end_tilt_mae_deg": 7.975271231400157,
+            "end_tilt_p90_deg": 12.470695579083948,
+            "during_roll_rmse_deg": 7.283897161771531,
+            "during_pitch_rmse_deg": 3.701252163850842
+          }
+        },
+        "flow32r_tcn_phys": {
+          "gyro": {
+            "mae": 0.06195927783846855,
+            "rmse": 0.10432366281747818,
+            "axis_mae": [
+              0.0651690885424614,
+              0.047292258590459824,
+              0.07341641187667847
+            ]
+          },
+          "accel": {
+            "mae": 0.7716131210327148,
+            "rmse": 1.2718273401260376,
+            "axis_mae": [
+              0.5932236313819885,
+              0.9532516002655029,
+              0.7683663368225098
+            ],
+            "tilt_mean_deg": 7.216729164123535,
+            "tilt_median_deg": 5.655962944030762,
+            "tilt_p90_deg": 15.206849288940477
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 8.182392722798825,
+            "tilt_geodesic_rmse_deg": 9.713081460340822,
+            "tilt_geodesic_p90_deg": 14.667278933586056,
+            "roll_rmse_deg": 8.709692385157888,
+            "pitch_rmse_deg": 4.363492964261309,
+            "roll_mae_deg": 6.974322263104708,
+            "pitch_mae_deg": 3.260801004929218
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 56,
+            "during_tilt_mae_deg": 7.127327732615858,
+            "end_tilt_mae_deg": 8.25101585723872,
+            "end_tilt_p90_deg": 14.210183751854654,
+            "during_roll_rmse_deg": 6.417776751231922,
+            "during_pitch_rmse_deg": 3.385357400027854
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 53,
+            "during_tilt_mae_deg": 7.858514297473809,
+            "end_tilt_mae_deg": 7.955373239310842,
+            "end_tilt_p90_deg": 13.178159638166044,
+            "during_roll_rmse_deg": 7.247452173991495,
+            "during_pitch_rmse_deg": 3.8047651409105927
+          }
+        },
+        "puffin_only_euc": {
+          "gyro": {
+            "mae": 0.1844741851091385,
+            "rmse": 0.27307915687561035,
+            "axis_mae": [
+              0.16544963419437408,
+              0.10381793230772018,
+              0.2841549217700958
+            ]
+          },
+          "accel": {
+            "mae": 1.3780571222305298,
+            "rmse": 1.9270740747451782,
+            "axis_mae": [
+              0.7132912278175354,
+              1.1321191787719727,
+              2.2887613773345947
+            ],
+            "tilt_mean_deg": 8.37459659576416,
+            "tilt_median_deg": 6.970012664794922,
+            "tilt_p90_deg": 15.222691345214857
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 7.6757285120487975,
+            "tilt_geodesic_rmse_deg": 9.267510682219354,
+            "tilt_geodesic_p90_deg": 14.720587986736541,
+            "roll_rmse_deg": 7.486029535958879,
+            "pitch_rmse_deg": 5.501818931462146,
+            "roll_mae_deg": 5.606553416893325,
+            "pitch_mae_deg": 4.299404365216688
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 56,
+            "during_tilt_mae_deg": 6.765904247442781,
+            "end_tilt_mae_deg": 7.833131547796875,
+            "end_tilt_p90_deg": 14.131547923811763,
+            "during_roll_rmse_deg": 5.388996329786991,
+            "during_pitch_rmse_deg": 4.245754288002197
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 53,
+            "during_tilt_mae_deg": 7.390346334382398,
+            "end_tilt_mae_deg": 7.520854639157897,
+            "end_tilt_p90_deg": 13.129969113836596,
+            "during_roll_rmse_deg": 5.955026942093773,
+            "during_pitch_rmse_deg": 4.9138524997882564
+          }
+        },
+        "puffin_only_phys": {
+          "gyro": {
+            "mae": 0.1844741851091385,
+            "rmse": 0.27307915687561035,
+            "axis_mae": [
+              0.16544963419437408,
+              0.10381793230772018,
+              0.2841549217700958
+            ]
+          },
+          "accel": {
+            "mae": 1.5896615982055664,
+            "rmse": 2.2462596893310547,
+            "axis_mae": [
+              0.6829058527946472,
+              1.1858845949172974,
+              2.9001927375793457
+            ],
+            "tilt_mean_deg": 8.23184585571289,
+            "tilt_median_deg": 7.216130256652832,
+            "tilt_p90_deg": 14.52138690948491
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 7.91206410380233,
+            "tilt_geodesic_rmse_deg": 9.301429246719241,
+            "tilt_geodesic_p90_deg": 14.196733690220823,
+            "roll_rmse_deg": 7.787011064067486,
+            "pitch_rmse_deg": 5.127895942757519,
+            "roll_mae_deg": 6.469712240768264,
+            "pitch_mae_deg": 3.8263359491956037
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 56,
+            "during_tilt_mae_deg": 6.904739120790183,
+            "end_tilt_mae_deg": 8.13045641945349,
+            "end_tilt_p90_deg": 13.86513630888695,
+            "during_roll_rmse_deg": 6.0746784168138275,
+            "during_pitch_rmse_deg": 3.886164149088016
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 53,
+            "during_tilt_mae_deg": 7.498646401889062,
+            "end_tilt_mae_deg": 7.793688718173026,
+            "end_tilt_p90_deg": 12.683962164138137,
+            "during_roll_rmse_deg": 6.683342966316462,
+            "during_pitch_rmse_deg": 4.492235511376729
+          }
+        },
+        "joint_6dof_tcn": {
+          "gyro": {
+            "mae": 0.12934771180152893,
+            "rmse": 0.20611439645290375,
+            "axis_mae": [
+              0.07534384727478027,
+              0.08114755898714066,
+              0.231551855802536
+            ]
+          },
+          "accel": {
+            "mae": 1.257482886314392,
+            "rmse": 1.9136723279953003,
+            "axis_mae": [
+              0.750959038734436,
+              0.9988367557525635,
+              2.0226552486419678
+            ],
+            "tilt_mean_deg": 8.499049186706543,
+            "tilt_median_deg": 7.702272415161133,
+            "tilt_p90_deg": 16.081827163696296
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 11.41703368930958,
+            "tilt_geodesic_rmse_deg": 13.61688387470369,
+            "tilt_geodesic_p90_deg": 19.929157813590287,
+            "roll_rmse_deg": 10.793330744211433,
+            "pitch_rmse_deg": 8.3573507180411,
+            "roll_mae_deg": 8.386972919802709,
+            "pitch_mae_deg": 6.488105666934061
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 56,
+            "during_tilt_mae_deg": 10.07001954065158,
+            "end_tilt_mae_deg": 11.789451516790914,
+            "end_tilt_p90_deg": 20.742585334024504,
+            "during_roll_rmse_deg": 8.092844473341987,
+            "during_pitch_rmse_deg": 6.262325487327741
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 53,
+            "during_tilt_mae_deg": 11.143107126007127,
+            "end_tilt_mae_deg": 11.69761324614852,
+            "end_tilt_p90_deg": 19.22269673929451,
+            "during_roll_rmse_deg": 9.12405663496405,
+            "during_pitch_rmse_deg": 7.182381759258384
+          }
+        },
+        "decoupled_euc_tcn": {
+          "gyro": {
+            "mae": 0.06159793213009834,
+            "rmse": 0.10780087113380432,
+            "axis_mae": [
+              0.049911465495824814,
+              0.05236135795712471,
+              0.08252094686031342
+            ]
+          },
+          "accel": {
+            "mae": 1.1910536289215088,
+            "rmse": 1.8487915992736816,
+            "axis_mae": [
+              0.6000900268554688,
+              1.0161974430084229,
+              1.956872820854187
+            ],
+            "tilt_mean_deg": 8.126358985900879,
+            "tilt_median_deg": 7.0969672203063965,
+            "tilt_p90_deg": 16.006340026855483
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 9.024252621298814,
+            "tilt_geodesic_rmse_deg": 10.466194926283281,
+            "tilt_geodesic_p90_deg": 15.892143455543334,
+            "roll_rmse_deg": 9.196284036301776,
+            "pitch_rmse_deg": 5.05745707294138,
+            "roll_mae_deg": 7.356817262425361,
+            "pitch_mae_deg": 3.7699789302176234
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 56,
+            "during_tilt_mae_deg": 7.877869017800511,
+            "end_tilt_mae_deg": 9.083550077311738,
+            "end_tilt_p90_deg": 15.446737334508434,
+            "during_roll_rmse_deg": 6.776777566758079,
+            "during_pitch_rmse_deg": 3.9640894294964384
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 53,
+            "during_tilt_mae_deg": 8.706356657752103,
+            "end_tilt_mae_deg": 8.941058473795794,
+            "end_tilt_p90_deg": 14.375853654283674,
+            "during_roll_rmse_deg": 7.636743006896741,
+            "during_pitch_rmse_deg": 4.534084961331855
+          }
+        },
+        "phys_dual_stream_mlp": {
+          "gyro": {
+            "mae": 0.06159793213009834,
+            "rmse": 0.10780087113380432,
+            "axis_mae": [
+              0.049911465495824814,
+              0.05236135795712471,
+              0.08252094686031342
+            ]
+          },
+          "accel": {
+            "mae": 1.3758468627929688,
+            "rmse": 2.0369179248809814,
+            "axis_mae": [
+              0.6245467066764832,
+              1.0716564655303955,
+              2.4313385486602783
+            ],
+            "tilt_mean_deg": 8.126731872558594,
+            "tilt_median_deg": 6.765903472900391,
+            "tilt_p90_deg": 15.385414123535181
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 8.857547516663985,
+            "tilt_geodesic_rmse_deg": 10.402558087561275,
+            "tilt_geodesic_p90_deg": 15.542325004028907,
+            "roll_rmse_deg": 9.343334286176882,
+            "pitch_rmse_deg": 4.656920638126399,
+            "roll_mae_deg": 7.390575036978982,
+            "pitch_mae_deg": 3.4818596830468715
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 56,
+            "during_tilt_mae_deg": 7.744672027743488,
+            "end_tilt_mae_deg": 8.966290359898242,
+            "end_tilt_p90_deg": 14.927443926113476,
+            "during_roll_rmse_deg": 6.862978594252261,
+            "during_pitch_rmse_deg": 3.745188519176852
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 53,
+            "during_tilt_mae_deg": 8.58835242955002,
+            "end_tilt_mae_deg": 8.872569580821262,
+            "end_tilt_p90_deg": 13.660126085884457,
+            "during_roll_rmse_deg": 7.792605443150997,
+            "during_pitch_rmse_deg": 4.2485271828238265
+          }
+        },
+        "phys_dual_stream_tcn": {
+          "gyro": {
+            "mae": 0.06159793213009834,
+            "rmse": 0.10780087113380432,
+            "axis_mae": [
+              0.049911465495824814,
+              0.05236135795712471,
+              0.08252094686031342
+            ]
+          },
+          "accel": {
+            "mae": 1.4252727031707764,
+            "rmse": 2.1704530715942383,
+            "axis_mae": [
+              0.6385113000869751,
+              1.0026057958602905,
+              2.6346967220306396
+            ],
+            "tilt_mean_deg": 8.055601119995117,
+            "tilt_median_deg": 7.079365253448486,
+            "tilt_p90_deg": 16.10330467224123
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 8.89758720556489,
+            "tilt_geodesic_rmse_deg": 10.422154212126005,
+            "tilt_geodesic_p90_deg": 15.948008607051248,
+            "roll_rmse_deg": 8.926797707875973,
+            "pitch_rmse_deg": 5.4325284247645715,
+            "roll_mae_deg": 6.949150604827799,
+            "pitch_mae_deg": 4.2467595602058354
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 56,
+            "during_tilt_mae_deg": 7.762402643666967,
+            "end_tilt_mae_deg": 9.023951766442144,
+            "end_tilt_p90_deg": 15.852647114781583,
+            "during_roll_rmse_deg": 6.430881357268005,
+            "during_pitch_rmse_deg": 4.359019966224276
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 53,
+            "during_tilt_mae_deg": 8.580619862090325,
+            "end_tilt_mae_deg": 8.871301762361991,
+            "end_tilt_p90_deg": 14.26159224856693,
+            "during_roll_rmse_deg": 7.299641874004804,
+            "during_pitch_rmse_deg": 4.922910831191632
+          }
+        }
+      },
+      "reference_ablations": {
+        "no_imu_hold_5s": {
+          "outage_sec": 5.0,
+          "n_windows": 56,
+          "during_tilt_mae_deg": 5.171194798217221,
+          "end_tilt_mae_deg": 7.326412708327534,
+          "end_tilt_p90_deg": 14.491003184368388,
+          "during_roll_rmse_deg": 4.676440938288727,
+          "during_pitch_rmse_deg": 3.274715167982414
+        },
+        "no_imu_hold_10s": {
+          "outage_sec": 10.0,
+          "n_windows": 53,
+          "during_tilt_mae_deg": 6.586850469366517,
+          "end_tilt_mae_deg": 8.11529787579435,
+          "end_tilt_p90_deg": 16.597427625358893,
+          "during_roll_rmse_deg": 6.019714352826306,
+          "during_pitch_rmse_deg": 4.34545581704523
+        },
+        "flow_gyro_open_loop_full": {
+          "tilt_geodesic_mae_deg": 19.998332658530156,
+          "tilt_geodesic_rmse_deg": 22.856270595479717,
+          "tilt_geodesic_p90_deg": 35.86595420125151,
+          "roll_rmse_deg": 14.77231234357183,
+          "pitch_rmse_deg": 17.94874452855384,
+          "roll_mae_deg": 12.194231410871092,
+          "pitch_mae_deg": 14.364800401331202
+        },
+        "flow_gyro_open_loop_5s": {
+          "outage_sec": 5.0,
+          "n_windows": 56,
+          "during_tilt_mae_deg": 13.67675296134233,
+          "end_tilt_mae_deg": 22.51519698438249,
+          "end_tilt_p90_deg": 45.35138379664338,
+          "during_roll_rmse_deg": 12.133413869142801,
+          "during_pitch_rmse_deg": 8.696608378413183
+        },
+        "flow_gyro_open_loop_10s": {
+          "outage_sec": 10.0,
+          "n_windows": 53,
+          "during_tilt_mae_deg": 18.78691496821157,
+          "end_tilt_mae_deg": 23.039728243092956,
+          "end_tilt_p90_deg": 40.94326887640583,
+          "during_roll_rmse_deg": 14.681852054345704,
+          "during_pitch_rmse_deg": 14.339328774843922
+        }
+      }
+    },
+    {
+      "fold": "CrossScene_Indoor_to_outdoor_5",
+      "train_seqs": [
+        "indoor_3",
+        "indoor_6",
+        "indoor_9"
+      ],
+      "test_seq": "outdoor_5",
+      "test_domain": "outdoor",
+      "n_train": 5178,
+      "n_val": 1228,
+      "n_test": 2456,
+      "models": {
+        "train_mean": {
+          "gyro": {
+            "mae": 0.2365296185016632,
+            "rmse": 0.329133540391922,
+            "axis_mae": [
+              0.22019170224666595,
+              0.18692253530025482,
+              0.3024749159812927
+            ]
+          },
+          "accel": {
+            "mae": 1.2003055810928345,
+            "rmse": 1.6677666902542114,
+            "axis_mae": [
+              1.0506274700164795,
+              1.1741392612457275,
+              1.376149296760559
+            ],
+            "tilt_mean_deg": 10.382160186767578,
+            "tilt_median_deg": 8.512415885925293,
+            "tilt_p90_deg": 18.138875007629395
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 10.221131292599274,
+            "tilt_geodesic_rmse_deg": 12.896407677560713,
+            "tilt_geodesic_p90_deg": 22.507523496421644,
+            "roll_rmse_deg": 7.334419570507398,
+            "pitch_rmse_deg": 10.640583698629422,
+            "roll_mae_deg": 5.158514203704581,
+            "pitch_mae_deg": 8.151189121884487
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 58,
+            "during_tilt_mae_deg": 9.054848202449834,
+            "end_tilt_mae_deg": 10.098491320914663,
+            "end_tilt_p90_deg": 20.4996818626886,
+            "during_roll_rmse_deg": 5.413347228932335,
+            "during_pitch_rmse_deg": 8.040687423333457
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 55,
+            "during_tilt_mae_deg": 10.018937075810454,
+            "end_tilt_mae_deg": 10.535468032403728,
+            "end_tilt_p90_deg": 21.512383170332807,
+            "during_roll_rmse_deg": 6.031238341140257,
+            "during_pitch_rmse_deg": 9.16022005557893
+          }
+        },
+        "flow32r_mlp_euc": {
+          "gyro": {
+            "mae": 0.0751885175704956,
+            "rmse": 0.15120847523212433,
+            "axis_mae": [
+              0.06494765728712082,
+              0.07458356767892838,
+              0.08603422343730927
+            ]
+          },
+          "accel": {
+            "mae": 0.9668732285499573,
+            "rmse": 1.5557234287261963,
+            "axis_mae": [
+              0.899501621723175,
+              0.9645604491233826,
+              1.0365573167800903
+            ],
+            "tilt_mean_deg": 8.937909126281738,
+            "tilt_median_deg": 7.489790916442871,
+            "tilt_p90_deg": 15.879037380218506
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 9.120556210660059,
+            "tilt_geodesic_rmse_deg": 11.679962526625175,
+            "tilt_geodesic_p90_deg": 14.912257887597601,
+            "roll_rmse_deg": 6.665502406666218,
+            "pitch_rmse_deg": 9.608680227441049,
+            "roll_mae_deg": 5.587240666014589,
+            "pitch_mae_deg": 5.744619571767949
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 58,
+            "during_tilt_mae_deg": 8.003150388156897,
+            "end_tilt_mae_deg": 9.00314254518638,
+            "end_tilt_p90_deg": 14.338197012456348,
+            "during_roll_rmse_deg": 5.3950332871925735,
+            "during_pitch_rmse_deg": 5.979322544393186
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 55,
+            "during_tilt_mae_deg": 8.83885729020791,
+            "end_tilt_mae_deg": 9.241468551104942,
+            "end_tilt_p90_deg": 13.15233094557061,
+            "during_roll_rmse_deg": 6.074032182567876,
+            "during_pitch_rmse_deg": 6.993245840837016
+          }
+        },
+        "flow32r_tcn_euc": {
+          "gyro": {
+            "mae": 0.07119254022836685,
+            "rmse": 0.14538519084453583,
+            "axis_mae": [
+              0.06361055374145508,
+              0.07063701748847961,
+              0.07933001220226288
+            ]
+          },
+          "accel": {
+            "mae": 0.9040927886962891,
+            "rmse": 1.4078549146652222,
+            "axis_mae": [
+              0.8223494291305542,
+              0.9473800659179688,
+              0.9425498247146606
+            ],
+            "tilt_mean_deg": 8.443696975708008,
+            "tilt_median_deg": 7.757838249206543,
+            "tilt_p90_deg": 13.55440902709961
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 8.828111668455172,
+            "tilt_geodesic_rmse_deg": 10.8786006803405,
+            "tilt_geodesic_p90_deg": 14.467849594412971,
+            "roll_rmse_deg": 6.694801366223104,
+            "pitch_rmse_deg": 8.591603651047405,
+            "roll_mae_deg": 5.726141195042788,
+            "pitch_mae_deg": 5.091211235855387
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 58,
+            "during_tilt_mae_deg": 7.690140016171031,
+            "end_tilt_mae_deg": 8.879642416990183,
+            "end_tilt_p90_deg": 13.45266371858544,
+            "during_roll_rmse_deg": 5.456672312474104,
+            "during_pitch_rmse_deg": 5.3228279136149474
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 55,
+            "during_tilt_mae_deg": 8.500292562824717,
+            "end_tilt_mae_deg": 8.816414080304044,
+            "end_tilt_p90_deg": 12.679036583988205,
+            "during_roll_rmse_deg": 6.137040706207293,
+            "during_pitch_rmse_deg": 6.196482616979565
+          }
+        },
+        "flow32r_tcn_phys": {
+          "gyro": {
+            "mae": 0.07119254022836685,
+            "rmse": 0.14538519084453583,
+            "axis_mae": [
+              0.06361055374145508,
+              0.07063701748847961,
+              0.07933001220226288
+            ]
+          },
+          "accel": {
+            "mae": 0.9059236645698547,
+            "rmse": 1.4115095138549805,
+            "axis_mae": [
+              0.8173783421516418,
+              0.9301089644432068,
+              0.9702852368354797
+            ],
+            "tilt_mean_deg": 8.317948341369629,
+            "tilt_median_deg": 7.506357192993164,
+            "tilt_p90_deg": 13.696181774139404
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 8.866275574080648,
+            "tilt_geodesic_rmse_deg": 10.896332366428782,
+            "tilt_geodesic_p90_deg": 14.35474180027239,
+            "roll_rmse_deg": 6.67233223228437,
+            "pitch_rmse_deg": 8.631795133401939,
+            "roll_mae_deg": 5.7003422598462725,
+            "pitch_mae_deg": 5.164272982901603
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 58,
+            "during_tilt_mae_deg": 7.706199883708196,
+            "end_tilt_mae_deg": 8.925310299724796,
+            "end_tilt_p90_deg": 13.823620598326904,
+            "during_roll_rmse_deg": 5.431836976591968,
+            "during_pitch_rmse_deg": 5.36584322322687
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 55,
+            "during_tilt_mae_deg": 8.54345987594939,
+            "end_tilt_mae_deg": 8.923548225787414,
+            "end_tilt_p90_deg": 12.619766950773656,
+            "during_roll_rmse_deg": 6.137987667950206,
+            "during_pitch_rmse_deg": 6.265602316492977
+          }
+        },
+        "puffin_only_euc": {
+          "gyro": {
+            "mae": 0.19244515895843506,
+            "rmse": 0.3151220381259918,
+            "axis_mae": [
+              0.1890455037355423,
+              0.1350577473640442,
+              0.2532317340373993
+            ]
+          },
+          "accel": {
+            "mae": 1.789849042892456,
+            "rmse": 2.321070432662964,
+            "axis_mae": [
+              1.1986806392669678,
+              1.1443008184432983,
+              3.02656888961792
+            ],
+            "tilt_mean_deg": 10.308684349060059,
+            "tilt_median_deg": 8.824031829833984,
+            "tilt_p90_deg": 17.339423179626465
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 9.32507000492295,
+            "tilt_geodesic_rmse_deg": 11.793210096219445,
+            "tilt_geodesic_p90_deg": 17.897568541234797,
+            "roll_rmse_deg": 7.014597915505107,
+            "pitch_rmse_deg": 9.509722571388236,
+            "roll_mae_deg": 5.601155650866524,
+            "pitch_mae_deg": 5.9095461822435755
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 58,
+            "during_tilt_mae_deg": 8.286280308120242,
+            "end_tilt_mae_deg": 9.107108124396431,
+            "end_tilt_p90_deg": 15.755879489670587,
+            "during_roll_rmse_deg": 5.66326593670599,
+            "during_pitch_rmse_deg": 6.1763498575008775
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 55,
+            "during_tilt_mae_deg": 9.169325252434417,
+            "end_tilt_mae_deg": 9.38763097722324,
+            "end_tilt_p90_deg": 18.134024071968003,
+            "during_roll_rmse_deg": 6.299494354021787,
+            "during_pitch_rmse_deg": 7.303611781848424
+          }
+        },
+        "puffin_only_phys": {
+          "gyro": {
+            "mae": 0.19244515895843506,
+            "rmse": 0.3151220381259918,
+            "axis_mae": [
+              0.1890455037355423,
+              0.1350577473640442,
+              0.2532317340373993
+            ]
+          },
+          "accel": {
+            "mae": 2.002498149871826,
+            "rmse": 2.6776845455169678,
+            "axis_mae": [
+              1.1557230949401855,
+              1.1608092784881592,
+              3.6909661293029785
+            ],
+            "tilt_mean_deg": 10.061749458312988,
+            "tilt_median_deg": 8.845211029052734,
+            "tilt_p90_deg": 16.912748336791992
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 9.17002374792712,
+            "tilt_geodesic_rmse_deg": 11.572445652324179,
+            "tilt_geodesic_p90_deg": 16.370118316556002,
+            "roll_rmse_deg": 7.464554798574859,
+            "pitch_rmse_deg": 8.878945343887308,
+            "roll_mae_deg": 5.979964501010408,
+            "pitch_mae_deg": 5.481360280788662
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 58,
+            "during_tilt_mae_deg": 8.15158438525257,
+            "end_tilt_mae_deg": 8.970173601119889,
+            "end_tilt_p90_deg": 14.731198038234512,
+            "during_roll_rmse_deg": 6.014586914053201,
+            "during_pitch_rmse_deg": 5.815028338622954
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 55,
+            "during_tilt_mae_deg": 8.99687630046018,
+            "end_tilt_mae_deg": 9.205790101557719,
+            "end_tilt_p90_deg": 17.27446364231179,
+            "during_roll_rmse_deg": 6.6842031035649905,
+            "during_pitch_rmse_deg": 6.862665533025019
+          }
+        },
+        "joint_6dof_tcn": {
+          "gyro": {
+            "mae": 0.15583036839962006,
+            "rmse": 0.2641042172908783,
+            "axis_mae": [
+              0.0874171257019043,
+              0.13227631151676178,
+              0.24779768288135529
+            ]
+          },
+          "accel": {
+            "mae": 1.498972773551941,
+            "rmse": 2.4060792922973633,
+            "axis_mae": [
+              0.9389060735702515,
+              0.9746832251548767,
+              2.583327293395996
+            ],
+            "tilt_mean_deg": 9.52670955657959,
+            "tilt_median_deg": 7.535722732543945,
+            "tilt_p90_deg": 16.98370361328125
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 13.811104347848257,
+            "tilt_geodesic_rmse_deg": 18.49820918190937,
+            "tilt_geodesic_p90_deg": 22.60615651813388,
+            "roll_rmse_deg": 8.982543902026855,
+            "pitch_rmse_deg": 16.23669742040452,
+            "roll_mae_deg": 7.377230398544211,
+            "pitch_mae_deg": 9.905156677320953
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 58,
+            "during_tilt_mae_deg": 12.026296549453036,
+            "end_tilt_mae_deg": 14.411713244115132,
+            "end_tilt_p90_deg": 26.26443631338513,
+            "during_roll_rmse_deg": 7.38328316433833,
+            "during_pitch_rmse_deg": 9.738949966334168
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 55,
+            "during_tilt_mae_deg": 13.434986495574144,
+            "end_tilt_mae_deg": 14.60389046542496,
+            "end_tilt_p90_deg": 26.630602045274458,
+            "during_roll_rmse_deg": 8.338546163268145,
+            "during_pitch_rmse_deg": 11.592182597782019
+          }
+        },
+        "decoupled_euc_tcn": {
+          "gyro": {
+            "mae": 0.0751885175704956,
+            "rmse": 0.15120847523212433,
+            "axis_mae": [
+              0.06494765728712082,
+              0.07458356767892838,
+              0.08603422343730927
+            ]
+          },
+          "accel": {
+            "mae": 1.4386848211288452,
+            "rmse": 2.4310264587402344,
+            "axis_mae": [
+              0.8135635852813721,
+              1.0484321117401123,
+              2.4540581703186035
+            ],
+            "tilt_mean_deg": 9.438565254211426,
+            "tilt_median_deg": 7.93261194229126,
+            "tilt_p90_deg": 16.389081954956055
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 10.090097483985211,
+            "tilt_geodesic_rmse_deg": 12.455521650700192,
+            "tilt_geodesic_p90_deg": 14.835717931931242,
+            "roll_rmse_deg": 7.383464291918501,
+            "pitch_rmse_deg": 10.051997197300095,
+            "roll_mae_deg": 6.378332302395488,
+            "pitch_mae_deg": 5.840434788476915
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 58,
+            "during_tilt_mae_deg": 8.791368197260194,
+            "end_tilt_mae_deg": 10.08629397901774,
+            "end_tilt_p90_deg": 14.380472866577021,
+            "during_roll_rmse_deg": 6.09398826977529,
+            "during_pitch_rmse_deg": 6.070819644717804
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 55,
+            "during_tilt_mae_deg": 9.755497920737122,
+            "end_tilt_mae_deg": 10.331914163715906,
+            "end_tilt_p90_deg": 13.8606019140618,
+            "during_roll_rmse_deg": 6.873989969800365,
+            "during_pitch_rmse_deg": 7.1550799443540445
+          }
+        },
+        "phys_dual_stream_mlp": {
+          "gyro": {
+            "mae": 0.0751885175704956,
+            "rmse": 0.15120847523212433,
+            "axis_mae": [
+              0.06494765728712082,
+              0.07458356767892838,
+              0.08603422343730927
+            ]
+          },
+          "accel": {
+            "mae": 1.7398338317871094,
+            "rmse": 2.3805041313171387,
+            "axis_mae": [
+              0.9721331596374512,
+              1.1029754877090454,
+              3.1443915367126465
+            ],
+            "tilt_mean_deg": 9.832667350769043,
+            "tilt_median_deg": 8.342649459838867,
+            "tilt_p90_deg": 16.91683578491211
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 10.201640998314447,
+            "tilt_geodesic_rmse_deg": 12.544888115274642,
+            "tilt_geodesic_p90_deg": 14.872859621908994,
+            "roll_rmse_deg": 7.535325068880667,
+            "pitch_rmse_deg": 10.050512180564555,
+            "roll_mae_deg": 6.630145356401042,
+            "pitch_mae_deg": 5.8615000603626175
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 58,
+            "during_tilt_mae_deg": 8.889391460931675,
+            "end_tilt_mae_deg": 10.274286736893163,
+            "end_tilt_p90_deg": 16.119915884967565,
+            "during_roll_rmse_deg": 6.23854078803969,
+            "during_pitch_rmse_deg": 6.152560929531411
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 55,
+            "during_tilt_mae_deg": 9.851569374362684,
+            "end_tilt_mae_deg": 10.450919557619219,
+            "end_tilt_p90_deg": 13.431321468391287,
+            "during_roll_rmse_deg": 7.022179417503137,
+            "during_pitch_rmse_deg": 7.17688368263027
+          }
+        },
+        "phys_dual_stream_tcn": {
+          "gyro": {
+            "mae": 0.0751885175704956,
+            "rmse": 0.15120847523212433,
+            "axis_mae": [
+              0.06494765728712082,
+              0.07458356767892838,
+              0.08603422343730927
+            ]
+          },
+          "accel": {
+            "mae": 1.5882004499435425,
+            "rmse": 2.5049922466278076,
+            "axis_mae": [
+              0.8685759902000427,
+              0.9602232575416565,
+              2.935804605484009
+            ],
+            "tilt_mean_deg": 9.106354713439941,
+            "tilt_median_deg": 6.98527717590332,
+            "tilt_p90_deg": 16.50333881378174
+          },
+          "attitude_full_flight": {
+            "tilt_geodesic_mae_deg": 9.781078082773119,
+            "tilt_geodesic_rmse_deg": 12.276035556151172,
+            "tilt_geodesic_p90_deg": 14.922596747003922,
+            "roll_rmse_deg": 6.975741359697787,
+            "pitch_rmse_deg": 10.121003163985543,
+            "roll_mae_deg": 5.950629928011687,
+            "pitch_mae_deg": 6.21031446238705
+          },
+          "outage_5s": {
+            "outage_sec": 5.0,
+            "n_windows": 58,
+            "during_tilt_mae_deg": 8.556963701878356,
+            "end_tilt_mae_deg": 9.793567309282942,
+            "end_tilt_p90_deg": 14.702767374157714,
+            "during_roll_rmse_deg": 5.721941226679509,
+            "during_pitch_rmse_deg": 6.376117279820603
+          },
+          "outage_10s": {
+            "outage_sec": 10.0,
+            "n_windows": 55,
+            "during_tilt_mae_deg": 9.511758225442929,
+            "end_tilt_mae_deg": 10.091531111415865,
+            "end_tilt_p90_deg": 14.181767726251504,
+            "during_roll_rmse_deg": 6.484745276777576,
+            "during_pitch_rmse_deg": 7.4458782868821265
+          }
+        }
+      },
+      "reference_ablations": {
+        "no_imu_hold_5s": {
+          "outage_sec": 5.0,
+          "n_windows": 58,
+          "during_tilt_mae_deg": 6.868754709591475,
+          "end_tilt_mae_deg": 8.427180608383775,
+          "end_tilt_p90_deg": 19.936173386314156,
+          "during_roll_rmse_deg": 5.097031635626205,
+          "during_pitch_rmse_deg": 5.432994399743147
+        },
+        "no_imu_hold_10s": {
+          "outage_sec": 10.0,
+          "n_windows": 55,
+          "during_tilt_mae_deg": 7.671904010567929,
+          "end_tilt_mae_deg": 8.580621917997505,
+          "end_tilt_p90_deg": 19.006272369904423,
+          "during_roll_rmse_deg": 5.552720208227299,
+          "during_pitch_rmse_deg": 6.495872601781822
+        },
+        "flow_gyro_open_loop_full": {
+          "tilt_geodesic_mae_deg": 55.471941026112084,
+          "tilt_geodesic_rmse_deg": 66.32004607480043,
+          "tilt_geodesic_p90_deg": 115.12247847286707,
+          "roll_rmse_deg": 65.06762018182651,
+          "pitch_rmse_deg": 27.376462870473098,
+          "roll_mae_deg": 51.75406180589799,
+          "pitch_mae_deg": 22.036825938514735
+        },
+        "flow_gyro_open_loop_5s": {
+          "outage_sec": 5.0,
+          "n_windows": 58,
+          "during_tilt_mae_deg": 13.669817900152925,
+          "end_tilt_mae_deg": 23.011905932135694,
+          "end_tilt_p90_deg": 56.39495524402378,
+          "during_roll_rmse_deg": 11.421415911800214,
+          "during_pitch_rmse_deg": 10.012353379904617
+        },
+        "flow_gyro_open_loop_10s": {
+          "outage_sec": 10.0,
+          "n_windows": 55,
+          "during_tilt_mae_deg": 21.138192000732893,
+          "end_tilt_mae_deg": 33.304067893008316,
+          "end_tilt_p90_deg": 74.0572219379744,
+          "during_roll_rmse_deg": 19.864111187445847,
+          "during_pitch_rmse_deg": 14.080577086999064
+        }
+      }
+    }
+  ]
+}

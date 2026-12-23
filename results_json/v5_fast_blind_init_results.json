@@ -1,0 +1,101 @@
+{
+  "uzh_fpv": {
+    "indoor_9": {
+      "pv_2hz_fast_blind": 5.73,
+      "vi_2hz_fast_blind": 0.95,
+      "vi_05hz_fast_blind": 0.98,
+      "vi_025hz_fast_blind": 0.98,
+      "vi_05hz_3fr_warm": 0.95,
+      "vi_025hz_3fr_warm": 0.95
+    },
+    "outdoor_1": {
+      "pv_2hz_fast_blind": 9.94,
+      "vi_2hz_fast_blind": 5.33,
+      "vi_05hz_fast_blind": 5.2,
+      "vi_025hz_fast_blind": 5.19,
+      "vi_05hz_3fr_warm": 5.4,
+      "vi_025hz_3fr_warm": 5.63
+    },
+    "outdoor_5": {
+      "pv_2hz_fast_blind": 18.93,
+      "vi_2hz_fast_blind": 7.98,
+      "vi_05hz_fast_blind": 7.7,
+      "vi_025hz_fast_blind": 9.13,
+      "vi_05hz_3fr_warm": 8.18,
+      "vi_025hz_3fr_warm": 9.24
+    },
+    "mean_3seqs": {
+      "pv_2hz_fast_blind": 11.53,
+      "vi_2hz_fast_blind": 4.75,
+      "vi_05hz_fast_blind": 4.63,
+      "vi_025hz_fast_blind": 5.1,
+      "vi_05hz_3fr_warm": 4.84,
+      "vi_025hz_3fr_warm": 5.27
+    }
+  },
+  "euroc_mav": {
+    "V1_02_medium": {
+      "pv_1hz_fast_blind": 6.77,
+      "vi_1hz_fast_blind": 1.25,
+      "vi_05hz_fast_blind": 1.36,
+      "vi_025hz_fast_blind": 1.45
+    },
+    "V1_03_difficult": {
+      "pv_1hz_fast_blind": 5.74,
+      "vi_1hz_fast_blind": 1.61,
+      "vi_05hz_fast_blind": 1.65,
+      "vi_025hz_fast_blind": 1.7
+    },
+    "MH_01_easy": {
+      "pv_1hz_fast_blind": 3.7,
+      "vi_1hz_fast_blind": 1.73,
+      "vi_05hz_fast_blind": 1.93,
+      "vi_025hz_fast_blind": 2.16
+    },
+    "mean_3seqs": {
+      "pv_1hz_fast_blind": 5.4,
+      "vi_1hz_fast_blind": 1.53,
+      "vi_05hz_fast_blind": 1.65,
+      "vi_025hz_fast_blind": 1.77
+    }
+  },
+  "kitti_raw": {
+    "drive_0009": {
+      "pv_1hz_fast_blind": 0.84,
+      "vi_1hz_fast_blind": 1.14,
+      "vi_05hz_fast_blind": 1.2
+    },
+    "drive_0051": {
+      "pv_1hz_fast_blind": 0.98,
+      "vi_1hz_fast_blind": 1.11,
+      "vi_05hz_fast_blind": 1.15
+    },
+    "drive_0056": {
+      "pv_1hz_fast_blind": 1.34,
+      "vi_1hz_fast_blind": 1.6,
+      "vi_05hz_fast_blind": 1.56
+    },
+    "mean_3seqs": {
+      "pv_1hz_fast_blind": 1.05,
+      "vi_1hz_fast_blind": 1.28,
+      "vi_05hz_fast_blind": 1.3
+    }
+  },
+  "tum_vi": {
+    "room4": {
+      "vi_1hz_puffin_fast_blind": 1.83,
+      "pv_1hz_puffin_fast_blind": 16.8,
+      "vi_1hz_geocalib_fast_blind": 0.98
+    },
+    "room1": {
+      "vi_1hz_puffin_fast_blind": 2.22,
+      "pv_1hz_puffin_fast_blind": 15.13,
+      "vi_1hz_geocalib_fast_blind": 0.85
+    },
+    "mean_2seqs": {
+      "vi_1hz_puffin_fast_blind": 2.03,
+      "pv_1hz_puffin_fast_blind": 15.96,
+      "vi_1hz_geocalib_fast_blind": 0.92
+    }
+  }
+}

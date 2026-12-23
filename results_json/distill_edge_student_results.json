@@ -1,0 +1,51 @@
+{
+  "efficiency": {
+    "params": 3218996,
+    "params_m": 3.22,
+    "gpu_ms": 10.35,
+    "gpu_fps": 96.6,
+    "cpu_ms": 24.12,
+    "cpu_fps": 41.5,
+    "peak_vram_mb": 32.8,
+    "speedup_vs_puffin_1220ms": 117.9,
+    "param_compression_vs_1660M": 515.7
+  },
+  "protocol1_heldout_uzh_indoor_9": {
+    "single_frame_mae_deg": 2.74,
+    "pure_vision_s2akf_2hz_deg": 6.47,
+    "pure_vision_s2akf_30hz_deg": 4.06,
+    "vi_real_gyro_2hz_deg": 1.25
+  },
+  "protocol1_zeroshot_euroc": {
+    "V1_02_medium": {
+      "single_frame_mae_deg": 22.88,
+      "pure_vision_s2akf_2hz_deg": 21.45,
+      "pure_vision_s2akf_20hz_deg": 22.2,
+      "vi_real_gyro_2hz_deg": 12.86
+    },
+    "V1_03_difficult": {
+      "single_frame_mae_deg": 25.55,
+      "pure_vision_s2akf_2hz_deg": 23.95,
+      "pure_vision_s2akf_20hz_deg": 24.68,
+      "vi_real_gyro_2hz_deg": 12.34
+    },
+    "MH_01_easy": {
+      "single_frame_mae_deg": 17.42,
+      "pure_vision_s2akf_2hz_deg": 17.13,
+      "pure_vision_s2akf_20hz_deg": 17.31,
+      "vi_real_gyro_2hz_deg": 102.62
+    }
+  },
+  "protocol2_zeroshot_outdoor_1": {
+    "single_frame_mae_deg": 7.95,
+    "pure_vision_s2akf_2hz_deg": 8.05,
+    "pure_vision_s2akf_30hz_deg": 7.26,
+    "vi_real_gyro_2hz_deg": 5.31
+  },
+  "protocol2_zeroshot_outdoor_5": {
+    "single_frame_mae_deg": 8.51,
+    "pure_vision_s2akf_2hz_deg": 9.04,
+    "pure_vision_s2akf_30hz_deg": 7.86,
+    "vi_real_gyro_2hz_deg": 5.87
+  }
+}

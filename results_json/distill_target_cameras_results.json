@@ -1,0 +1,133 @@
+{
+  "kitti_drive0009_before_uzh_student": {
+    "sf_mae": 20.39,
+    "pv_1hz": 19.52,
+    "pv_10hz": 20.18,
+    "pv_10hz_blind": 20.38,
+    "vi_1hz": 13.12,
+    "vi_1hz_blind": 17.76
+  },
+  "euroc_heldout_V1_02": {
+    "n_unlabeled_frames": 574,
+    "per_seed": [
+      {
+        "sf_mae": 2.47,
+        "pv_2hz": 5.26,
+        "pv_20hz": 3.63,
+        "pv_20hz_blind": 3.64,
+        "vi_2hz": 0.98,
+        "vi_2hz_blind": 1.03
+      },
+      {
+        "sf_mae": 2.64,
+        "pv_2hz": 5.13,
+        "pv_20hz": 3.57,
+        "pv_20hz_blind": 3.58,
+        "vi_2hz": 0.88,
+        "vi_2hz_blind": 0.91
+      },
+      {
+        "sf_mae": 2.68,
+        "pv_2hz": 5.19,
+        "pv_20hz": 3.6,
+        "pv_20hz_blind": 3.6,
+        "vi_2hz": 0.97,
+        "vi_2hz_blind": 0.98
+      }
+    ],
+    "sf_mae_mean": 2.6,
+    "sf_mae_std": 0.09,
+    "pv_2hz_mean": 5.19,
+    "pv_2hz_std": 0.05,
+    "pv_20hz_mean": 3.6,
+    "pv_20hz_std": 0.02,
+    "pv_20hz_blind_mean": 3.61,
+    "pv_20hz_blind_std": 0.02,
+    "vi_2hz_mean": 0.94,
+    "vi_2hz_std": 0.04,
+    "vi_2hz_blind_mean": 0.97,
+    "vi_2hz_blind_std": 0.05
+  },
+  "euroc_heldout_V1_03": {
+    "n_unlabeled_frames": 532,
+    "per_seed": [
+      {
+        "sf_mae": 3.68,
+        "pv_2hz": 4.97,
+        "pv_20hz": 4.21,
+        "pv_20hz_blind": 4.22,
+        "vi_2hz": 1.47,
+        "vi_2hz_blind": 1.57
+      },
+      {
+        "sf_mae": 3.74,
+        "pv_2hz": 5.08,
+        "pv_20hz": 4.33,
+        "pv_20hz_blind": 4.35,
+        "vi_2hz": 1.59,
+        "vi_2hz_blind": 1.68
+      },
+      {
+        "sf_mae": 3.89,
+        "pv_2hz": 5.19,
+        "pv_20hz": 4.45,
+        "pv_20hz_blind": 4.46,
+        "vi_2hz": 1.74,
+        "vi_2hz_blind": 1.79
+      }
+    ],
+    "sf_mae_mean": 3.77,
+    "sf_mae_std": 0.09,
+    "pv_2hz_mean": 5.08,
+    "pv_2hz_std": 0.09,
+    "pv_20hz_mean": 4.33,
+    "pv_20hz_std": 0.1,
+    "pv_20hz_blind_mean": 4.34,
+    "pv_20hz_blind_std": 0.1,
+    "vi_2hz_mean": 1.6,
+    "vi_2hz_std": 0.11,
+    "vi_2hz_blind_mean": 1.68,
+    "vi_2hz_blind_std": 0.09
+  },
+  "kitti_heldout_drive0009": {
+    "n_unlabeled_frames": 244,
+    "per_seed": [
+      {
+        "sf_mae": 1.7,
+        "pv_1hz": 1.1,
+        "pv_10hz": 1.42,
+        "pv_10hz_blind": 1.45,
+        "vi_1hz": 1.1,
+        "vi_1hz_blind": 1.47
+      },
+      {
+        "sf_mae": 1.63,
+        "pv_1hz": 1.12,
+        "pv_10hz": 1.37,
+        "pv_10hz_blind": 1.4,
+        "vi_1hz": 1.1,
+        "vi_1hz_blind": 1.51
+      },
+      {
+        "sf_mae": 1.77,
+        "pv_1hz": 1.18,
+        "pv_10hz": 1.49,
+        "pv_10hz_blind": 1.52,
+        "vi_1hz": 1.19,
+        "vi_1hz_blind": 1.59
+      }
+    ],
+    "sf_mae_mean": 1.7,
+    "sf_mae_std": 0.06,
+    "pv_1hz_mean": 1.13,
+    "pv_1hz_std": 0.03,
+    "pv_10hz_mean": 1.43,
+    "pv_10hz_std": 0.05,
+    "pv_10hz_blind_mean": 1.46,
+    "pv_10hz_blind_std": 0.05,
+    "vi_1hz_mean": 1.13,
+    "vi_1hz_std": 0.04,
+    "vi_1hz_blind_mean": 1.52,
+    "vi_1hz_blind_std": 0.05
+  }
+}

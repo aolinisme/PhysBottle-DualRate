@@ -1,0 +1,67 @@
+{
+  "geocalib_efficiency": {
+    "params": 28925637,
+    "params_m": 28.93,
+    "gpu_ms": 346.74,
+    "gpu_fps": 2.9,
+    "peak_vram_mb": 407.8
+  },
+  "uzh_fpv": {
+    "indoor_9": {
+      "n_keyframes": 52,
+      "geocalib_sf_mae_deg": 1.95,
+      "puffin_sf_mae_deg": 1.13,
+      "geocalib_pure_vision_s2akf_deg": 6.49,
+      "puffin_pure_vision_s2akf_deg": 5.69,
+      "geocalib_vi_2hz_deg": 1.04,
+      "puffin_vi_2hz_deg": 0.91
+    },
+    "outdoor_1": {
+      "n_keyframes": 78,
+      "geocalib_sf_mae_deg": 8.05,
+      "puffin_sf_mae_deg": 8.89,
+      "geocalib_pure_vision_s2akf_deg": 9.94,
+      "puffin_pure_vision_s2akf_deg": 9.59,
+      "geocalib_vi_2hz_deg": 4.97,
+      "puffin_vi_2hz_deg": 3.76
+    },
+    "outdoor_5": {
+      "n_keyframes": 30,
+      "geocalib_sf_mae_deg": 14.13,
+      "puffin_sf_mae_deg": 18.45,
+      "geocalib_pure_vision_s2akf_deg": 15.21,
+      "puffin_pure_vision_s2akf_deg": 18.35,
+      "geocalib_vi_2hz_deg": 4.24,
+      "puffin_vi_2hz_deg": 4.57
+    }
+  },
+  "euroc_mav": {
+    "V1_02_medium": {
+      "n_keyframes": 84,
+      "geocalib_sf_mae_deg": 2.89,
+      "puffin_sf_mae_deg": 1.47,
+      "geocalib_pure_vision_s2akf_deg": 7.67,
+      "puffin_pure_vision_s2akf_deg": 6.75,
+      "geocalib_vi_1hz_deg": 1.84,
+      "puffin_vi_1hz_deg": 1.21
+    },
+    "V1_03_difficult": {
+      "n_keyframes": 105,
+      "geocalib_sf_mae_deg": 4.13,
+      "puffin_sf_mae_deg": 2.17,
+      "geocalib_pure_vision_s2akf_deg": 6.84,
+      "puffin_pure_vision_s2akf_deg": 5.66,
+      "geocalib_vi_1hz_deg": 1.74,
+      "puffin_vi_1hz_deg": 1.39
+    },
+    "MH_01_easy": {
+      "n_keyframes": 182,
+      "geocalib_sf_mae_deg": 3.37,
+      "puffin_sf_mae_deg": 1.29,
+      "geocalib_pure_vision_s2akf_deg": 4.97,
+      "puffin_pure_vision_s2akf_deg": 3.71,
+      "geocalib_vi_1hz_deg": 3.36,
+      "puffin_vi_1hz_deg": 1.73
+    }
+  }
+}

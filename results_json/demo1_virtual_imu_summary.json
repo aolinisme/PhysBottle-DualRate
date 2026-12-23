@@ -1,0 +1,30 @@
+{
+  "uzh_indoor_9": {
+    "n_frames": 766,
+    "duration_s": 28.76,
+    "csv_file": "E:\\work\\codex\\2026.12.14\\uzh_fpv_sample\\applications\\virtual_imu_exports\\virtual_imu_uzh_indoor_9.csv",
+    "virtual_gyro_mae_rad_s": 0.0977,
+    "virtual_accel_mae_m_s2": 0.6095,
+    "virtual_6dof_attitude_mae_deg": 5.69,
+    "virtual_roll_mae_deg": 4.84,
+    "virtual_pitch_mae_deg": 2.96
+  },
+  "uzh_outdoor_1": {
+    "n_frames": 1165,
+    "duration_s": 42.59,
+    "csv_file": "E:\\work\\codex\\2026.12.14\\uzh_fpv_sample\\applications\\virtual_imu_exports\\virtual_imu_uzh_outdoor_1.csv",
+    "virtual_gyro_mae_rad_s": 0.0784,
+    "virtual_accel_mae_m_s2": 0.5901,
+    "virtual_6dof_attitude_mae_deg": 9.59,
+    "virtual_roll_mae_deg": 6.35,
+    "virtual_pitch_mae_deg": 5.76
+  },
+  "euroc_V1_02_medium_zeroshot": {
+    "n_frames": 1671,
+    "duration_s": 83.5,
+    "csv_file": "E:\\work\\codex\\2026.12.14\\uzh_fpv_sample\\applications\\virtual_imu_exports\\virtual_imu_euroc_v1_02.csv",
+    "virtual_gyro_mae_rad_s": 0.1151,
+    "virtual_accel_mae_m_s2_gravity_only": 0.8622,
+    "virtual_6dof_attitude_mae_deg": 6.75
+  }
+}

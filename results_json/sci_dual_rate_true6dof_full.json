@@ -1,0 +1,1073 @@
+{
+  "indoor_9": {
+    "n_frames": 766,
+    "duration_s": 28.79507827758789,
+    "n_anchors_2hz": 52,
+    "avg_K_vision_akf": 0.3510860950514837,
+    "avg_K_gyro_akf": 0.05714190652648276,
+    "methods": {
+      "0_puffin_world_anchors_only": {
+        "tilt_geodesic_mae_deg": 1.1322887725657635,
+        "tilt_geodesic_rmse_deg": 1.3150542828885905,
+        "tilt_geodesic_p90_deg": 2.2285234958231848,
+        "roll_rmse_deg": 0.990238397453349,
+        "pitch_rmse_deg": 0.9097649419334177,
+        "roll_mae_deg": 0.7656667814000357,
+        "pitch_mae_deg": 0.7459775808961578
+      },
+      "1a_real_imu_raw_accel": {
+        "tilt_geodesic_mae_deg": 20.4290276330026,
+        "tilt_geodesic_rmse_deg": 23.344621774300453,
+        "tilt_geodesic_p90_deg": 35.10964353072639,
+        "roll_rmse_deg": 18.859873943542517,
+        "pitch_rmse_deg": 14.570695842321342,
+        "roll_mae_deg": 15.428306278102124,
+        "pitch_mae_deg": 12.73564478030481
+      },
+      "1b_real_imu_cf_b004": {
+        "tilt_geodesic_mae_deg": 14.318916837326757,
+        "tilt_geodesic_rmse_deg": 16.1053670204095,
+        "tilt_geodesic_p90_deg": 23.745244547360077,
+        "roll_rmse_deg": 5.882580387545743,
+        "pitch_rmse_deg": 15.05602042203122,
+        "roll_mae_deg": 4.50913640013763,
+        "pitch_mae_deg": 13.328034041636284
+      },
+      "1c_real_imu_cf_b002": {
+        "tilt_geodesic_mae_deg": 9.561398339203562,
+        "tilt_geodesic_rmse_deg": 10.549298924720109,
+        "tilt_geodesic_p90_deg": 14.81414356508742,
+        "roll_rmse_deg": 3.028007485591666,
+        "pitch_rmse_deg": 10.135800324266654,
+        "roll_mae_deg": 2.3257112895388734,
+        "pitch_mae_deg": 9.153599862228939
+      },
+      "1d_real_imu_cf_b0005": {
+        "tilt_geodesic_mae_deg": 3.033398733856492,
+        "tilt_geodesic_rmse_deg": 3.3032288702460457,
+        "tilt_geodesic_p90_deg": 4.538404886794847,
+        "roll_rmse_deg": 1.870712182459343,
+        "pitch_rmse_deg": 2.793326689765317,
+        "roll_mae_deg": 1.5235159589596954,
+        "pitch_mae_deg": 2.4769145008427493
+      },
+      "1d_real_imu_cf_b0005_blind_init": {
+        "tilt_geodesic_mae_deg": 3.029583602012943,
+        "tilt_geodesic_rmse_deg": 3.276634334912861,
+        "tilt_geodesic_p90_deg": 4.570926883252504,
+        "roll_rmse_deg": 1.8337525889207191,
+        "pitch_rmse_deg": 2.783969418860982,
+        "roll_mae_deg": 1.5051620344077723,
+        "pitch_mae_deg": 2.4835271218671635
+      },
+      "1e_real_imu_gated_cf": {
+        "tilt_geodesic_mae_deg": 8.451865602626693,
+        "tilt_geodesic_rmse_deg": 9.451677124107416,
+        "tilt_geodesic_p90_deg": 13.954229962233581,
+        "roll_rmse_deg": 6.897454653803802,
+        "pitch_rmse_deg": 6.912356021773151,
+        "roll_mae_deg": 5.2509241040895045,
+        "pitch_mae_deg": 5.8513179036291545
+      },
+      "1f_real_imu_madgwick": {
+        "tilt_geodesic_mae_deg": 4.903943287690179,
+        "tilt_geodesic_rmse_deg": 5.471022920178108,
+        "tilt_geodesic_p90_deg": 7.997459860200259,
+        "roll_rmse_deg": 3.3542201994116723,
+        "pitch_rmse_deg": 4.4696756408549,
+        "roll_mae_deg": 2.6204275564745503,
+        "pitch_mae_deg": 3.7604611801763297
+      },
+      "2a_flow_tcn_openloop": {
+        "tilt_geodesic_mae_deg": 26.34182440664964,
+        "tilt_geodesic_rmse_deg": 31.721013246325274,
+        "tilt_geodesic_p90_deg": 44.905119592251616,
+        "roll_rmse_deg": 25.69603793603097,
+        "pitch_rmse_deg": 22.152346651333414,
+        "roll_mae_deg": 19.60329590658193,
+        "pitch_mae_deg": 16.664939934089787
+      },
+      "2b_flow_tcn_6axis_cf": {
+        "tilt_geodesic_mae_deg": 15.726667525359497,
+        "tilt_geodesic_rmse_deg": 17.798735910384305,
+        "tilt_geodesic_p90_deg": 26.27506221016719,
+        "roll_rmse_deg": 4.809320765682761,
+        "pitch_rmse_deg": 17.167837404680654,
+        "roll_mae_deg": 3.759650914795227,
+        "pitch_mae_deg": 15.02457567663163
+      },
+      "2c_flow_tcn_6axis_gated_cf": {
+        "tilt_geodesic_mae_deg": 18.312958160486954,
+        "tilt_geodesic_rmse_deg": 22.431416557767363,
+        "tilt_geodesic_p90_deg": 39.83919835865057,
+        "roll_rmse_deg": 20.28838911353333,
+        "pitch_rmse_deg": 12.166757917016806,
+        "roll_mae_deg": 14.525133819439382,
+        "pitch_mae_deg": 8.958953336117766
+      },
+      "3a_ours_vision_fixed_2hz": {
+        "tilt_geodesic_mae_deg": 3.420706677536676,
+        "tilt_geodesic_rmse_deg": 4.695301197445328,
+        "tilt_geodesic_p90_deg": 8.247723915805034,
+        "roll_rmse_deg": 3.6894737604490677,
+        "pitch_rmse_deg": 3.1837095820554016,
+        "roll_mae_deg": 2.3613169145565402,
+        "pitch_mae_deg": 2.375038278058314
+      },
+      "3b_ours_vision_gated_2hz": {
+        "tilt_geodesic_mae_deg": 5.691969205976847,
+        "tilt_geodesic_rmse_deg": 7.912222411918465,
+        "tilt_geodesic_p90_deg": 14.423397484375343,
+        "roll_rmse_deg": 7.326382417435982,
+        "pitch_rmse_deg": 4.07405639546481,
+        "roll_mae_deg": 4.840051731777118,
+        "pitch_mae_deg": 2.958940765173052
+      },
+      "3c_ours_vision_gated_blind_init_2hz": {
+        "tilt_geodesic_mae_deg": 5.726283767813569,
+        "tilt_geodesic_rmse_deg": 7.915075044094036,
+        "tilt_geodesic_p90_deg": 14.423614279598455,
+        "roll_rmse_deg": 7.326752618232758,
+        "pitch_rmse_deg": 4.078801631316038,
+        "roll_mae_deg": 4.853883785314652,
+        "pitch_mae_deg": 2.99267823934266
+      },
+      "3d_ablation_no_fov_gate": {
+        "tilt_geodesic_mae_deg": 5.676722158133557,
+        "tilt_geodesic_rmse_deg": 7.979377442240779,
+        "tilt_geodesic_p90_deg": 14.297192073265851,
+        "roll_rmse_deg": 7.4251101095713175,
+        "pitch_rmse_deg": 4.061335781850108,
+        "roll_mae_deg": 4.8303431530313,
+        "pitch_mae_deg": 2.954165040239185
+      },
+      "3e_ablation_no_struct_gate": {
+        "tilt_geodesic_mae_deg": 5.691969205976847,
+        "tilt_geodesic_rmse_deg": 7.912222411918465,
+        "tilt_geodesic_p90_deg": 14.423397484375343,
+        "roll_rmse_deg": 7.326382417435982,
+        "pitch_rmse_deg": 4.07405639546481,
+        "roll_mae_deg": 4.840051731777118,
+        "pitch_mae_deg": 2.958940765173052
+      },
+      "3f_ablation_no_mahal_gate": {
+        "tilt_geodesic_mae_deg": 5.3829140090824765,
+        "tilt_geodesic_rmse_deg": 7.243741000771396,
+        "tilt_geodesic_p90_deg": 13.487573001762645,
+        "roll_rmse_deg": 6.482516194269063,
+        "pitch_rmse_deg": 4.005349159660812,
+        "roll_mae_deg": 4.495462119845175,
+        "pitch_mae_deg": 2.9023367759307837
+      },
+      "4a_ours_gyro_puffin_fixed_2hz": {
+        "tilt_geodesic_mae_deg": 1.0816730241028265,
+        "tilt_geodesic_rmse_deg": 1.2269678942281201,
+        "tilt_geodesic_p90_deg": 1.848338612495759,
+        "roll_rmse_deg": 0.7367184742912983,
+        "pitch_rmse_deg": 1.0143965059070394,
+        "roll_mae_deg": 0.5429658348573787,
+        "pitch_mae_deg": 0.852823418214326
+      },
+      "4b_ours_gyro_puffin_gated_2hz": {
+        "tilt_geodesic_mae_deg": 0.9148766963275607,
+        "tilt_geodesic_rmse_deg": 1.0690489507744156,
+        "tilt_geodesic_p90_deg": 1.7093495181530594,
+        "roll_rmse_deg": 0.9359550444167962,
+        "pitch_rmse_deg": 0.6185828388420846,
+        "roll_mae_deg": 0.716716212705715,
+        "pitch_mae_deg": 0.45724293221705775
+      },
+      "4c_ours_gyro_puffin_blind_init_2hz": {
+        "tilt_geodesic_mae_deg": 0.9435719039326309,
+        "tilt_geodesic_rmse_deg": 1.0977925326759346,
+        "tilt_geodesic_p90_deg": 1.8398853089169132,
+        "roll_rmse_deg": 0.8979925025152062,
+        "pitch_rmse_deg": 0.7163883545575895,
+        "roll_mae_deg": 0.6757304356720344,
+        "pitch_mae_deg": 0.5458281753681685
+      }
+    },
+    "freq_ablation": {
+      "2.00Hz": {
+        "n_anchors": 52,
+        "vision_fixed": {
+          "tilt_geodesic_mae_deg": 3.420706677536676,
+          "tilt_geodesic_rmse_deg": 4.695301197445328,
+          "tilt_geodesic_p90_deg": 8.247723915805034,
+          "roll_rmse_deg": 3.6894737604490677,
+          "pitch_rmse_deg": 3.1837095820554016,
+          "roll_mae_deg": 2.3613169145565402,
+          "pitch_mae_deg": 2.375038278058314
+        },
+        "vision_gated": {
+          "tilt_geodesic_mae_deg": 5.691969205976847,
+          "tilt_geodesic_rmse_deg": 7.912222411918465,
+          "tilt_geodesic_p90_deg": 14.423397484375343,
+          "roll_rmse_deg": 7.326382417435982,
+          "pitch_rmse_deg": 4.07405639546481,
+          "roll_mae_deg": 4.840051731777118,
+          "pitch_mae_deg": 2.958940765173052
+        },
+        "gyro_gated": {
+          "tilt_geodesic_mae_deg": 0.9148766963275607,
+          "tilt_geodesic_rmse_deg": 1.0690489507744156,
+          "tilt_geodesic_p90_deg": 1.7093495181530594,
+          "roll_rmse_deg": 0.9359550444167962,
+          "pitch_rmse_deg": 0.6185828388420846,
+          "roll_mae_deg": 0.716716212705715,
+          "pitch_mae_deg": 0.45724293221705775
+        }
+      },
+      "1.00Hz": {
+        "n_anchors": 26,
+        "vision_fixed": {
+          "tilt_geodesic_mae_deg": 5.838439074518483,
+          "tilt_geodesic_rmse_deg": 8.068769182539329,
+          "tilt_geodesic_p90_deg": 13.441987334394803,
+          "roll_rmse_deg": 7.1351870065639424,
+          "pitch_rmse_deg": 4.525729013789434,
+          "roll_mae_deg": 4.8199614498966765,
+          "pitch_mae_deg": 3.2374615831460893
+        },
+        "vision_gated": {
+          "tilt_geodesic_mae_deg": 8.346179520920918,
+          "tilt_geodesic_rmse_deg": 11.755675464751699,
+          "tilt_geodesic_p90_deg": 22.6312284094301,
+          "roll_rmse_deg": 11.051975915960416,
+          "pitch_rmse_deg": 5.7116093308989635,
+          "roll_mae_deg": 7.295290276724545,
+          "pitch_mae_deg": 3.8207264714303317
+        },
+        "gyro_gated": {
+          "tilt_geodesic_mae_deg": 0.982772340599221,
+          "tilt_geodesic_rmse_deg": 1.1455749410514446,
+          "tilt_geodesic_p90_deg": 1.792929323634121,
+          "roll_rmse_deg": 1.0045726093133187,
+          "pitch_rmse_deg": 0.6578531472894369,
+          "roll_mae_deg": 0.7721731185566179,
+          "pitch_mae_deg": 0.49820572916376504
+        }
+      },
+      "0.50Hz": {
+        "n_anchors": 13,
+        "vision_fixed": {
+          "tilt_geodesic_mae_deg": 8.815186290372587,
+          "tilt_geodesic_rmse_deg": 11.774214061961906,
+          "tilt_geodesic_p90_deg": 22.837171110686867,
+          "roll_rmse_deg": 10.550828815431952,
+          "pitch_rmse_deg": 6.273212547576795,
+          "roll_mae_deg": 7.62803688317742,
+          "pitch_mae_deg": 4.240483680366928
+        },
+        "vision_gated": {
+          "tilt_geodesic_mae_deg": 10.30551592033615,
+          "tilt_geodesic_rmse_deg": 13.849682136357886,
+          "tilt_geodesic_p90_deg": 26.397323941259955,
+          "roll_rmse_deg": 12.721541207402561,
+          "pitch_rmse_deg": 7.015482943901049,
+          "roll_mae_deg": 8.96251984134658,
+          "pitch_mae_deg": 4.723084386787414
+        },
+        "gyro_gated": {
+          "tilt_geodesic_mae_deg": 1.125140798598763,
+          "tilt_geodesic_rmse_deg": 1.27798904472303,
+          "tilt_geodesic_p90_deg": 1.9143860321990869,
+          "roll_rmse_deg": 1.0747099331320107,
+          "pitch_rmse_deg": 0.7868650555305442,
+          "roll_mae_deg": 0.8297964946263787,
+          "pitch_mae_deg": 0.6283457618540492
+        }
+      },
+      "0.25Hz": {
+        "n_anchors": 7,
+        "vision_fixed": {
+          "tilt_geodesic_mae_deg": 12.788948829949025,
+          "tilt_geodesic_rmse_deg": 16.830822358846707,
+          "tilt_geodesic_p90_deg": 27.766307217861936,
+          "roll_rmse_deg": 15.400688960794056,
+          "pitch_rmse_deg": 8.622756904270403,
+          "roll_mae_deg": 10.644797618418737,
+          "pitch_mae_deg": 6.311787084051131
+        },
+        "vision_gated": {
+          "tilt_geodesic_mae_deg": 13.12429762671697,
+          "tilt_geodesic_rmse_deg": 17.286714218315147,
+          "tilt_geodesic_p90_deg": 26.835903188166924,
+          "roll_rmse_deg": 15.804199811825624,
+          "pitch_rmse_deg": 8.89426460917944,
+          "roll_mae_deg": 10.995638667108238,
+          "pitch_mae_deg": 6.358416894835306
+        },
+        "gyro_gated": {
+          "tilt_geodesic_mae_deg": 1.3377134431749027,
+          "tilt_geodesic_rmse_deg": 1.4778286228816913,
+          "tilt_geodesic_p90_deg": 2.167202990116537,
+          "roll_rmse_deg": 1.1897101815790043,
+          "pitch_rmse_deg": 0.9629520299845009,
+          "roll_mae_deg": 0.962143968194128,
+          "pitch_mae_deg": 0.8133951218540645
+        }
+      }
+    },
+    "outage_true6dof": {
+      "5s": {
+        "no_imu_hold": {
+          "n_windows": 32,
+          "during_mae_deg": 17.112310480112093,
+          "end_mae_deg": 24.95459651713024
+        },
+        "flow_openloop": {
+          "n_windows": 32,
+          "during_mae_deg": 12.042427511679374,
+          "end_mae_deg": 20.117700529089696
+        },
+        "flow_6axis_cf": {
+          "n_windows": 32,
+          "during_mae_deg": 14.51056391642732,
+          "end_mae_deg": 18.047037355405404
+        },
+        "ours_dual_akf": {
+          "n_windows": 32,
+          "during_mae_deg": 5.68003282242071,
+          "end_mae_deg": 6.398539905074024
+        }
+      },
+      "10s": {
+        "no_imu_hold": {
+          "n_windows": 25,
+          "during_mae_deg": 16.808524136626414,
+          "end_mae_deg": 13.94642952334426
+        },
+        "flow_openloop": {
+          "n_windows": 25,
+          "during_mae_deg": 18.244836313249948,
+          "end_mae_deg": 36.49151410552876
+        },
+        "flow_6axis_cf": {
+          "n_windows": 25,
+          "during_mae_deg": 15.400281064091907,
+          "end_mae_deg": 20.490427917194875
+        },
+        "ours_dual_akf": {
+          "n_windows": 25,
+          "during_mae_deg": 5.945328746940326,
+          "end_mae_deg": 8.138287723606828
+        }
+      }
+    }
+  },
+  "outdoor_1": {
+    "n_frames": 1165,
+    "duration_s": 42.6273307800293,
+    "n_anchors_2hz": 78,
+    "avg_K_vision_akf": 0.3237099248143053,
+    "avg_K_gyro_akf": 0.04744456174248145,
+    "methods": {
+      "0_puffin_world_anchors_only": {
+        "tilt_geodesic_mae_deg": 8.893915281433127,
+        "tilt_geodesic_rmse_deg": 9.989730962668538,
+        "tilt_geodesic_p90_deg": 14.032651693195591,
+        "roll_rmse_deg": 7.245900757766692,
+        "pitch_rmse_deg": 7.123939003309152,
+        "roll_mae_deg": 6.294828882891827,
+        "pitch_mae_deg": 5.490163998938519
+      },
+      "1a_real_imu_raw_accel": {
+        "tilt_geodesic_mae_deg": 14.446306482010721,
+        "tilt_geodesic_rmse_deg": 16.59133707939111,
+        "tilt_geodesic_p90_deg": 25.911760887816847,
+        "roll_rmse_deg": 12.796645263153042,
+        "pitch_rmse_deg": 11.09241688769114,
+        "roll_mae_deg": 10.787804312016222,
+        "pitch_mae_deg": 9.038315923201639
+      },
+      "1b_real_imu_cf_b004": {
+        "tilt_geodesic_mae_deg": 12.439077177655046,
+        "tilt_geodesic_rmse_deg": 13.970644039568818,
+        "tilt_geodesic_p90_deg": 21.657125921003658,
+        "roll_rmse_deg": 6.508037808801633,
+        "pitch_rmse_deg": 12.435576382607126,
+        "roll_mae_deg": 5.390726785814804,
+        "pitch_mae_deg": 10.454975981389204
+      },
+      "1c_real_imu_cf_b002": {
+        "tilt_geodesic_mae_deg": 9.861237291365429,
+        "tilt_geodesic_rmse_deg": 10.851611302550698,
+        "tilt_geodesic_p90_deg": 15.498315433941729,
+        "roll_rmse_deg": 4.108062641524116,
+        "pitch_rmse_deg": 10.07973948541706,
+        "roll_mae_deg": 3.1840321248880685,
+        "pitch_mae_deg": 8.958539726986329
+      },
+      "1d_real_imu_cf_b0005": {
+        "tilt_geodesic_mae_deg": 3.8693579539453062,
+        "tilt_geodesic_rmse_deg": 4.186730409095681,
+        "tilt_geodesic_p90_deg": 5.998442888284329,
+        "roll_rmse_deg": 1.9749511112501077,
+        "pitch_rmse_deg": 3.737579505855863,
+        "roll_mae_deg": 1.7104654733841458,
+        "pitch_mae_deg": 3.401842555394079
+      },
+      "1d_real_imu_cf_b0005_blind_init": {
+        "tilt_geodesic_mae_deg": 3.9051745075166178,
+        "tilt_geodesic_rmse_deg": 4.19830691892031,
+        "tilt_geodesic_p90_deg": 6.005711862209923,
+        "roll_rmse_deg": 1.9832039523051777,
+        "pitch_rmse_deg": 3.7466645392525635,
+        "roll_mae_deg": 1.7152593337545023,
+        "pitch_mae_deg": 3.44462724694292
+      },
+      "1e_real_imu_gated_cf": {
+        "tilt_geodesic_mae_deg": 9.664240444112139,
+        "tilt_geodesic_rmse_deg": 10.792972174872649,
+        "tilt_geodesic_p90_deg": 15.685781997462504,
+        "roll_rmse_deg": 6.917667408402648,
+        "pitch_rmse_deg": 8.625133416724239,
+        "roll_mae_deg": 5.2089173302372735,
+        "pitch_mae_deg": 7.344820039009447
+      },
+      "1f_real_imu_madgwick": {
+        "tilt_geodesic_mae_deg": 8.49464373173462,
+        "tilt_geodesic_rmse_deg": 9.432787536200864,
+        "tilt_geodesic_p90_deg": 13.886156175184,
+        "roll_rmse_deg": 5.811640041797926,
+        "pitch_rmse_deg": 7.630197250317789,
+        "roll_mae_deg": 4.611095695971897,
+        "pitch_mae_deg": 6.423695806485798
+      },
+      "2a_flow_tcn_openloop": {
+        "tilt_geodesic_mae_deg": 24.114607522362007,
+        "tilt_geodesic_rmse_deg": 27.394630860077374,
+        "tilt_geodesic_p90_deg": 45.05063748467331,
+        "roll_rmse_deg": 22.683140488341472,
+        "pitch_rmse_deg": 17.663111123521453,
+        "roll_mae_deg": 17.194792926708356,
+        "pitch_mae_deg": 14.603685133289954
+      },
+      "2b_flow_tcn_6axis_cf": {
+        "tilt_geodesic_mae_deg": 14.698105906542956,
+        "tilt_geodesic_rmse_deg": 15.995234800489092,
+        "tilt_geodesic_p90_deg": 23.692809942941054,
+        "roll_rmse_deg": 4.489952445111436,
+        "pitch_rmse_deg": 15.373400231336673,
+        "roll_mae_deg": 3.6102652869084286,
+        "pitch_mae_deg": 13.829058087786422
+      },
+      "2c_flow_tcn_6axis_gated_cf": {
+        "tilt_geodesic_mae_deg": 14.897528975382675,
+        "tilt_geodesic_rmse_deg": 16.70107997871137,
+        "tilt_geodesic_p90_deg": 25.40215371841516,
+        "roll_rmse_deg": 14.188706730566162,
+        "pitch_rmse_deg": 10.528451776168623,
+        "roll_mae_deg": 10.572321987653774,
+        "pitch_mae_deg": 8.828154874400115
+      },
+      "3a_ours_vision_fixed_2hz": {
+        "tilt_geodesic_mae_deg": 8.938405914039611,
+        "tilt_geodesic_rmse_deg": 9.939952798877016,
+        "tilt_geodesic_p90_deg": 14.759766417968871,
+        "roll_rmse_deg": 5.87872140086647,
+        "pitch_rmse_deg": 8.155128230656613,
+        "roll_mae_deg": 4.899460169800342,
+        "pitch_mae_deg": 6.523204321308552
+      },
+      "3b_ours_vision_gated_2hz": {
+        "tilt_geodesic_mae_deg": 9.585087104985844,
+        "tilt_geodesic_rmse_deg": 10.635572519709292,
+        "tilt_geodesic_p90_deg": 14.831152169520266,
+        "roll_rmse_deg": 8.129439960102179,
+        "pitch_rmse_deg": 7.248484005865547,
+        "roll_mae_deg": 6.353959529959179,
+        "pitch_mae_deg": 5.758577434916544
+      },
+      "3c_ours_vision_gated_blind_init_2hz": {
+        "tilt_geodesic_mae_deg": 9.941825306204596,
+        "tilt_geodesic_rmse_deg": 10.853862271074227,
+        "tilt_geodesic_p90_deg": 14.9671785059432,
+        "roll_rmse_deg": 8.397848542350312,
+        "pitch_rmse_deg": 7.266473565091037,
+        "roll_mae_deg": 6.725431911533572,
+        "pitch_mae_deg": 5.774229222934346
+      },
+      "3d_ablation_no_fov_gate": {
+        "tilt_geodesic_mae_deg": 9.486056910704189,
+        "tilt_geodesic_rmse_deg": 10.560263251888498,
+        "tilt_geodesic_p90_deg": 14.860750958431575,
+        "roll_rmse_deg": 7.959277699475762,
+        "pitch_rmse_deg": 7.313851660493898,
+        "roll_mae_deg": 6.163855752875438,
+        "pitch_mae_deg": 5.837721066972899
+      },
+      "3e_ablation_no_struct_gate": {
+        "tilt_geodesic_mae_deg": 9.585087104985844,
+        "tilt_geodesic_rmse_deg": 10.635572519709292,
+        "tilt_geodesic_p90_deg": 14.831152169520266,
+        "roll_rmse_deg": 8.129439960102179,
+        "pitch_rmse_deg": 7.248484005865547,
+        "roll_mae_deg": 6.353959529959179,
+        "pitch_mae_deg": 5.758577434916544
+      },
+      "3f_ablation_no_mahal_gate": {
+        "tilt_geodesic_mae_deg": 9.469853056160446,
+        "tilt_geodesic_rmse_deg": 10.399481810872222,
+        "tilt_geodesic_p90_deg": 14.615539389727646,
+        "roll_rmse_deg": 7.491335250273354,
+        "pitch_rmse_deg": 7.496012261871017,
+        "roll_mae_deg": 6.030600888196103,
+        "pitch_mae_deg": 6.081206010908999
+      },
+      "4a_ours_gyro_puffin_fixed_2hz": {
+        "tilt_geodesic_mae_deg": 7.824330464006216,
+        "tilt_geodesic_rmse_deg": 8.590611774104788,
+        "tilt_geodesic_p90_deg": 12.792845863243963,
+        "roll_rmse_deg": 5.465828661436489,
+        "pitch_rmse_deg": 6.781535977810572,
+        "roll_mae_deg": 4.710130180074607,
+        "pitch_mae_deg": 5.369131148652895
+      },
+      "4b_ours_gyro_puffin_gated_2hz": {
+        "tilt_geodesic_mae_deg": 3.757150336153486,
+        "tilt_geodesic_rmse_deg": 3.9257680205891465,
+        "tilt_geodesic_p90_deg": 5.499376234761668,
+        "roll_rmse_deg": 3.1445903187522615,
+        "pitch_rmse_deg": 2.539558831693773,
+        "roll_mae_deg": 2.8058479693934317,
+        "pitch_mae_deg": 2.1124726493658357
+      },
+      "4c_ours_gyro_puffin_blind_init_2hz": {
+        "tilt_geodesic_mae_deg": 5.332580516970446,
+        "tilt_geodesic_rmse_deg": 5.543916987026374,
+        "tilt_geodesic_p90_deg": 7.21463440043878,
+        "roll_rmse_deg": 4.605099122594074,
+        "pitch_rmse_deg": 3.329194516446789,
+        "roll_mae_deg": 4.074071830154125,
+        "pitch_mae_deg": 2.773723088682115
+      }
+    },
+    "freq_ablation": {
+      "2.00Hz": {
+        "n_anchors": 78,
+        "vision_fixed": {
+          "tilt_geodesic_mae_deg": 8.938405914039611,
+          "tilt_geodesic_rmse_deg": 9.939952798877016,
+          "tilt_geodesic_p90_deg": 14.759766417968871,
+          "roll_rmse_deg": 5.87872140086647,
+          "pitch_rmse_deg": 8.155128230656613,
+          "roll_mae_deg": 4.899460169800342,
+          "pitch_mae_deg": 6.523204321308552
+        },
+        "vision_gated": {
+          "tilt_geodesic_mae_deg": 9.585087104985844,
+          "tilt_geodesic_rmse_deg": 10.635572519709292,
+          "tilt_geodesic_p90_deg": 14.831152169520266,
+          "roll_rmse_deg": 8.129439960102179,
+          "pitch_rmse_deg": 7.248484005865547,
+          "roll_mae_deg": 6.353959529959179,
+          "pitch_mae_deg": 5.758577434916544
+        },
+        "gyro_gated": {
+          "tilt_geodesic_mae_deg": 3.757150336153486,
+          "tilt_geodesic_rmse_deg": 3.9257680205891465,
+          "tilt_geodesic_p90_deg": 5.499376234761668,
+          "roll_rmse_deg": 3.1445903187522615,
+          "pitch_rmse_deg": 2.539558831693773,
+          "roll_mae_deg": 2.8058479693934317,
+          "pitch_mae_deg": 2.1124726493658357
+        }
+      },
+      "1.00Hz": {
+        "n_anchors": 39,
+        "vision_fixed": {
+          "tilt_geodesic_mae_deg": 9.497186548929502,
+          "tilt_geodesic_rmse_deg": 10.418856197123485,
+          "tilt_geodesic_p90_deg": 15.495427402493863,
+          "roll_rmse_deg": 7.092362366806766,
+          "pitch_rmse_deg": 7.850156824942048,
+          "roll_mae_deg": 5.625173804752168,
+          "pitch_mae_deg": 6.495344726679704
+        },
+        "vision_gated": {
+          "tilt_geodesic_mae_deg": 10.231943410651388,
+          "tilt_geodesic_rmse_deg": 11.090635288197149,
+          "tilt_geodesic_p90_deg": 15.39584251415814,
+          "roll_rmse_deg": 9.488766549002987,
+          "pitch_rmse_deg": 6.353460204990027,
+          "roll_mae_deg": 7.880086958872777,
+          "pitch_mae_deg": 4.985327046932651
+        },
+        "gyro_gated": {
+          "tilt_geodesic_mae_deg": 2.668021422533156,
+          "tilt_geodesic_rmse_deg": 2.8896382090273636,
+          "tilt_geodesic_p90_deg": 4.5147654490307305,
+          "roll_rmse_deg": 2.3178768996132955,
+          "pitch_rmse_deg": 1.8529515307009765,
+          "roll_mae_deg": 1.9985327239838289,
+          "pitch_mae_deg": 1.5077329137384892
+        }
+      },
+      "0.50Hz": {
+        "n_anchors": 20,
+        "vision_fixed": {
+          "tilt_geodesic_mae_deg": 11.60111573122114,
+          "tilt_geodesic_rmse_deg": 12.636618393925966,
+          "tilt_geodesic_p90_deg": 18.45614860701308,
+          "roll_rmse_deg": 11.203647629571007,
+          "pitch_rmse_deg": 6.719274463527178,
+          "roll_mae_deg": 9.330312644576493,
+          "pitch_mae_deg": 5.328798647672473
+        },
+        "vision_gated": {
+          "tilt_geodesic_mae_deg": 12.013855239314255,
+          "tilt_geodesic_rmse_deg": 13.142189517271357,
+          "tilt_geodesic_p90_deg": 18.78186676827943,
+          "roll_rmse_deg": 12.024043142762181,
+          "pitch_rmse_deg": 6.571934863805797,
+          "roll_mae_deg": 10.070258206211523,
+          "pitch_mae_deg": 4.972806979055353
+        },
+        "gyro_gated": {
+          "tilt_geodesic_mae_deg": 1.9889363134843367,
+          "tilt_geodesic_rmse_deg": 2.221121069310753,
+          "tilt_geodesic_p90_deg": 3.5297848208615776,
+          "roll_rmse_deg": 1.7902995205587566,
+          "pitch_rmse_deg": 1.4152247666548243,
+          "roll_mae_deg": 1.442955814830622,
+          "pitch_mae_deg": 1.1342396201861158
+        }
+      },
+      "0.25Hz": {
+        "n_anchors": 10,
+        "vision_fixed": {
+          "tilt_geodesic_mae_deg": 13.73974184463622,
+          "tilt_geodesic_rmse_deg": 15.507323651160617,
+          "tilt_geodesic_p90_deg": 23.744856801133224,
+          "roll_rmse_deg": 13.398808882622575,
+          "pitch_rmse_deg": 9.103882676642396,
+          "roll_mae_deg": 10.8483333720923,
+          "pitch_mae_deg": 7.1645250583807485
+        },
+        "vision_gated": {
+          "tilt_geodesic_mae_deg": 13.641155868318943,
+          "tilt_geodesic_rmse_deg": 15.45723484071875,
+          "tilt_geodesic_p90_deg": 23.72838396605565,
+          "roll_rmse_deg": 13.504878220341952,
+          "pitch_rmse_deg": 8.820843471361764,
+          "roll_mae_deg": 10.956431980959293,
+          "pitch_mae_deg": 6.727769528631359
+        },
+        "gyro_gated": {
+          "tilt_geodesic_mae_deg": 1.9021667651431668,
+          "tilt_geodesic_rmse_deg": 2.092374309465367,
+          "tilt_geodesic_p90_deg": 3.187506992360337,
+          "roll_rmse_deg": 1.6845734655401665,
+          "pitch_rmse_deg": 1.3355788968485365,
+          "roll_mae_deg": 1.4172205759387142,
+          "pitch_mae_deg": 1.0474960640872277
+        }
+      }
+    },
+    "outage_true6dof": {
+      "5s": {
+        "no_imu_hold": {
+          "n_windows": 52,
+          "during_mae_deg": 8.889905630301634,
+          "end_mae_deg": 13.066574155101097
+        },
+        "flow_openloop": {
+          "n_windows": 52,
+          "during_mae_deg": 12.516561595337492,
+          "end_mae_deg": 21.940955109593347
+        },
+        "flow_6axis_cf": {
+          "n_windows": 52,
+          "during_mae_deg": 13.209878574424113,
+          "end_mae_deg": 16.220516657426653
+        },
+        "ours_dual_akf": {
+          "n_windows": 52,
+          "during_mae_deg": 7.842303042365026,
+          "end_mae_deg": 10.223493551143058
+        }
+      },
+      "10s": {
+        "no_imu_hold": {
+          "n_windows": 45,
+          "during_mae_deg": 11.666671763536293,
+          "end_mae_deg": 12.684624770414047
+        },
+        "flow_openloop": {
+          "n_windows": 45,
+          "during_mae_deg": 18.169208464349087,
+          "end_mae_deg": 25.419478715403457
+        },
+        "flow_6axis_cf": {
+          "n_windows": 45,
+          "during_mae_deg": 15.067662648708422,
+          "end_mae_deg": 16.31891251759118
+        },
+        "ours_dual_akf": {
+          "n_windows": 45,
+          "during_mae_deg": 9.14201584697322,
+          "end_mae_deg": 9.788701636943415
+        }
+      }
+    }
+  },
+  "outdoor_5": {
+    "n_frames": 445,
+    "duration_s": 17.615001678466797,
+    "n_anchors_2hz": 30,
+    "avg_K_vision_akf": 0.33435322490263564,
+    "avg_K_gyro_akf": 0.054481206250829174,
+    "methods": {
+      "0_puffin_world_anchors_only": {
+        "tilt_geodesic_mae_deg": 18.45218005791887,
+        "tilt_geodesic_rmse_deg": 23.745004914603694,
+        "tilt_geodesic_p90_deg": 37.87141304062542,
+        "roll_rmse_deg": 7.3640574154659895,
+        "pitch_rmse_deg": 22.70201198872719,
+        "roll_mae_deg": 6.280553054914331,
+        "pitch_mae_deg": 15.916611769994317
+      },
+      "1a_real_imu_raw_accel": {
+        "tilt_geodesic_mae_deg": 21.16684918844099,
+        "tilt_geodesic_rmse_deg": 23.987228950414657,
+        "tilt_geodesic_p90_deg": 35.58293282701247,
+        "roll_rmse_deg": 13.010860456480538,
+        "pitch_rmse_deg": 20.620687339325922,
+        "roll_mae_deg": 10.148595737802696,
+        "pitch_mae_deg": 17.22717875393805
+      },
+      "1b_real_imu_cf_b004": {
+        "tilt_geodesic_mae_deg": 17.256122861904345,
+        "tilt_geodesic_rmse_deg": 20.17732399083407,
+        "tilt_geodesic_p90_deg": 30.895725579615643,
+        "roll_rmse_deg": 5.71748554540071,
+        "pitch_rmse_deg": 19.51053713705658,
+        "roll_mae_deg": 4.785750275774296,
+        "pitch_mae_deg": 16.26249418655169
+      },
+      "1c_real_imu_cf_b002": {
+        "tilt_geodesic_mae_deg": 13.441657978650827,
+        "tilt_geodesic_rmse_deg": 15.837984126683956,
+        "tilt_geodesic_p90_deg": 26.376904687137028,
+        "roll_rmse_deg": 2.506949833477746,
+        "pitch_rmse_deg": 15.687119979697297,
+        "roll_mae_deg": 2.114825793765803,
+        "pitch_mae_deg": 13.200029566493086
+      },
+      "1d_real_imu_cf_b0005": {
+        "tilt_geodesic_mae_deg": 4.491356278771981,
+        "tilt_geodesic_rmse_deg": 5.452990392199999,
+        "tilt_geodesic_p90_deg": 8.60821818325955,
+        "roll_rmse_deg": 1.5868055152524472,
+        "pitch_rmse_deg": 5.25412977436951,
+        "roll_mae_deg": 1.2353878512757852,
+        "pitch_mae_deg": 4.120237920521747
+      },
+      "1d_real_imu_cf_b0005_blind_init": {
+        "tilt_geodesic_mae_deg": 4.59569352590656,
+        "tilt_geodesic_rmse_deg": 5.452882711362102,
+        "tilt_geodesic_p90_deg": 8.486746459444488,
+        "roll_rmse_deg": 1.6475613107905915,
+        "pitch_rmse_deg": 5.238748944870164,
+        "roll_mae_deg": 1.3358458962283488,
+        "pitch_mae_deg": 4.192634238085545
+      },
+      "1e_real_imu_gated_cf": {
+        "tilt_geodesic_mae_deg": 8.530296131128226,
+        "tilt_geodesic_rmse_deg": 9.971589129928374,
+        "tilt_geodesic_p90_deg": 16.4942469148333,
+        "roll_rmse_deg": 3.5208027877015944,
+        "pitch_rmse_deg": 9.454697998681729,
+        "roll_mae_deg": 2.5669686416349218,
+        "pitch_mae_deg": 7.6500356957048625
+      },
+      "1f_real_imu_madgwick": {
+        "tilt_geodesic_mae_deg": 7.144662132436221,
+        "tilt_geodesic_rmse_deg": 7.94918445114175,
+        "tilt_geodesic_p90_deg": 11.47339754107151,
+        "roll_rmse_deg": 2.868627743074888,
+        "pitch_rmse_deg": 7.5706925239874465,
+        "roll_mae_deg": 2.3950105585927832,
+        "pitch_mae_deg": 6.578478212373089
+      },
+      "2a_flow_tcn_openloop": {
+        "tilt_geodesic_mae_deg": 16.327386962594204,
+        "tilt_geodesic_rmse_deg": 18.335408333534886,
+        "tilt_geodesic_p90_deg": 27.238615879513436,
+        "roll_rmse_deg": 16.734126094038288,
+        "pitch_rmse_deg": 12.686102131832584,
+        "roll_mae_deg": 13.92279437474976,
+        "pitch_mae_deg": 9.905937790471837
+      },
+      "2b_flow_tcn_6axis_cf": {
+        "tilt_geodesic_mae_deg": 24.243377159104412,
+        "tilt_geodesic_rmse_deg": 28.094449820132336,
+        "tilt_geodesic_p90_deg": 41.230392240333146,
+        "roll_rmse_deg": 5.482040120977696,
+        "pitch_rmse_deg": 27.62150375810706,
+        "roll_mae_deg": 4.372323816111021,
+        "pitch_mae_deg": 23.267640762786165
+      },
+      "2c_flow_tcn_6axis_gated_cf": {
+        "tilt_geodesic_mae_deg": 22.724210237874313,
+        "tilt_geodesic_rmse_deg": 25.797372087639147,
+        "tilt_geodesic_p90_deg": 38.80930484606868,
+        "roll_rmse_deg": 14.099235378154448,
+        "pitch_rmse_deg": 22.656532096847467,
+        "roll_mae_deg": 9.704910095370998,
+        "pitch_mae_deg": 18.627123244338893
+      },
+      "3a_ours_vision_fixed_2hz": {
+        "tilt_geodesic_mae_deg": 18.8199604584683,
+        "tilt_geodesic_rmse_deg": 23.9499684379108,
+        "tilt_geodesic_p90_deg": 39.45463271626454,
+        "roll_rmse_deg": 6.103239436472103,
+        "pitch_rmse_deg": 23.256434331435244,
+        "roll_mae_deg": 5.2531044657840456,
+        "pitch_mae_deg": 16.99348135653614
+      },
+      "3b_ours_vision_gated_2hz": {
+        "tilt_geodesic_mae_deg": 18.346358196207987,
+        "tilt_geodesic_rmse_deg": 22.551185938061,
+        "tilt_geodesic_p90_deg": 32.51797736833725,
+        "roll_rmse_deg": 6.97875137559946,
+        "pitch_rmse_deg": 21.629839321244443,
+        "roll_mae_deg": 5.752440281679505,
+        "pitch_mae_deg": 15.919233223832904
+      },
+      "3c_ours_vision_gated_blind_init_2hz": {
+        "tilt_geodesic_mae_deg": 18.937368459699254,
+        "tilt_geodesic_rmse_deg": 22.776866056463884,
+        "tilt_geodesic_p90_deg": 32.520857793325,
+        "roll_rmse_deg": 7.652663327918238,
+        "pitch_rmse_deg": 21.641503037284018,
+        "roll_mae_deg": 6.359568445197216,
+        "pitch_mae_deg": 16.037047373670244
+      },
+      "3d_ablation_no_fov_gate": {
+        "tilt_geodesic_mae_deg": 18.314181036955826,
+        "tilt_geodesic_rmse_deg": 22.555525916969376,
+        "tilt_geodesic_p90_deg": 32.25147468619164,
+        "roll_rmse_deg": 6.900733701863345,
+        "pitch_rmse_deg": 21.655593816144926,
+        "roll_mae_deg": 5.73595566380246,
+        "pitch_mae_deg": 15.911191785014676
+      },
+      "3e_ablation_no_struct_gate": {
+        "tilt_geodesic_mae_deg": 18.346358196207987,
+        "tilt_geodesic_rmse_deg": 22.551185938061,
+        "tilt_geodesic_p90_deg": 32.51797736833725,
+        "roll_rmse_deg": 6.97875137559946,
+        "pitch_rmse_deg": 21.629839321244443,
+        "roll_mae_deg": 5.752440281679505,
+        "pitch_mae_deg": 15.919233223832904
+      },
+      "3f_ablation_no_mahal_gate": {
+        "tilt_geodesic_mae_deg": 18.65351583594766,
+        "tilt_geodesic_rmse_deg": 23.225197762171433,
+        "tilt_geodesic_p90_deg": 36.383460161747216,
+        "roll_rmse_deg": 6.234515449186994,
+        "pitch_rmse_deg": 22.4904241709693,
+        "roll_mae_deg": 5.118606118975326,
+        "pitch_mae_deg": 16.574028197500454
+      },
+      "4a_ours_gyro_puffin_fixed_2hz": {
+        "tilt_geodesic_mae_deg": 15.18412949135236,
+        "tilt_geodesic_rmse_deg": 18.777944222244614,
+        "tilt_geodesic_p90_deg": 28.56158299031583,
+        "roll_rmse_deg": 5.378207403203875,
+        "pitch_rmse_deg": 18.119477944390606,
+        "roll_mae_deg": 4.713280055690108,
+        "pitch_mae_deg": 13.576137675770582
+      },
+      "4b_ours_gyro_puffin_gated_2hz": {
+        "tilt_geodesic_mae_deg": 4.574112690532042,
+        "tilt_geodesic_rmse_deg": 4.895307101629559,
+        "tilt_geodesic_p90_deg": 6.647573060104453,
+        "roll_rmse_deg": 5.396747647622391,
+        "pitch_rmse_deg": 2.433199669343553,
+        "roll_mae_deg": 4.609892625370626,
+        "pitch_mae_deg": 1.8949062177623301
+      },
+      "4c_ours_gyro_puffin_blind_init_2hz": {
+        "tilt_geodesic_mae_deg": 7.959910711308209,
+        "tilt_geodesic_rmse_deg": 8.072935551491774,
+        "tilt_geodesic_p90_deg": 9.637075011363471,
+        "roll_rmse_deg": 8.404757842093984,
+        "pitch_rmse_deg": 4.2104094179263285,
+        "roll_mae_deg": 7.693262459055605,
+        "pitch_mae_deg": 3.328144784071417
+      }
+    },
+    "freq_ablation": {
+      "2.00Hz": {
+        "n_anchors": 30,
+        "vision_fixed": {
+          "tilt_geodesic_mae_deg": 18.8199604584683,
+          "tilt_geodesic_rmse_deg": 23.9499684379108,
+          "tilt_geodesic_p90_deg": 39.45463271626454,
+          "roll_rmse_deg": 6.103239436472103,
+          "pitch_rmse_deg": 23.256434331435244,
+          "roll_mae_deg": 5.2531044657840456,
+          "pitch_mae_deg": 16.99348135653614
+        },
+        "vision_gated": {
+          "tilt_geodesic_mae_deg": 18.346358196207987,
+          "tilt_geodesic_rmse_deg": 22.551185938061,
+          "tilt_geodesic_p90_deg": 32.51797736833725,
+          "roll_rmse_deg": 6.97875137559946,
+          "pitch_rmse_deg": 21.629839321244443,
+          "roll_mae_deg": 5.752440281679505,
+          "pitch_mae_deg": 15.919233223832904
+        },
+        "gyro_gated": {
+          "tilt_geodesic_mae_deg": 4.574112690532042,
+          "tilt_geodesic_rmse_deg": 4.895307101629559,
+          "tilt_geodesic_p90_deg": 6.647573060104453,
+          "roll_rmse_deg": 5.396747647622391,
+          "pitch_rmse_deg": 2.433199669343553,
+          "roll_mae_deg": 4.609892625370626,
+          "pitch_mae_deg": 1.8949062177623301
+        }
+      },
+      "1.00Hz": {
+        "n_anchors": 15,
+        "vision_fixed": {
+          "tilt_geodesic_mae_deg": 18.831533352358946,
+          "tilt_geodesic_rmse_deg": 22.961965320639855,
+          "tilt_geodesic_p90_deg": 36.00653729964882,
+          "roll_rmse_deg": 7.499141230477651,
+          "pitch_rmse_deg": 21.852542371307823,
+          "roll_mae_deg": 6.147795378919251,
+          "pitch_mae_deg": 16.08812512043306
+        },
+        "vision_gated": {
+          "tilt_geodesic_mae_deg": 18.539913308495496,
+          "tilt_geodesic_rmse_deg": 21.584050678521837,
+          "tilt_geodesic_p90_deg": 29.720149919914167,
+          "roll_rmse_deg": 9.663679131617016,
+          "pitch_rmse_deg": 19.74368255812966,
+          "roll_mae_deg": 7.890212265771554,
+          "pitch_mae_deg": 15.211052911615958
+        },
+        "gyro_gated": {
+          "tilt_geodesic_mae_deg": 3.405957359995784,
+          "tilt_geodesic_rmse_deg": 3.672922567301933,
+          "tilt_geodesic_p90_deg": 4.875962192811304,
+          "roll_rmse_deg": 4.17726427848288,
+          "pitch_rmse_deg": 1.6510139930396006,
+          "roll_mae_deg": 3.5479761592186785,
+          "pitch_mae_deg": 1.2046188921317593
+        }
+      },
+      "0.50Hz": {
+        "n_anchors": 8,
+        "vision_fixed": {
+          "tilt_geodesic_mae_deg": 19.643471039222202,
+          "tilt_geodesic_rmse_deg": 22.6902386884694,
+          "tilt_geodesic_p90_deg": 31.952859039317026,
+          "roll_rmse_deg": 12.284782975133139,
+          "pitch_rmse_deg": 19.896527182692147,
+          "roll_mae_deg": 9.331396622730042,
+          "pitch_mae_deg": 15.40118551909216
+        },
+        "vision_gated": {
+          "tilt_geodesic_mae_deg": 19.51467094299928,
+          "tilt_geodesic_rmse_deg": 21.58505019804582,
+          "tilt_geodesic_p90_deg": 32.45789067914209,
+          "roll_rmse_deg": 15.049339940038294,
+          "pitch_rmse_deg": 17.516036525967024,
+          "roll_mae_deg": 12.053616960083264,
+          "pitch_mae_deg": 14.105379358069348
+        },
+        "gyro_gated": {
+          "tilt_geodesic_mae_deg": 2.1532536165817393,
+          "tilt_geodesic_rmse_deg": 2.344575221447291,
+          "tilt_geodesic_p90_deg": 3.238318444527743,
+          "roll_rmse_deg": 2.6722826960431956,
+          "pitch_rmse_deg": 0.9986279452865925,
+          "roll_mae_deg": 2.288215581181008,
+          "pitch_mae_deg": 0.7869514648470657
+        }
+      },
+      "0.25Hz": {
+        "n_anchors": 4,
+        "vision_fixed": {
+          "tilt_geodesic_mae_deg": 21.32940038665691,
+          "tilt_geodesic_rmse_deg": 23.31922343551479,
+          "tilt_geodesic_p90_deg": 34.51041749774819,
+          "roll_rmse_deg": 17.182377718483984,
+          "pitch_rmse_deg": 18.37611142925005,
+          "roll_mae_deg": 12.927013601658274,
+          "pitch_mae_deg": 14.907113546465908
+        },
+        "vision_gated": {
+          "tilt_geodesic_mae_deg": 20.791599107083908,
+          "tilt_geodesic_rmse_deg": 22.55485247286456,
+          "tilt_geodesic_p90_deg": 32.63746829415991,
+          "roll_rmse_deg": 18.740261749861578,
+          "pitch_rmse_deg": 16.83686155991398,
+          "roll_mae_deg": 15.204053376936551,
+          "pitch_mae_deg": 13.992192733420021
+        },
+        "gyro_gated": {
+          "tilt_geodesic_mae_deg": 1.7505157167143899,
+          "tilt_geodesic_rmse_deg": 1.9482553775085119,
+          "tilt_geodesic_p90_deg": 2.8832607149085914,
+          "roll_rmse_deg": 2.157757480396626,
+          "pitch_rmse_deg": 0.9168163604786933,
+          "roll_mae_deg": 1.8211084674216806,
+          "pitch_mae_deg": 0.7385425634050465
+        }
+      }
+    },
+    "outage_true6dof": {
+      "5s": {
+        "no_imu_hold": {
+          "n_windows": 16,
+          "during_mae_deg": 15.127554736299693,
+          "end_mae_deg": 20.692678916293147
+        },
+        "flow_openloop": {
+          "n_windows": 16,
+          "during_mae_deg": 12.59786969848286,
+          "end_mae_deg": 22.49890481119946
+        },
+        "flow_6axis_cf": {
+          "n_windows": 16,
+          "during_mae_deg": 20.86053200161291,
+          "end_mae_deg": 29.609011974415672
+        },
+        "ours_dual_akf": {
+          "n_windows": 16,
+          "during_mae_deg": 12.304320167824663,
+          "end_mae_deg": 21.094789966046477
+        }
+      },
+      "10s": {
+        "no_imu_hold": {
+          "n_windows": 10,
+          "during_mae_deg": 18.246463279127788,
+          "end_mae_deg": 22.726544910484343
+        },
+        "flow_openloop": {
+          "n_windows": 10,
+          "during_mae_deg": 16.92744351273765,
+          "end_mae_deg": 22.205232108254297
+        },
+        "flow_6axis_cf": {
+          "n_windows": 10,
+          "during_mae_deg": 24.723056295670744,
+          "end_mae_deg": 33.57328763605688
+        },
+        "ours_dual_akf": {
+          "n_windows": 10,
+          "during_mae_deg": 16.553501524919426,
+          "end_mae_deg": 25.60510308039868
+        }
+      }
+    }
+  }
+}

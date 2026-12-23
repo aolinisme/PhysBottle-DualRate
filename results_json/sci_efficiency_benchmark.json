@@ -1,0 +1,16 @@
+{
+  "flow32r_tcn": {
+    "params": 316582,
+    "cpu_ms_per_frame": 5.428,
+    "gpu_ms_per_frame": 2.645,
+    "gpu_fps": 378.0
+  },
+  "puffin_world_caption": {
+    "params_total": 1664609097,
+    "params_ve": 651642889,
+    "params_llm": 1006672704,
+    "params_proj": 6293504,
+    "vram_gb": 3.27,
+    "measured_s_per_frame_bs8": 1.22
+  }
+}

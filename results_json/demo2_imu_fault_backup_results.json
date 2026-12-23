@@ -1,0 +1,90 @@
+{
+  "uzh_indoor_9": {
+    "bus_dropout": {
+      "fault_window_s": [
+        10.0,
+        18.0
+      ],
+      "detection_recall_pct": 100.0,
+      "false_positive_rate_pct": 1.61,
+      "during_fault_mae_no_backup_deg": 17.94,
+      "during_fault_max_no_backup_deg": 30.95,
+      "during_fault_mae_with_backup_deg": 6.14,
+      "during_fault_max_with_backup_deg": 15.23,
+      "full_seq_mae_no_backup_deg": 13.35,
+      "full_seq_mae_with_backup_deg": 3.53
+    },
+    "vibration_sat": {
+      "fault_window_s": [
+        10.0,
+        18.0
+      ],
+      "detection_recall_pct": 99.5,
+      "false_positive_rate_pct": 1.61,
+      "during_fault_mae_no_backup_deg": 10.79,
+      "during_fault_max_no_backup_deg": 15.12,
+      "during_fault_mae_with_backup_deg": 6.09,
+      "during_fault_max_with_backup_deg": 15.14,
+      "full_seq_mae_no_backup_deg": 6.92,
+      "full_seq_mae_with_backup_deg": 3.52
+    },
+    "acoustic_gyro_attack": {
+      "fault_window_s": [
+        10.0,
+        18.0
+      ],
+      "detection_recall_pct": 97.1,
+      "false_positive_rate_pct": 2.14,
+      "during_fault_mae_no_backup_deg": 65.4,
+      "during_fault_max_no_backup_deg": 122.28,
+      "during_fault_mae_with_backup_deg": 7.33,
+      "during_fault_max_with_backup_deg": 20.81,
+      "full_seq_mae_no_backup_deg": 62.03,
+      "full_seq_mae_with_backup_deg": 3.9
+    }
+  },
+  "euroc_V1_02": {
+    "bus_dropout": {
+      "fault_window_s": [
+        30.0,
+        38.0
+      ],
+      "detection_recall_pct": 100.0,
+      "false_positive_rate_pct": 0.26,
+      "during_fault_mae_no_backup_deg": 29.79,
+      "during_fault_max_no_backup_deg": 44.96,
+      "during_fault_mae_with_backup_deg": 9.57,
+      "during_fault_max_with_backup_deg": 32.21,
+      "full_seq_mae_no_backup_deg": 6.14,
+      "full_seq_mae_with_backup_deg": 2.62
+    },
+    "vibration_sat": {
+      "fault_window_s": [
+        30.0,
+        38.0
+      ],
+      "detection_recall_pct": 99.4,
+      "false_positive_rate_pct": 0.26,
+      "during_fault_mae_no_backup_deg": 11.85,
+      "during_fault_max_no_backup_deg": 18.13,
+      "during_fault_mae_with_backup_deg": 8.56,
+      "during_fault_max_with_backup_deg": 32.06,
+      "full_seq_mae_no_backup_deg": 3.7,
+      "full_seq_mae_with_backup_deg": 2.53
+    },
+    "acoustic_gyro_attack": {
+      "fault_window_s": [
+        30.0,
+        38.0
+      ],
+      "detection_recall_pct": 96.3,
+      "false_positive_rate_pct": 0.46,
+      "during_fault_mae_no_backup_deg": 47.92,
+      "during_fault_max_no_backup_deg": 87.86,
+      "during_fault_mae_with_backup_deg": 5.5,
+      "during_fault_max_with_backup_deg": 24.83,
+      "full_seq_mae_no_backup_deg": 9.67,
+      "full_seq_mae_with_backup_deg": 2.31
+    }
+  }
+}

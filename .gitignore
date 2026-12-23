@@ -1,0 +1,44 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Large datasets, bags, caches, and model weights
+*.bag
+*.zip
+*.tar
+*.tar.gz
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+processed_*/
+euroc_data/
+kitti_data/
+tumvi_data/
+raw_data/
+checkpoints/
+weights/
+
+# Office & LaTeX build artifacts
+*.docx
+*.pptx
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+.DS_Store
+Thumbs.db

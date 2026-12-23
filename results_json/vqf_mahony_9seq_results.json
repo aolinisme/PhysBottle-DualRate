@@ -1,0 +1,109 @@
+{
+  "uzh_fpv": {
+    "indoor_9": {
+      "mahony_mae_deg": 13.68,
+      "mahony_rmse_deg": 15.42,
+      "vqf_30hz_mae_deg": 6.88,
+      "vqf_30hz_rmse_deg": 7.67,
+      "vqf_500hz_native_mae_deg": 5.95,
+      "vqf_500hz_native_rmse_deg": 6.84
+    },
+    "outdoor_1": {
+      "mahony_mae_deg": 11.82,
+      "mahony_rmse_deg": 13.57,
+      "vqf_30hz_mae_deg": 7.9,
+      "vqf_30hz_rmse_deg": 8.93,
+      "vqf_500hz_native_mae_deg": 8.1,
+      "vqf_500hz_native_rmse_deg": 8.96
+    },
+    "outdoor_5": {
+      "mahony_mae_deg": 17.55,
+      "mahony_rmse_deg": 20.46,
+      "vqf_30hz_mae_deg": 13.27,
+      "vqf_30hz_rmse_deg": 14.77,
+      "vqf_500hz_native_mae_deg": 11.01,
+      "vqf_500hz_native_rmse_deg": 13.57
+    },
+    "mean_3seqs": {
+      "mahony_mae_deg": 14.35,
+      "mahony_rmse_deg": 16.48,
+      "vqf_30hz_mae_deg": 9.35,
+      "vqf_30hz_rmse_deg": 10.46,
+      "vqf_500hz_native_mae_deg": 8.35,
+      "vqf_500hz_native_rmse_deg": 9.79
+    }
+  },
+  "euroc_mav": {
+    "V1_02_medium": {
+      "mahony_mae_deg": 3.01,
+      "vqf_20hz_mae_deg": 1.32,
+      "vqf_200hz_raw_mae_deg": 5.12,
+      "vqf_200hz_unbiased_mae_deg": 1.25
+    },
+    "V1_03_difficult": {
+      "mahony_mae_deg": 2.52,
+      "vqf_20hz_mae_deg": 1.36,
+      "vqf_200hz_raw_mae_deg": 4.39,
+      "vqf_200hz_unbiased_mae_deg": 1.32
+    },
+    "MH_01_easy": {
+      "mahony_mae_deg": 1.33,
+      "vqf_20hz_mae_deg": 1.15,
+      "vqf_200hz_raw_mae_deg": 5.14,
+      "vqf_200hz_unbiased_mae_deg": 1.14
+    },
+    "mean_3seqs": {
+      "mahony_mae_deg": 2.29,
+      "vqf_20hz_mae_deg": 1.28,
+      "vqf_200hz_raw_mae_deg": 4.88,
+      "vqf_200hz_unbiased_mae_deg": 1.24
+    }
+  },
+  "kitti_raw": {
+    "drive_0009": {
+      "mahony_mae_deg": 4.17,
+      "vqf_10hz_mae_deg": 3.88
+    },
+    "drive_0051": {
+      "mahony_mae_deg": 3.74,
+      "vqf_10hz_mae_deg": 3.47
+    },
+    "drive_0056": {
+      "mahony_mae_deg": 2.02,
+      "vqf_10hz_mae_deg": 1.84
+    },
+    "mean_3seqs": {
+      "mahony_mae_deg": 3.31,
+      "vqf_10hz_mae_deg": 3.06
+    }
+  },
+  "high_g_uzh_pooled": {
+    "low_g (<1.0)": {
+      "n": 1343,
+      "raw_accel": 13.73,
+      "mahony": 10.66,
+      "madgwick": 7.22,
+      "vqf": 7.02,
+      "ours_0_5hz": 1.82,
+      "ours_0_25hz": 1.7
+    },
+    "mid_g (1-3)": {
+      "n": 900,
+      "raw_accel": 21.7,
+      "mahony": 16.16,
+      "madgwick": 6.66,
+      "vqf": 9.8,
+      "ours_0_5hz": 1.53,
+      "ours_0_25hz": 1.61
+    },
+    "high_g (>=3.0)": {
+      "n": 133,
+      "raw_accel": 29.57,
+      "mahony": 24.07,
+      "madgwick": 8.52,
+      "vqf": 15.98,
+      "ours_0_5hz": 2.31,
+      "ours_0_25hz": 2.13
+    }
+  }
+}

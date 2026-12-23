@@ -1,0 +1,98 @@
+{
+  "V1_02_medium": {
+    "seq": "V1_02_medium",
+    "n_frames": 1671,
+    "duration_s": 83.5,
+    "n_anchors_1hz": 84,
+    "zeroshot_flow_gyro_mae_rad_s": 0.1151,
+    "puffin_1hz_singleframe_mae_deg": 1.47,
+    "methods_mae_deg": {
+      "hw_raw_accel": 5.78,
+      "hw_gated_cf": 2.42,
+      "hw_madgwick": 3.03,
+      "pure_flow_openloop": 33.5,
+      "ours_pure_vision_fixed": 5.46,
+      "ours_pure_vision_s2akf": 6.75,
+      "ours_pure_vision_blind": 6.77,
+      "ours_vi_1_0hz": 1.21,
+      "ours_vi_0_5hz": 1.34,
+      "ours_vi_0_25hz": 1.48
+    },
+    "outage_5s_end_deg": {
+      "flow_openloop": 16.5,
+      "ours_s2akf": 7.12
+    },
+    "outage_10s_end_deg": {
+      "flow_openloop": 17.36,
+      "ours_s2akf": 6.7
+    }
+  },
+  "V1_03_difficult": {
+    "seq": "V1_03_difficult",
+    "n_frames": 2094,
+    "duration_s": 104.6,
+    "n_anchors_1hz": 105,
+    "zeroshot_flow_gyro_mae_rad_s": 0.1409,
+    "puffin_1hz_singleframe_mae_deg": 2.17,
+    "methods_mae_deg": {
+      "hw_raw_accel": 7.87,
+      "hw_gated_cf": 2.41,
+      "hw_madgwick": 2.42,
+      "pure_flow_openloop": 14.82,
+      "ours_pure_vision_fixed": 5.09,
+      "ours_pure_vision_s2akf": 5.66,
+      "ours_pure_vision_blind": 5.74,
+      "ours_vi_1_0hz": 1.39,
+      "ours_vi_0_5hz": 1.34,
+      "ours_vi_0_25hz": 1.29
+    },
+    "outage_5s_end_deg": {
+      "flow_openloop": 12.29,
+      "ours_s2akf": 6.47
+    },
+    "outage_10s_end_deg": {
+      "flow_openloop": 16.22,
+      "ours_s2akf": 6.37
+    }
+  },
+  "MH_01_easy": {
+    "seq": "MH_01_easy",
+    "n_frames": 3638,
+    "duration_s": 181.8,
+    "n_anchors_1hz": 182,
+    "zeroshot_flow_gyro_mae_rad_s": 0.0476,
+    "puffin_1hz_singleframe_mae_deg": 1.29,
+    "methods_mae_deg": {
+      "hw_raw_accel": 2.54,
+      "hw_gated_cf": 1.25,
+      "hw_madgwick": 1.6,
+      "pure_flow_openloop": 44.74,
+      "ours_pure_vision_fixed": 2.95,
+      "ours_pure_vision_s2akf": 3.71,
+      "ours_pure_vision_blind": 3.71,
+      "ours_vi_1_0hz": 1.73,
+      "ours_vi_0_5hz": 1.92,
+      "ours_vi_0_25hz": 2.18
+    },
+    "outage_5s_end_deg": {
+      "flow_openloop": 8.37,
+      "ours_s2akf": 3.91
+    },
+    "outage_10s_end_deg": {
+      "flow_openloop": 11.98,
+      "ours_s2akf": 3.73
+    }
+  },
+  "mean_3seqs": {
+    "hw_raw_accel": 5.4,
+    "hw_gated_cf": 2.03,
+    "hw_madgwick": 2.35,
+    "pure_flow_openloop": 31.02,
+    "ours_pure_vision_fixed": 4.5,
+    "ours_pure_vision_s2akf": 5.37,
+    "ours_pure_vision_blind": 5.41,
+    "ours_vi_1_0hz": 1.44,
+    "ours_vi_0_5hz": 1.53,
+    "ours_vi_0_25hz": 1.65
+  }
+}

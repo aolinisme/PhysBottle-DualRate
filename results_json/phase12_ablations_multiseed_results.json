@@ -1,0 +1,451 @@
+{
+  "gate_ablation": {
+    "vi_2hz": {
+      "fixed_no_gate": {
+        "label": "Fixed alpha (No Cov / No Gate)",
+        "indoor_9": 1.08,
+        "indoor_9_rmse": 1.23,
+        "outdoor_1": 7.82,
+        "outdoor_1_rmse": 8.59,
+        "outdoor_5": 15.18,
+        "outdoor_5_rmse": 18.78,
+        "mean_mae": 8.03,
+        "mean_rmse": 9.53
+      },
+      "akf_no_gates": {
+        "label": "S2-AKF Base (Cov Only, No Gates)",
+        "indoor_9": 0.91,
+        "indoor_9_rmse": 1.06,
+        "outdoor_1": 3.59,
+        "outdoor_1_rmse": 3.77,
+        "outdoor_5": 5.49,
+        "outdoor_5_rmse": 6.05,
+        "mean_mae": 3.33,
+        "mean_rmse": 3.63
+      },
+      "akf_fov_only": {
+        "label": "+ vFoV Consistency Gate Only",
+        "indoor_9": 0.91,
+        "indoor_9_rmse": 1.07,
+        "outdoor_1": 3.51,
+        "outdoor_1_rmse": 3.68,
+        "outdoor_5": 5.29,
+        "outdoor_5_rmse": 5.85,
+        "mean_mae": 3.24,
+        "mean_rmse": 3.53
+      },
+      "akf_struct_only": {
+        "label": "+ Vertical Struct Gate Only",
+        "indoor_9": 0.91,
+        "indoor_9_rmse": 1.06,
+        "outdoor_1": 3.59,
+        "outdoor_1_rmse": 3.77,
+        "outdoor_5": 5.49,
+        "outdoor_5_rmse": 6.05,
+        "mean_mae": 3.33,
+        "mean_rmse": 3.63
+      },
+      "akf_nis_only": {
+        "label": "+ Mahalanobis NIS Gate Only",
+        "indoor_9": 0.91,
+        "indoor_9_rmse": 1.06,
+        "outdoor_1": 3.89,
+        "outdoor_1_rmse": 4.06,
+        "outdoor_5": 4.73,
+        "outdoor_5_rmse": 5.04,
+        "mean_mae": 3.18,
+        "mean_rmse": 3.39
+      },
+      "akf_fov_struct": {
+        "label": "+ vFoV + Struct Gates (No NIS)",
+        "indoor_9": 0.91,
+        "indoor_9_rmse": 1.07,
+        "outdoor_1": 3.51,
+        "outdoor_1_rmse": 3.68,
+        "outdoor_5": 5.29,
+        "outdoor_5_rmse": 5.85,
+        "mean_mae": 3.24,
+        "mean_rmse": 3.53
+      },
+      "akf_full_chordal": {
+        "label": "Full S2-AKF (All 3 Gates, Chordal)",
+        "indoor_9": 0.91,
+        "indoor_9_rmse": 1.07,
+        "outdoor_1": 3.76,
+        "outdoor_1_rmse": 3.93,
+        "outdoor_5": 4.57,
+        "outdoor_5_rmse": 4.9,
+        "mean_mae": 3.08,
+        "mean_rmse": 3.3
+      },
+      "akf_full_slerp": {
+        "label": "Full S2-AKF (All 3 Gates, Exact SLERP)",
+        "indoor_9": 0.91,
+        "indoor_9_rmse": 1.07,
+        "outdoor_1": 3.76,
+        "outdoor_1_rmse": 3.93,
+        "outdoor_5": 4.59,
+        "outdoor_5_rmse": 4.92,
+        "mean_mae": 3.09,
+        "mean_rmse": 3.3
+      }
+    },
+    "pure_vision_2hz": {
+      "fixed_no_gate": {
+        "label": "Fixed alpha (No Cov / No Gate)",
+        "indoor_9": 3.42,
+        "indoor_9_rmse": 4.7,
+        "outdoor_1": 8.94,
+        "outdoor_1_rmse": 9.94,
+        "outdoor_5": 18.82,
+        "outdoor_5_rmse": 23.95,
+        "mean_mae": 10.39,
+        "mean_rmse": 12.86
+      },
+      "akf_no_gates": {
+        "label": "S2-AKF Base (Cov Only, No Gates)",
+        "indoor_9": 5.32,
+        "indoor_9_rmse": 7.19,
+        "outdoor_1": 9.35,
+        "outdoor_1_rmse": 10.29,
+        "outdoor_5": 18.62,
+        "outdoor_5_rmse": 23.23,
+        "mean_mae": 11.1,
+        "mean_rmse": 13.57
+      },
+      "akf_fov_only": {
+        "label": "+ vFoV Consistency Gate Only",
+        "indoor_9": 5.38,
+        "indoor_9_rmse": 7.24,
+        "outdoor_1": 9.47,
+        "outdoor_1_rmse": 10.4,
+        "outdoor_5": 18.65,
+        "outdoor_5_rmse": 23.23,
+        "mean_mae": 11.17,
+        "mean_rmse": 13.62
+      },
+      "akf_struct_only": {
+        "label": "+ Vertical Struct Gate Only",
+        "indoor_9": 5.32,
+        "indoor_9_rmse": 7.19,
+        "outdoor_1": 9.35,
+        "outdoor_1_rmse": 10.29,
+        "outdoor_5": 18.62,
+        "outdoor_5_rmse": 23.23,
+        "mean_mae": 11.1,
+        "mean_rmse": 13.57
+      },
+      "akf_nis_only": {
+        "label": "+ Mahalanobis NIS Gate Only",
+        "indoor_9": 5.68,
+        "indoor_9_rmse": 7.98,
+        "outdoor_1": 9.49,
+        "outdoor_1_rmse": 10.56,
+        "outdoor_5": 18.31,
+        "outdoor_5_rmse": 22.56,
+        "mean_mae": 11.16,
+        "mean_rmse": 13.7
+      },
+      "akf_fov_struct": {
+        "label": "+ vFoV + Struct Gates (No NIS)",
+        "indoor_9": 5.38,
+        "indoor_9_rmse": 7.24,
+        "outdoor_1": 9.47,
+        "outdoor_1_rmse": 10.4,
+        "outdoor_5": 18.65,
+        "outdoor_5_rmse": 23.23,
+        "mean_mae": 11.17,
+        "mean_rmse": 13.62
+      },
+      "akf_full_chordal": {
+        "label": "Full S2-AKF (All 3 Gates, Chordal)",
+        "indoor_9": 5.69,
+        "indoor_9_rmse": 7.91,
+        "outdoor_1": 9.59,
+        "outdoor_1_rmse": 10.64,
+        "outdoor_5": 18.35,
+        "outdoor_5_rmse": 22.55,
+        "mean_mae": 11.21,
+        "mean_rmse": 13.7
+      },
+      "akf_full_slerp": {
+        "label": "Full S2-AKF (All 3 Gates, Exact SLERP)",
+        "indoor_9": 5.67,
+        "indoor_9_rmse": 7.88,
+        "outdoor_1": 9.57,
+        "outdoor_1_rmse": 10.62,
+        "outdoor_5": 18.37,
+        "outdoor_5_rmse": 22.58,
+        "mean_mae": 11.2,
+        "mean_rmse": 13.69
+      }
+    }
+  },
+  "freq_rmse_vi": {
+    "2.00Hz": {
+      "indoor_9": {
+        "mae": 0.91,
+        "rmse": 1.07
+      },
+      "outdoor_1": {
+        "mae": 3.76,
+        "rmse": 3.93
+      },
+      "outdoor_5": {
+        "mae": 4.57,
+        "rmse": 4.9
+      },
+      "mean_mae": 3.08,
+      "mean_rmse": 3.3
+    },
+    "1.00Hz": {
+      "indoor_9": {
+        "mae": 0.98,
+        "rmse": 1.15
+      },
+      "outdoor_1": {
+        "mae": 2.67,
+        "rmse": 2.89
+      },
+      "outdoor_5": {
+        "mae": 3.41,
+        "rmse": 3.67
+      },
+      "mean_mae": 2.35,
+      "mean_rmse": 2.57
+    },
+    "0.50Hz": {
+      "indoor_9": {
+        "mae": 1.13,
+        "rmse": 1.28
+      },
+      "outdoor_1": {
+        "mae": 1.99,
+        "rmse": 2.22
+      },
+      "outdoor_5": {
+        "mae": 2.15,
+        "rmse": 2.34
+      },
+      "mean_mae": 1.76,
+      "mean_rmse": 1.95
+    },
+    "0.25Hz": {
+      "indoor_9": {
+        "mae": 1.34,
+        "rmse": 1.48
+      },
+      "outdoor_1": {
+        "mae": 1.9,
+        "rmse": 2.09
+      },
+      "outdoor_5": {
+        "mae": 1.75,
+        "rmse": 1.95
+      },
+      "mean_mae": 1.66,
+      "mean_rmse": 1.84
+    }
+  },
+  "hyperparam_sensitivity": [
+    {
+      "setting": "Default (γ=3.0, σ_f=15°, σ_v=5°)",
+      "vi_3seq_mae": 3.08,
+      "pv_3seq_mae": 11.21
+    },
+    {
+      "setting": "γ=2.0 (stricter NIS)",
+      "vi_3seq_mae": 2.87,
+      "pv_3seq_mae": 12.68
+    },
+    {
+      "setting": "γ=4.0 (looser NIS)",
+      "vi_3seq_mae": 3.12,
+      "pv_3seq_mae": 11.16
+    },
+    {
+      "setting": "σ_f=10° (stricter vFoV)",
+      "vi_3seq_mae": 2.97,
+      "pv_3seq_mae": 11.29
+    },
+    {
+      "setting": "σ_f=20° (looser vFoV)",
+      "vi_3seq_mae": 3.12,
+      "pv_3seq_mae": 11.19
+    },
+    {
+      "setting": "σ_v=3° (tighter VLM prior)",
+      "vi_3seq_mae": 3.79,
+      "pv_3seq_mae": 10.83
+    },
+    {
+      "setting": "σ_v=8° (looser VLM prior)",
+      "vi_3seq_mae": 2.12,
+      "pv_3seq_mae": 12.09
+    }
+  ],
+  "physbottle_adapter_3seed": {
+    "indoor_9_chrono": {
+      "before_mae": 7.23,
+      "before_p90": 19.3,
+      "seed_maes": [
+        3.76,
+        3.64,
+        3.7
+      ],
+      "seed_mae_mean": 3.7,
+      "seed_mae_std": 0.05,
+      "seed_p90_mean": 8.46,
+      "seed_p90_std": 0.49,
+      "ens_mae": 3.64,
+      "ens_p90": 8.64
+    },
+    "outdoor_1_zeroshot": {
+      "before_mae": 9.59,
+      "before_p90": 14.83,
+      "seed_maes": [
+        7.02,
+        7.26,
+        6.93
+      ],
+      "seed_mae_mean": 7.07,
+      "seed_mae_std": 0.14,
+      "seed_p90_mean": 11.22,
+      "seed_p90_std": 0.06,
+      "ens_mae": 7.01,
+      "ens_p90": 11.16
+    },
+    "outdoor_5_zeroshot": {
+      "before_mae": 18.35,
+      "before_p90": 32.52,
+      "seed_maes": [
+        16.33,
+        16.78,
+        16.02
+      ],
+      "seed_mae_mean": 16.38,
+      "seed_mae_std": 0.31,
+      "seed_p90_mean": 31.61,
+      "seed_p90_std": 0.98,
+      "ens_mae": 16.34,
+      "ens_p90": 31.55
+    }
+  },
+  "edge_gravity_net_3seed": {
+    "protocol1_heldout_indoor_9": {
+      "single_frame_mae_deg": {
+        "mean": 2.51,
+        "std": 0.04,
+        "seeds": [
+          2.56,
+          2.49,
+          2.47
+        ]
+      },
+      "pure_vision_s2akf_2hz_deg": {
+        "mean": 6.32,
+        "std": 0.31,
+        "seeds": [
+          6.17,
+          6.75,
+          6.03
+        ]
+      },
+      "pure_vision_s2akf_30hz_deg": {
+        "mean": 3.81,
+        "std": 0.15,
+        "seeds": [
+          3.73,
+          4.01,
+          3.68
+        ]
+      },
+      "vi_real_gyro_2hz_deg": {
+        "mean": 1.22,
+        "std": 0.11,
+        "seeds": [
+          1.13,
+          1.37,
+          1.15
+        ]
+      }
+    },
+    "protocol2_zeroshot_outdoor_1": {
+      "single_frame_mae_deg": {
+        "mean": 8.87,
+        "std": 0.72,
+        "seeds": [
+          9.45,
+          9.31,
+          7.85
+        ]
+      },
+      "pure_vision_s2akf_2hz_deg": {
+        "mean": 8.43,
+        "std": 0.77,
+        "seeds": [
+          8.35,
+          9.41,
+          7.54
+        ]
+      },
+      "pure_vision_s2akf_30hz_deg": {
+        "mean": 8.07,
+        "std": 0.75,
+        "seeds": [
+          8.31,
+          8.85,
+          7.05
+        ]
+      },
+      "vi_real_gyro_2hz_deg": {
+        "mean": 5.55,
+        "std": 0.55,
+        "seeds": [
+          5.22,
+          6.32,
+          5.11
+        ]
+      }
+    },
+    "protocol2_zeroshot_outdoor_5": {
+      "single_frame_mae_deg": {
+        "mean": 9.86,
+        "std": 0.65,
+        "seeds": [
+          9.56,
+          10.76,
+          9.26
+        ]
+      },
+      "pure_vision_s2akf_2hz_deg": {
+        "mean": 9.24,
+        "std": 1.47,
+        "seeds": [
+          7.25,
+          10.77,
+          9.7
+        ]
+      },
+      "pure_vision_s2akf_30hz_deg": {
+        "mean": 8.86,
+        "std": 1.24,
+        "seeds": [
+          7.26,
+          10.28,
+          9.05
+        ]
+      },
+      "vi_real_gyro_2hz_deg": {
+        "mean": 5.27,
+        "std": 0.62,
+        "seeds": [
+          4.42,
+          5.88,
+          5.52
+        ]
+      }
+    }
+  },
+  "elapsed_sec": 1610.3
+}
