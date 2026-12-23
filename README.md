@@ -126,7 +126,7 @@ If you find this work useful in your research, please consider citing:
   author  = {Zhang, Yong and Xin, Yujia and Wang, Yuan},
   journal = {Measurement (Submitted)},
   year    = {2026},
-  url     = {https://github.com/steelofcn-blip/PhysBottle-DualRate}
+  url     = {https://github.com/aolinisme/PhysBottle-DualRate}
 }
 ```
 
