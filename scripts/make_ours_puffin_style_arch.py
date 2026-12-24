@@ -447,7 +447,7 @@ def build_svg_and_drawio():
 
     # Gray Operator Boxes (ALL Puffin gray + black text!)
     rrect(428, 284, 150, 38, GRAY_BOX, "none", rx=7, label="2×2 Zoned Farneback\n(2.65 ms · 378 FPS)", fsize=9.5, fcol="#111111")
-    rrect(616, 284, 192, 38, GRAY_BOX, "none", rx=7, label="Closed-Form S² Manifold\n(< 0.05 ms · Zero Params)", fsize=9.5, fcol="#111111")
+    rrect(616, 284, 192, 38, GRAY_BOX, "none", rx=7, label="Closed-Form S² Manifold\n(P50 0.076 ms · Zero Params)", fsize=9.5, fcol="#111111")
 
     line_arrow(503, 284, 503, 260)
     line_arrow(712, 284, 712, 265)
@@ -475,7 +475,7 @@ def build_svg_and_drawio():
     tok_group(902, 118, 3, "#CE93D8", "#8E24AA", w=24, h=28, gap=6)
 
     txt(1138, 106, "EdgeGravityNet (3.22M)", size=10.0, weight="bold", color="#111111", w_dio=150)
-    txt(1138, 91, "32.8 MB · 96.6 FPS (516×)", size=8.8, color="#444444", w_dio=155)
+    txt(1138, 91, "32.8 MB · 96.9 FPS (516×)", size=8.8, color="#444444", w_dio=155)
     tok_group(1096, 118, 3, "#99D6F7", "#0288D1", dashed=True, w=24, h=28, gap=6)
 
     # Gray Engine Bars (Generous 20px left margin from Panel 3 border x=854 -> starts at x=874!)
@@ -496,8 +496,8 @@ def build_svg_and_drawio():
     txt(1192, 250, "30 Hz\nEdge Out", size=9.2, color="#222222", w_dio=62, h_dio=26)
 
     # Gray Summary Boxes inside Panel 3 (ALL Puffin gray + black text!)
-    rrect(874, 284, 162, 38, GRAY_BOX, "none", rx=7, label="1.81 ms · 553 FPS\nPure-Physics Residual", fsize=9.4, fcol="#111111")
-    rrect(1048, 284, 184, 38, GRAY_BOX, "#888888", sw=1.0, rx=7, dash="4,3", label="GT-Free Distill (1,022 Fr.)\nCPU 41.5 FPS Real-Time", fsize=9.3, fcol="#111111")
+    rrect(874, 284, 162, 38, GRAY_BOX, "none", rx=7, label="1.92 ms · 521 FPS\nPure-Physics Residual", fsize=9.4, fcol="#111111")
+    rrect(1048, 284, 184, 38, GRAY_BOX, "#888888", sw=1.0, rx=7, dash="4,3", label="GT-Free Distill (1,022 Fr.)\nCPU 40.1 FPS Real-Time", fsize=9.3, fcol="#111111")
 
     line_arrow(955, 284, 955, 266)
     line_arrow(1140, 284, 1140, 266)
@@ -508,7 +508,7 @@ def build_svg_and_drawio():
     line_arrow(924, 322, 924, 365, sw=1.5)
 
     img_item(996, 372, 152, 86, u_kit_svg, u_kit_dio)
-    txt(1072, 478, "KITTI Road Zero-IMU Output\n(0.81° vs HW VQF 3.88°)", size=9.4, color="#111111", w_dio=155, h_dio=26)
+    txt(1072, 478, "KITTI Road Zero-IMU Output\n(0.81° vs HW VQF 3.88°, 4.8×)", size=9.2, color="#111111", w_dio=165, h_dio=26)
     line_arrow(1072, 322, 1072, 369, sw=1.5)
 
     # 3 Sleek Gray Application Pills on far bottom-right (gray fill + crisp black text!)

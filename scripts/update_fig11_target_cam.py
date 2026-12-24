@@ -125,13 +125,14 @@ def main():
 
     # --- Panel (c): Compression & Speedup Ratio ---
     ax2 = axes[2]
+    v6_sust = json.loads((ROOT / "v6_final_checks.json").read_text(encoding="utf-8"))["sustained_throughput_and_speedups"]["edge_gpu_320x256_sustained_1000"]
     metrics = ["Params\n(M)", "Peak VRAM\n(MB)", "GPU Latency\n(ms/fr)"]
     teacher_vals = [1660.0, 3348.0, 1220.0]
-    student_vals = [d_eff["params_m"], d_eff["peak_vram_mb"], d_eff["gpu_ms"]]
+    student_vals = [d_eff["params_m"], d_eff["peak_vram_mb"], v6_sust["mean_ms"]]
     y = np.arange(len(metrics))
     h = 0.34
     ax2.barh(y + h / 2, teacher_vals, h, label="Teacher: 1.66B Puffin", color="#EF9A9A", edgecolor="#B71C1C", lw=0.7)
-    ax2.barh(y - h / 2, student_vals, h, label="Student: 3.22M (96.6 FPS)", color="#81C784", edgecolor="#1B5E20", lw=0.7)
+    ax2.barh(y - h / 2, student_vals, h, label=f"Student: 3.22M ({v6_sust['sustained_fps']:.1f} FPS)", color="#81C784", edgecolor="#1B5E20", lw=0.7)
     ax2.set_xscale("log")
     ax2.set_yticks(y)
     ax2.set_yticklabels(metrics)
@@ -148,9 +149,11 @@ def main():
 
     plt.tight_layout()
     out = ROOT / "fig11_sci_distillation_edge_student.png"
+    out_tex = ROOT / "measurement_latex/figures/fig9_distillation_edge.png"
     fig.savefig(out, dpi=300, bbox_inches="tight", facecolor="white")
+    fig.savefig(out_tex, dpi=300, bbox_inches="tight", facecolor="white")
     plt.close(fig)
-    print(f"Saved upgraded 3-panel {out}")
+    print(f"Saved upgraded 3-panel {out} & {out_tex}")
 
 
 if __name__ == "__main__":

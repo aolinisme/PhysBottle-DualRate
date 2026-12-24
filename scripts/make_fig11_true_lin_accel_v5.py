@@ -18,7 +18,7 @@ def main():
         "font.family": "DejaVu Sans", "font.size": 9.0, "axes.titlesize": 10.0,
         "axes.labelsize": 9.2, "legend.fontsize": 7.6, "figure.dpi": 300,
     })
-    fig, axes = plt.subplots(1, 2, figsize=(13.2, 4.75))
+    fig, axes = plt.subplots(1, 2, figsize=(14.0, 4.85))
 
     regimes = ["low (<1.0)", "mid (1.0-3.0)", "high (>=3.0)"]
     methods = [
@@ -53,8 +53,8 @@ def main():
                 label=mlabel, color=col, edgecolor="#333333", linewidth=0.5,
             )
             for b, v, he in zip(bars, means, hi_err):
-                ax.text(b.get_x() + b.get_width() / 2, v + he + 0.35, f"{v:.1f}°",
-                        ha="center", va="bottom", fontsize=6.5, fontweight="bold")
+                ax.text(b.get_x() + b.get_width() / 2, v + he + 0.35, f"{v:.2f}°",
+                        ha="center", va="bottom", fontsize=5.8, fontweight="bold")
         ax.set_xticks(x)
         ax.set_xticklabels(r_labels, fontsize=8.5)
         ax.set_ylabel("2-DoF Gravity Tilt MAE (deg, 95% Block-Bootstrap CI) ↓")
