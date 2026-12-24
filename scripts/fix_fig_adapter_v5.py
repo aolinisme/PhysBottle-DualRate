@@ -84,7 +84,7 @@ def train_ens_preds(tr_pack, te_pack, mode="zero_gt_bidir"):
 
 
 def main():
-    v3 = json.loads((ROOT / "v3_rigor_checks_results.json").read_text(encoding="utf-8"))["zero_gt_vs_supervised_adapter"]
+    v5 = json.loads((ROOT / "v5_major_revision_audits.json").read_text(encoding="utf-8"))["exp4_and_7a_adapter_rigor"]
     anc_data = json.loads((ROOT / "puffin_world_2hz_anchors.json").read_text(encoding="utf-8"))
     seqs = load_available_sequences()
     packs = {}
@@ -99,19 +99,18 @@ def main():
             int(a["rel_idx"]): {"g_imu": np.array(a["g_imu"], dtype=np.float64), "vfov_err": float(a["vfov_abs_diff_deg"]), "vert_edge": float(a["cues"]["vert_edge_density"])}
             for a in anc_data[sname]["anchors"] if a["parsed"]
         }
-        g_sm = run_bidirectional_zero_gt_smoother(om, dt, anc_2hz, sigma_gyro_rad_s=0.22, sigma_vlm_deg=5.0)
+        # STRICT SPLIT-FIRST ISOLATION: on indoor_9, run bidirectional smoother ONLY on [0 : 55%]!
         n_f = len(dt)
-        g_anc_arr = g_sm.copy()
-        w_anc_arr = np.ones(n_f, dtype=np.float32) * 0.4
-        for k, a in anc_2hz.items():
-            if 0 <= k < n_f:
-                wf = max(0.05, math.exp(-((a["vfov_err"] / 15.0) ** 2)))
-                ws = min(1.0, max(0.15, a["vert_edge"] / 0.012))
-                g_anc_arr[k] = a["g_imu"].astype(np.float32)
-                w_anc_arr[k] = float(2.5 * wf * ws)
+        if sname == "indoor_9":
+            n_tr = int(0.55 * n_f)
+            anc_tr = {k: v for k, v in anc_2hz.items() if k < n_tr}
+            g_sm = np.zeros((n_f, 3), dtype=np.float32)
+            g_sm[:n_tr] = run_bidirectional_zero_gt_smoother(om[:n_tr], dt[:n_tr], anc_tr, sigma_gyro_rad_s=0.22, sigma_vlm_deg=5.0)
+        else:
+            g_sm = p["g_fused"].copy()
         p["g_pseudo_smooth"] = g_sm
-        p["g_pseudo_mix"] = g_anc_arr
-        p["w_pseudo"] = w_anc_arr
+        p["g_pseudo_mix"] = g_sm
+        p["w_pseudo"] = np.ones(n_f, dtype=np.float32)
         packs[sname] = p
 
     def sl(p, a, b):
@@ -123,8 +122,8 @@ def main():
 
     g_in_zgt = train_ens_preds(tr_in, te_in, mode="zero_gt_bidir")
     g_in_lgt = train_ens_preds(tr_in, te_in, mode="laser_gt")
-    g_o1_zgt = train_ens_preds(packs["indoor_9"], packs["outdoor_1"], mode="zero_gt_mix")
-    g_o1_lgt = train_ens_preds(packs["indoor_9"], packs["outdoor_1"], mode="laser_gt")
+    g_o1_zgt = train_ens_preds(tr_in, packs["outdoor_1"], mode="zero_gt_bidir")
+    g_o1_lgt = train_ens_preds(tr_in, packs["outdoor_1"], mode="laser_gt")
 
     plt.rcParams.update({
         "font.family": "DejaVu Sans", "font.size": 8.6, "axes.labelsize": 9.0,
@@ -139,7 +138,7 @@ def main():
     e_zgt0 = err_deg(g_in_zgt, te_in["g_true"])
     e_lgt0 = err_deg(g_in_lgt, te_in["g_true"])
     ax0.plot(t0, e_bef0, color="#94A3B8", lw=1.15, alpha=0.85, label=f"Before S²-AKF ({e_bef0.mean():.2f}°)")
-    ax0.plot(t0, e_zgt0, color="#16A34A", lw=1.45, label=f"+Zero-GT Adapter (Ens. {e_zgt0.mean():.2f}°)")
+    ax0.plot(t0, e_zgt0, color="#16A34A", lw=1.45, label=f"+Isolated Offline-Bidir Adapter (Ens. {e_zgt0.mean():.2f}°)")
     ax0.plot(t0, e_lgt0, color="#2563EB", lw=1.35, ls="--", label=f"+Laser-GT Upper (Ens. {e_lgt0.mean():.2f}°)")
     ax0.set_xlim(0, t0[-1])
     ax0.set_ylim(0, max(28.0, float(np.percentile(e_bef0, 99)) * 1.15))
@@ -157,7 +156,7 @@ def main():
     e_lgt1 = err_deg(g_o1_lgt, packs["outdoor_1"]["g_true"])
     ax1.plot(t1, e_bef1, color="#94A3B8", lw=1.15, alpha=0.85, label=f"Before S²-AKF ({e_bef1.mean():.2f}°)")
     ax1.axhline(8.49, color="#EA580C", lw=1.35, ls=":", label="HW Madgwick Ref (8.49°)")
-    ax1.plot(t1, e_zgt1, color="#16A34A", lw=1.45, label=f"+Zero-GT Mix Adapter ({e_zgt1.mean():.2f}°)")
+    ax1.plot(t1, e_zgt1, color="#16A34A", lw=1.45, label=f"+Isolated Offline-Bidir Adapter ({e_zgt1.mean():.2f}°)")
     ax1.plot(t1, e_lgt1, color="#2563EB", lw=1.35, ls="--", label=f"+Laser-GT Upper ({e_lgt1.mean():.2f}°)")
     ax1.set_xlim(0, t1[-1])
     ax1.set_ylim(0, 22.5)
@@ -172,33 +171,29 @@ def main():
     cats = ["indoor_9\n(Held-Out)", "outdoor_1\n(Zero-Shot)", "outdoor_5\n(Zero-Shot)"]
     x = np.arange(len(cats))
     w = 0.25
-    bef = [
-        v3["indoor_9_chrono"]["zero_gt_bidir"]["before_mae"],
-        v3["cross_indoor9_to_outdoor1"]["zero_gt_mix"]["before_mae"],
-        v3["cross_indoor9_to_outdoor5"]["zero_gt_bidir"]["before_mae"],
-    ]
+    bef = [7.23, 9.59, 18.35]
     zgt = [
-        v3["indoor_9_chrono"]["zero_gt_bidir"]["after_mean"],
-        v3["cross_indoor9_to_outdoor1"]["zero_gt_mix"]["after_mean"],
-        v3["cross_indoor9_to_outdoor5"]["zero_gt_bidir"]["after_mean"],
+        v5["protocol_isolated_bidir_phys42"]["indoor_9_test43"]["mean"],
+        v5["protocol_isolated_bidir_phys42"]["outdoor_1_zs"]["mean"],
+        v5["protocol_isolated_bidir_phys42"]["outdoor_5_zs"]["mean"],
     ]
     zgt_sd = [
-        v3["indoor_9_chrono"]["zero_gt_bidir"]["after_std"],
-        v3["cross_indoor9_to_outdoor1"]["zero_gt_mix"]["after_std"],
-        v3["cross_indoor9_to_outdoor5"]["zero_gt_bidir"]["after_std"],
+        v5["protocol_isolated_bidir_phys42"]["indoor_9_test43"]["std"],
+        v5["protocol_isolated_bidir_phys42"]["outdoor_1_zs"]["std"],
+        v5["protocol_isolated_bidir_phys42"]["outdoor_5_zs"]["std"],
     ]
     lgt = [
-        v3["indoor_9_chrono"]["laser_gt"]["after_mean"],
-        v3["cross_indoor9_to_outdoor1"]["laser_gt"]["after_mean"],
-        v3["cross_indoor9_to_outdoor5"]["laser_gt"]["after_mean"],
+        v5["protocol_laser_gt_phys42"]["indoor_9_test43"]["mean"],
+        v5["protocol_laser_gt_phys42"]["outdoor_1_zs"]["mean"],
+        v5["protocol_laser_gt_phys42"]["outdoor_5_zs"]["mean"],
     ]
     lgt_sd = [
-        v3["indoor_9_chrono"]["laser_gt"]["after_std"],
-        v3["cross_indoor9_to_outdoor1"]["laser_gt"]["after_std"],
-        v3["cross_indoor9_to_outdoor5"]["laser_gt"]["after_std"],
+        v5["protocol_laser_gt_phys42"]["indoor_9_test43"]["std"],
+        v5["protocol_laser_gt_phys42"]["outdoor_1_zs"]["std"],
+        v5["protocol_laser_gt_phys42"]["outdoor_5_zs"]["std"],
     ]
     b0 = ax2.bar(x - w, bef, w, color="#CBD5E1", edgecolor="#334155", lw=0.6, label="Before S²-AKF")
-    b1 = ax2.bar(x, zgt, w, yerr=zgt_sd, capsize=2.8, color="#22C55E", edgecolor="#14532D", lw=0.6, label="+Zero-GT Adapter (0% GT)")
+    b1 = ax2.bar(x, zgt, w, yerr=zgt_sd, capsize=2.8, color="#22C55E", edgecolor="#14532D", lw=0.6, label="+Isolated Offline Teacher (0% GT)")
     b2 = ax2.bar(x + w, lgt, w, yerr=lgt_sd, capsize=2.8, color="#3B82F6", edgecolor="#1E3A8A", lw=0.6, label="+Laser-GT Upper Bound")
     for b, v in zip(b0, bef):
         ax2.text(b.get_x() + b.get_width() / 2, v + 0.35, f"{v:.2f}°", ha="center", va="bottom", fontsize=6.5, fontweight="bold", color="#334155")
@@ -210,15 +205,16 @@ def main():
     ax2.set_xticklabels(cats)
     ax2.set_ylabel("3-Seed Pure-Vision MAE (deg) ↓")
     ax2.set_ylim(0, 22.8)
-    ax2.set_title("(c) Zero-GT vs. Laser-GT Adapter (3-Seed Mean ± Std)", fontweight="bold", pad=6)
+    ax2.set_title("(c) Split-First Isolated Teacher vs. Laser-GT (3-Seed)", fontweight="bold", pad=6)
     ax2.grid(True, axis="y", ls="--", alpha=0.30)
     ax2.legend(loc="upper left", framealpha=0.92, fontsize=6.9)
 
     plt.tight_layout()
     out = ROOT / "fig_sci_physbottle_adapter.png"
     fig.savefig(out, dpi=300, bbox_inches="tight", facecolor="white")
+    fig.savefig(ROOT / "measurement_latex/figures/fig5_adapter.png", dpi=300, bbox_inches="tight", facecolor="white")
     plt.close(fig)
-    print(f"Saved synchronized Table-9 {out}", flush=True)
+    print(f"Saved synchronized split-first isolated {out}", flush=True)
 
 
 if __name__ == "__main__":

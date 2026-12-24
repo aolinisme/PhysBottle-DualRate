@@ -434,7 +434,7 @@ def build_svg_and_drawio():
 
     # Pastel Token Row
     tok_group(436, 208, 3, "#FFE0B2", "#EF6C00", w=23, h=28, gap=5)
-    txt(476, 248, "32-d Flow Rate", size=10, color="#111111", w_dio=92)
+    txt(476, 248, "33-d Flow (32+dt)", size=9.5, color="#111111", w_dio=102)
 
     tok_group(524, 208, 2, "#FFE082", "#F57F17", dashed=True, w=23, h=28, gap=5)
     txt(550, 250, "or MEMS\nReal Gyro", size=9.2, color="#222222", w_dio=70, h_dio=26)
@@ -471,7 +471,7 @@ def build_svg_and_drawio():
 
     # Top outputs of Panel 3
     txt(944, 106, "Refined 2-DoF Tilt g_ref", size=10.0, weight="bold", color="#111111", w_dio=148)
-    txt(944, 91, "Zero-GT 4.87° / 7.33°", size=8.8, color="#444444", w_dio=145)
+    txt(944, 91, "Isolated 4.91° / 7.30°", size=8.8, color="#444444", w_dio=145)
     tok_group(902, 118, 3, "#CE93D8", "#8E24AA", w=24, h=28, gap=6)
 
     txt(1138, 106, "EdgeGravityNet (3.22M)", size=10.0, weight="bold", color="#111111", w_dio=150)
@@ -497,14 +497,14 @@ def build_svg_and_drawio():
 
     # Gray Summary Boxes inside Panel 3 (ALL Puffin gray + black text!)
     rrect(874, 284, 162, 38, GRAY_BOX, "none", rx=7, label="1.81 ms · 553 FPS\nPure-Physics Residual", fsize=9.4, fcol="#111111")
-    rrect(1048, 284, 184, 38, GRAY_BOX, "#888888", sw=1.0, rx=7, dash="4,3", label="Zero-GT Distill (1,022 Fr.)\nCPU 41.5 FPS Real-Time", fsize=9.3, fcol="#111111")
+    rrect(1048, 284, 184, 38, GRAY_BOX, "#888888", sw=1.0, rx=7, dash="4,3", label="GT-Free Distill (1,022 Fr.)\nCPU 41.5 FPS Real-Time", fsize=9.3, fcol="#111111")
 
     line_arrow(955, 284, 955, 266)
     line_arrow(1140, 284, 1140, 266)
 
     # Bottom Gallery for Panel 3 — Symmetrical black downward arrows starting cleanly from gray boxes (y=322)!
     img_item(878, 368, 92, 92, u_aer_svg, u_aer_dio)
-    txt(924, 478, "Aerial High-G Output\n(VI 0.91° · Zero-GT 4.87°)", size=9.2, color="#111111", w_dio=138, h_dio=26)
+    txt(924, 478, "Aerial High-G Output\n(VI 0.91° · PV 4.91°)", size=9.2, color="#111111", w_dio=138, h_dio=26)
     line_arrow(924, 322, 924, 365, sw=1.5)
 
     img_item(996, 372, 152, 86, u_kit_svg, u_kit_dio)
@@ -525,7 +525,7 @@ def build_svg_and_drawio():
 
     # 2. Outer Top Rail (y=41, dashed black): Panel 1 Bottleneck -> Panel 3 EdgeGravityNet
     rounded_path_arrow([(292, 82), (292, 41), (1138, 41), (1138, 80)], r=10, sw=1.6, dashed=True)
-    rrect(612, 31, 232, 20, GRAY_LIGHT, GRAY_STROKE, sw=0.9, rx=8, label="Zero-GT Teacher Labels (1,022 Frames)", fsize=9.2, fbold=True, fcol="#111111")
+    rrect(612, 31, 232, 20, GRAY_LIGHT, GRAY_STROKE, sw=0.9, rx=8, label="GT-Free Offline Labels (1,022 Fr.)", fsize=9.2, fbold=True, fcol="#111111")
 
     # 3. Clean Spacious Rounded Black Connector (Red Box #1 fixed!): Panel 2 g_fused -> Panel 3 PhysBottle-Adapter!
     #    Turns cleanly right at x=841 (exact center of the 26px inter-panel gap between x=828 & x=854!)
